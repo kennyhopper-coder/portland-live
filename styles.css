@@ -37,3 +37,30 @@
 .bookmark-toggle:hover,.bookmark-toggle[aria-pressed="true"]{color:var(--red);border-color:var(--red)}
 .bookmark-toggle[aria-pressed="true"] svg{fill:currentColor}
 .bookmark-toggle:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+
+#venueFilter {
+  appearance: none;
+  color: var(--ink);
+  min-width: 0;
+  padding-inline: 15px 40px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m3 6 5 5 5-5' fill='none' stroke='%23092d42' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 16px;
+}
+@media (forced-colors: active) {
+  #venueFilter { appearance: auto; background-image: none; }
+}
+.admin-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.small-entry > :first-child { min-width: 0; overflow-wrap: anywhere; }
+.entry-actions { display: flex; flex: none; align-items: center; gap: 6px; }
+.about { border-top: 1px solid var(--stroke); margin-top: 60px; padding: 28px 0; }
+.about h2, .about p { margin: 0 0 10px; }
+.about p { color: var(--muted); }
+.about div { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.about a { text-decoration: underline; text-underline-offset: 3px; }
+.about a:hover { color: var(--red); }
+.foot { margin-top: 0; }
+@media (max-width: 720px) {
+  .admin-grid { grid-template-columns: minmax(0, 1fr); }
+}
