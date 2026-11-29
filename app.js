@@ -58,8 +58,74 @@ function validShows(records) {
     return {...record, id, artist:String(record.artist || ''), time:String(record.time || ''), ticketUrl:String(record.ticketUrl || '')};
   });
 }
-function showCard(s){const v=venueFor(s.venueId),url=safeURL(s.ticketUrl);return `<article class="show"><div><h3>${esc(s.artist||'Artist to be announced')}</h3><p><span class="tag">${esc(v.name)}</span><span class="bullet">·</span>${esc(s.time||'Time TBA')}</p>${s.summary?`<p>${esc(s.summary)}</p>`:''}${s.location?`<p class="minor">${esc(s.location)}</p>`:''}</div>${url?`<a class="btn btn-primary" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${['synth-library-portland','age-of-reflections'].includes(s.venueId)?'Event details':'Tickets'} ↗</a>`:'<span class="btn" aria-label="Ticket link to be announced">Tickets TBA</span>'}</article>`}
-function renderSchedule(){const begin=isoDate(selectedWeek),end=isoDate(weekEnd(selectedWeek)),visible=shows.filter(s=>s.date>=begin&&s.date<=end&&(selectedVenue==='all'||s.venueId===selectedVenue)).sort((a,b)=>a.date.localeCompare(b.date)||a.time.localeCompare(b.time));const groups=Object.groupBy?Object.groupBy(visible,s=>s.date):visible.reduce((a,s)=>((a[s.date]??=[]).push(s),a),{});app.innerHTML=`<section id="artist-matches" aria-label="Spotify concert matches"></section><section class="hero"><div class="eyebrow">Portland, Oregon · Live music guide</div><h1>Have fun.<br><em>With Kenny.</em></h1><p>Find live shows, synth workshops, and community events around Portland this week.</p></section><div class="toolbar"><div class="weeknav"><button class="chip" id="prev" aria-label="Previous week">←</button><strong>${esc(fmtWeek(selectedWeek))}</strong><button class="chip" id="next" aria-label="Next week">→</button><button class="chip" id="today">This week</button></div><div class="filters"><label for="venueFilter">Venue</label><select id="venueFilter" aria-label="Filter by venue"><option value="all">All venues</option>${VENUES.map(v=>`<option value="${v.id}" ${selectedVenue===v.id?'selected':''}>${esc(v.name)}</option>`).join('')}</select></div></div><div class="sectionhead"><h2>On the calendar</h2><p>${visible.length} ${visible.length===1?'show':'shows'} listed</p></div>${visible.length?Object.entries(groups).map(([date,items])=>`<section class="day"><div class="day-date">${parseDate(date).toLocaleDateString('en-US',{weekday:'long',month:'short'})}<b>${parseDate(date).getDate()}</b></div><div class="shows">${items.map(showCard).join('')}</div></section>`).join(''):`<div class="empty"><h3>No shows listed for this selection</h3><p>The schedule may not be populated yet. Try another week or venue, or add verified events in the editor.</p></div>`}<div class="sectionhead"><h2>Our venues</h2><p>Venues and event series</p></div>${venueCards()}`;document.getElementById('prev').onclick=()=>moveWeek(-7);document.getElementById('next').onclick=()=>moveWeek(7);document.getElementById('today').onclick=()=>{selectedWeek=startWeek(portlandToday());renderSchedule()};document.getElementById('venueFilter').onchange=e=>{selectedVenue=e.target.value;renderSchedule()};window.portlandSpotify?.render()}
+
+const BOOKMARKS_KEY = 'portland-live-bookmarks-v1';
+let bookmarks = new Map();
+try {
+  const saved = JSON.parse(localStorage.getItem(BOOKMARKS_KEY) || '[]');
+  for (const show of saved) {
+    if (typeof show?.id === 'string' && typeof show.date === 'string' && venueFor(show.venueId)) {
+      bookmarks.set(show.id, show);
+    }
+  }
+} catch {
+  // The calendar still works when browser storage is unavailable.
+}
+
+function bookmarkButton(show) {
+  const saved = bookmarks.has(show.id);
+  const name = show.artist || 'Artist to be announced';
+  return `<button class="bookmark-toggle" type="button" data-bookmark="${esc(show.id)}" aria-pressed="${saved}" aria-label="${esc('Bookmark ' + name)}" title="${saved ? 'Remove bookmark' : 'Bookmark show'}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button>`;
+}
+
+function renderBookmarks() {
+  const list = document.getElementById('bookmark-list');
+  if (!list) return;
+  const current = new Map(shows.map(show => [show.id, show]));
+  const saved = [...bookmarks.values()].map(show => current.get(show.id) || show)
+    .sort((a, b) => a.date.localeCompare(b.date) || a.time.localeCompare(b.time));
+  list.innerHTML = saved.length ? saved.map(show => {
+    const date = parseDate(show.date).toLocaleDateString('en-US', {
+      weekday: 'short', month: 'short', day: 'numeric', year: 'numeric'
+    });
+    return `<div><p class="minor">${esc(date)}</p>${showCard(show)}</div>`;
+  }).join('') : '<p class="minor">Tap the bookmark icon on any show to save it here.</p>';
+}
+
+app.addEventListener('click', event => {
+  const button = event.target.closest('[data-bookmark]');
+  if (!button) return;
+  const id = button.dataset.bookmark;
+  const next = new Map(bookmarks);
+  if (next.has(id)) {
+    next.delete(id);
+  } else {
+    const show = shows.find(show => show.id === id);
+    if (!show) return;
+    next.set(id, show);
+  }
+  try {
+    localStorage.setItem(BOOKMARKS_KEY, JSON.stringify([...next.values()]));
+  } catch {
+    alert('Could not save bookmarks. Check that browser storage is available and try again.');
+    return;
+  }
+  bookmarks = next;
+  const saved = bookmarks.has(id);
+  const inBookmarks = button.closest('#bookmark-list');
+  renderBookmarks();
+  let matchingButton;
+  for (const toggle of app.querySelectorAll('[data-bookmark]')) {
+    if (toggle.dataset.bookmark !== id) continue;
+    toggle.setAttribute('aria-pressed', String(saved));
+    toggle.title = saved ? 'Remove bookmark' : 'Bookmark show';
+    matchingButton ??= toggle;
+  }
+  if (inBookmarks) (matchingButton || document.getElementById('bookmarks-heading')).focus();
+});
+
+function showCard(s){const v=venueFor(s.venueId),url=safeURL(s.ticketUrl);return `<article class="show"><div><h3>${esc(s.artist||'Artist to be announced')}</h3><p><span class="tag">${esc(v.name)}</span><span class="bullet">·</span>${esc(s.time||'Time TBA')}</p>${s.summary?`<p>${esc(s.summary)}</p>`:''}${s.location?`<p class="minor">${esc(s.location)}</p>`:''}</div><div class="show-actions">${bookmarkButton(s)}${url?`<a class="btn btn-primary" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${['synth-library-portland','age-of-reflections'].includes(s.venueId)?'Event details':'Tickets'} ↗</a>`:'<span class="btn" aria-label="Ticket link to be announced">Tickets TBA</span>'}</div></article>`}
+function renderSchedule(){const begin=isoDate(selectedWeek),end=isoDate(weekEnd(selectedWeek)),visible=shows.filter(s=>s.date>=begin&&s.date<=end&&(selectedVenue==='all'||s.venueId===selectedVenue)).sort((a,b)=>a.date.localeCompare(b.date)||a.time.localeCompare(b.time));const groups=Object.groupBy?Object.groupBy(visible,s=>s.date):visible.reduce((a,s)=>((a[s.date]??=[]).push(s),a),{});app.innerHTML=`<section id="artist-matches" aria-label="Spotify concert matches"></section><section class="panel bookmarks" aria-labelledby="bookmarks-heading"><h2 id="bookmarks-heading" tabindex="-1">Bookmarks</h2><div class="shows" id="bookmark-list"></div></section><section class="hero"><div class="eyebrow">Portland, Oregon · Live music guide</div><h1>Have fun.<br><em>With Kenny.</em></h1><p>Find live shows, synth workshops, and community events around Portland this week.</p></section><div class="toolbar"><div class="weeknav"><button class="chip" id="prev" aria-label="Previous week">←</button><strong>${esc(fmtWeek(selectedWeek))}</strong><button class="chip" id="next" aria-label="Next week">→</button><button class="chip" id="today">This week</button></div><div class="filters"><label for="venueFilter">Venue</label><select id="venueFilter" aria-label="Filter by venue"><option value="all">All venues</option>${VENUES.map(v=>`<option value="${v.id}" ${selectedVenue===v.id?'selected':''}>${esc(v.name)}</option>`).join('')}</select></div></div><div class="sectionhead"><h2>On the calendar</h2><p>${visible.length} ${visible.length===1?'show':'shows'} listed</p></div>${visible.length?Object.entries(groups).map(([date,items])=>`<section class="day"><div class="day-date">${parseDate(date).toLocaleDateString('en-US',{weekday:'long',month:'short'})}<b>${parseDate(date).getDate()}</b></div><div class="shows">${items.map(showCard).join('')}</div></section>`).join(''):`<div class="empty"><h3>No shows listed for this selection</h3><p>The schedule may not be populated yet. Try another week or venue, or add verified events in the editor.</p></div>`}<div class="sectionhead"><h2>Our venues</h2><p>Venues and event series</p></div>${venueCards()}`;document.getElementById('prev').onclick=()=>moveWeek(-7);document.getElementById('next').onclick=()=>moveWeek(7);document.getElementById('today').onclick=()=>{selectedWeek=startWeek(portlandToday());renderSchedule()};document.getElementById('venueFilter').onchange=e=>{selectedVenue=e.target.value;renderSchedule()};renderBookmarks();window.portlandSpotify?.render()}
 function moveWeek(days){selectedWeek.setDate(selectedWeek.getDate()+days);renderSchedule()}
 function venueCards(){return `<div class="venue-grid">${VENUES.map(v=>`<article class="venue"><div class="icon">✳</div><div><h3><a href="#/venue/${v.id}">${esc(v.name)} ↗</a></h3><p>${esc(v.address)}</p></div></article>`).join('')}</div>`}
 function renderVenues(){app.innerHTML=`<section class="hero"><div class="eyebrow">The spaces</div><h1>PORTLAND<br><em>VENUES.</em></h1><p>Discover music rooms across Portland and explore their schedules.</p></section>${venueCards()}`}
