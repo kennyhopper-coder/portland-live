@@ -1,50 +1,5 @@
 [
   {
-    "id": "auto-f52331ce8ed11f4103aefeed",
-    "artist": "Inaugural Holiday Bazaar Brewfest",
-    "date": "2026-11-28",
-    "time": "13:00",
-    "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/278692-inaugural-holiday-bazaar-brewfest/",
-    "source": "crystal-ballroom"
-  },
-  {
-    "id": "auto-d21812ac51ae44f4f9a7f035",
-    "artist": "Tony Furtado Band 15th Annual Post-Thanksgiving Bash",
-    "date": "2026-11-28",
-    "time": "20:00",
-    "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/47269957/tony-furtado-band-15th-annual-postthanksgiving-bash-portland-mississippi-studios",
-    "source": "mississippi-studios"
-  },
-  {
-    "id": "auto-03b31d2f4568fac767551bfd",
-    "artist": "Sap",
-    "date": "2026-11-28",
-    "time": "20:00",
-    "venueId": "polaris-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/90939965",
-    "source": "polaris-hall"
-  },
-  {
-    "id": "auto-a512af9361687b636d017d7e",
-    "artist": "Neurosis",
-    "date": "2026-11-28",
-    "time": "19:30",
-    "venueId": "revolution-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/91554135/neurosis-portland-revolution-hall",
-    "source": "revolution-hall"
-  },
-  {
-    "id": "auto-6d2a9afabd690123cf662dde",
-    "artist": "J-Fell & Nite Wave present: The Cure, Depeche Mode & New Order Tribute Night",
-    "date": "2026-11-28",
-    "time": "20:00",
-    "venueId": "wonder-ballroom",
-    "ticketUrl": "https://wonderballroom.com/event/j-fell-nite-wave-present-the-cure-depeche-mode-new-order-tribute-night/wonder-ballroom/portland-oregon/",
-    "source": "wonder-ballroom"
-  },
-  {
     "id": "auto-533d7aecec3505184b8f6c70",
     "artist": "Crystal Ballroom History & Art Tour",
     "date": "2026-11-29",
@@ -261,11 +216,11 @@
   },
   {
     "id": "auto-a971d38c487ce641748b1eac",
-    "artist": "Sanctuary Park Tour: Celebrating 40 Years of The Jayhawks",
+    "artist": "SOLD OUT: Sanctuary Park Tour: Celebrating 40 Years of The Jayhawks",
     "date": "2026-12-05",
     "time": "20:00",
     "venueId": "revolution-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/58008973/sanctuary-park-tourcelebrating-40-years-of-the-jayhawks-portland-revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/58008973/sold-outsanctuary-park-tourcelebrating-40-years-of-the-jayhawks-portland-revolution-hall",
     "source": "revolution-hall"
   },
   {
@@ -762,7 +717,7 @@
     "id": "auto-50caaee7ec68b835a3a88a93",
     "artist": "Nasalrod (7-Inch Release)",
     "date": "2026-12-18",
-    "time": "",
+    "time": "20:00",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/82138674/nasalrod-7inch-release-portland-mississippi-studios",
     "source": "mississippi-studios"
