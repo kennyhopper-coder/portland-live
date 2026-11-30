@@ -9,35 +9,6 @@
     "source": "crystal-ballroom"
   },
   {
-    "id": "auto-c3fbfa6cb3d3d54b2267ff06",
-    "artist": "Pink Martini",
-    "date": "2026-11-29",
-    "time": "20:00",
-    "venueId": "revolution-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/95614321/pink-martini-portland-revolution-hall",
-    "source": "revolution-hall"
-  },
-  {
-    "id": "auto-671e50d384898ac92a3dbbda",
-    "artist": "Intro to Drum Synthesis",
-    "date": "2026-11-29",
-    "time": "13:30",
-    "venueId": "synth-library-portland",
-    "ticketUrl": "https://www.synthlibraryportland.org/events/intro-to-drum-synthesis-nov29-djmdd",
-    "source": "synth-library-portland",
-    "location": "123 Northeast 3rd Avenue, Portland, Oregon, 97232, United States",
-    "summary": "Join us as we dive into crafting percussion from scratch! This workshop will introduce how drum sounds are made, both in principle and in practice."
-  },
-  {
-    "id": "auto-4c53227f22a8fb664c87cc9b",
-    "artist": "Jalen Ngonda: Doctrine of Love Tour",
-    "date": "2026-11-29",
-    "time": "20:00",
-    "venueId": "wonder-ballroom",
-    "ticketUrl": "https://wonderballroom.com/event/jalen-ngonda-doctrine-of-love-tour/wonder-ballroom/portland-oregon/",
-    "source": "wonder-ballroom"
-  },
-  {
     "id": "auto-240e9ebe0959f4accc2ea106",
     "artist": "THE KILANS - COULD YOU KEEP IT DARK? TOUR",
     "date": "2026-11-30",
