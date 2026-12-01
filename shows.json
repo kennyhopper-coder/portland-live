@@ -1,32 +1,5 @@
 [
   {
-    "id": "auto-533d7aecec3505184b8f6c70",
-    "artist": "Crystal Ballroom History & Art Tour",
-    "date": "2026-11-29",
-    "time": "10:00",
-    "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/279282-crystal-ballroom-history-art-tour/",
-    "source": "crystal-ballroom"
-  },
-  {
-    "id": "auto-240e9ebe0959f4accc2ea106",
-    "artist": "THE KILANS - COULD YOU KEEP IT DARK? TOUR",
-    "date": "2026-11-30",
-    "time": "20:00",
-    "venueId": "polaris-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/90086202",
-    "source": "polaris-hall"
-  },
-  {
-    "id": "auto-7fbbbbae5880574fcde20a8a",
-    "artist": "Pink Martini",
-    "date": "2026-11-30",
-    "time": "20:00",
-    "venueId": "revolution-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/66160391/pink-martini-portland-revolution-hall",
-    "source": "revolution-hall"
-  },
-  {
     "id": "auto-cb02db30392e625db18a9270",
     "artist": "Big Challenges: Synth Library Portland Keyboard Ensemble",
     "date": "2026-12-01",
@@ -74,15 +47,6 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/279125-dirty-heads/",
     "source": "crystal-ballroom"
-  },
-  {
-    "id": "auto-e883b42f64e8a229bc0ab1c1",
-    "artist": "Gauri B",
-    "date": "2026-12-03",
-    "time": "20:00",
-    "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/30241788/gauri-b-portland-mississippi-studios",
-    "source": "mississippi-studios"
   },
   {
     "id": "auto-ef42420f7607350b76ceddad",
@@ -717,7 +681,7 @@
     "id": "auto-787e36af19ee66c678aa16c2",
     "artist": "A Holiday Spectacular with Mitch & His Merry Melody Makers",
     "date": "2026-12-19",
-    "time": "",
+    "time": "20:30",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/59949944/a-holiday-spectacular-with-mitch-his-merry-melody-makers-portland-mississippi-studios",
     "source": "mississippi-studios"
@@ -764,7 +728,7 @@
     "id": "auto-8f87e85f2440b38b627029ca",
     "artist": "The Shivas",
     "date": "2026-12-20",
-    "time": "",
+    "time": "20:00",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/91055154/the-shivas-portland-mississippi-studios",
     "source": "mississippi-studios"
@@ -1392,6 +1356,15 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-a089270d7f6ede2d82e2cf9f",
+    "artist": "Abbie Gamboa",
+    "date": "2027-02-12",
+    "time": "19:00",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/280339-abbie-gamboa/",
+    "source": "crystal-ballroom"
+  },
+  {
     "id": "auto-0636e88801cc6e0b3b286e07",
     "artist": "Aaron Chen",
     "date": "2027-02-12",
@@ -1590,6 +1563,15 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-1d0a7c5576ce14b306d17e13",
+    "artist": "McMenamins History Ball",
+    "date": "2027-02-26",
+    "time": "20:00",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/280462-mcmenamins-history-ball/",
+    "source": "crystal-ballroom"
+  },
+  {
     "id": "auto-3a00db469baa576c9d7f31b6",
     "artist": "Sparklmami",
     "date": "2027-02-26",
@@ -1716,6 +1698,15 @@
     "venueId": "polaris-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/65853898",
     "source": "polaris-hall"
+  },
+  {
+    "id": "auto-1482ac98d73b54add279a0af",
+    "artist": "MarchFourth",
+    "date": "2027-03-04",
+    "time": "20:00",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/56048327/marchfourth-portland-revolution-hall",
+    "source": "revolution-hall"
   },
   {
     "id": "auto-6f38fa3587c25e30ff9754fa",
@@ -2094,6 +2085,15 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/91156282/daniel-donatos-cosmic-country-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-51942a2b6e33c49585bed177",
+    "artist": "Karen y Los Remedios",
+    "date": "2027-03-28",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/44145418/karen-y-los-remedios-portland-mississippi-studios",
+    "source": "mississippi-studios"
   },
   {
     "id": "auto-a6bff810ede3c3b6ceb695a9",
@@ -2580,6 +2580,15 @@
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/49730994/hotel-mira-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-2e53c7535fe3341585f2736b",
+    "artist": "Elbow",
+    "date": "2027-05-12",
+    "time": "20:00",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/280458-elbow/",
+    "source": "crystal-ballroom"
   },
   {
     "id": "auto-255f68a1964ec1db789ef560",
