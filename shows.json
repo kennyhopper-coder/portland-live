@@ -1,16 +1,5 @@
 [
   {
-    "id": "auto-cb02db30392e625db18a9270",
-    "artist": "Big Challenges: Synth Library Portland Keyboard Ensemble",
-    "date": "2026-12-01",
-    "time": "18:00",
-    "venueId": "synth-library-portland",
-    "ticketUrl": "https://www.synthlibraryportland.org/events/women-and-nonbinary-electronic-mubig-challenges-synth-library-portland-keyboard-ensemble-dec1",
-    "source": "synth-library-portland",
-    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
-    "summary": "Big Challenges is a new keyboard ensemble for members of Synth Library Portland"
-  },
-  {
     "id": "auto-99aeb3e47fbffd7aaa17cf9f",
     "artist": "Thoughts on Bowling",
     "date": "2026-12-02",
@@ -29,15 +18,6 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
     "summary": "Come join us at Synth Library Portland for a Synth DIY Meetup every two weeks.A place for SDIY folks to discuss their current projects, build, debug, and grow community together.While this isn't a place to drop off…"
-  },
-  {
-    "id": "auto-931600ea446e1f200cc41157",
-    "artist": "Crystal Ballroom History & Art Tour",
-    "date": "2026-12-03",
-    "time": "10:00",
-    "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/279672-crystal-ballroom-history-art-tour/",
-    "source": "crystal-ballroom"
   },
   {
     "id": "auto-fd598bbbe9ae8543f5b5052c",
@@ -188,15 +168,6 @@
     "venueId": "wonder-ballroom",
     "ticketUrl": "https://wonderballroom.com/event/feeble-little-horse-bitknot-tour/wonder-ballroom/portland-oregon/",
     "source": "wonder-ballroom"
-  },
-  {
-    "id": "auto-9c070f44a30a6e072c87b16b",
-    "artist": "Crystal Ballroom History & Art Tour",
-    "date": "2026-12-06",
-    "time": "10:00",
-    "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/279671-crystal-ballroom-history-art-tour/",
-    "source": "crystal-ballroom"
   },
   {
     "id": "auto-a239a47ad46572c923388206",
@@ -365,15 +336,6 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
     "summary": "We're inviting you to join us for a new monthly event series that provides a warm space for gay people to learn, jam, and connect with other artists in the area. Inclusivity is at the heart of our ethos so queers of…"
-  },
-  {
-    "id": "auto-6cada2a37442f5c4d0ae71c0",
-    "artist": "Crystal Ballroom History & Art Tour",
-    "date": "2026-12-10",
-    "time": "10:00",
-    "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/279670-crystal-ballroom-history-art-tour/",
-    "source": "crystal-ballroom"
   },
   {
     "id": "auto-8c3def3144c1dae3b487144a",
@@ -716,15 +678,6 @@
     "summary": "Join us to build HAGIWO's MOD2, a flexible reprogrammable DIY Eurorack Module. This compact 8hp open source module is able to flexibly swap between several premade firmwares including a sample player, individual…"
   },
   {
-    "id": "auto-9dba68f77c94b02c37c66687",
-    "artist": "Crystal Ballroom History & Art Tour",
-    "date": "2026-12-20",
-    "time": "10:00",
-    "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/279667-crystal-ballroom-history-art-tour/",
-    "source": "crystal-ballroom"
-  },
-  {
     "id": "auto-8f87e85f2440b38b627029ca",
     "artist": "The Shivas",
     "date": "2026-12-20",
@@ -774,15 +727,6 @@
     "summary": "All women and non-binary folks are welcome to join us for a monthly event series that encourages learning together, jam together, and connect with other artists in the area. We want to create a welcoming environment…"
   },
   {
-    "id": "auto-9459c5814b85fd007d26feee",
-    "artist": "Crystal Ballroom History & Art Tour",
-    "date": "2026-12-24",
-    "time": "10:00",
-    "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/279666-crystal-ballroom-history-art-tour/",
-    "source": "crystal-ballroom"
-  },
-  {
     "id": "auto-360ed4b970f4085b8fbe74a8",
     "artist": "Member Drop-In Hours",
     "date": "2026-12-24",
@@ -801,24 +745,6 @@
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/70741866/holiday-rehab-comedy-show-portland-mississippi-studios",
     "source": "mississippi-studios"
-  },
-  {
-    "id": "auto-d9fc6abc0f65c3db1f91fd5a",
-    "artist": "Crystal Ballroom History & Art Tour",
-    "date": "2026-12-27",
-    "time": "10:00",
-    "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/279665-crystal-ballroom-history-art-tour/",
-    "source": "crystal-ballroom"
-  },
-  {
-    "id": "auto-f7cca24cc0ebcd6c4b13ab16",
-    "artist": "Crystal Ballroom History & Art Tour",
-    "date": "2026-12-31",
-    "time": "10:00",
-    "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/279669-crystal-ballroom-history-art-tour/",
-    "source": "crystal-ballroom"
   },
   {
     "id": "auto-476e9ba089d0f9f8d3ef0804",
@@ -931,6 +857,15 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-5a65eecc8b107ba12b6ffad1",
+    "artist": "Crystal Ballroom History & Art Tour",
+    "date": "2027-01-07",
+    "time": "10:00",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/279672-crystal-ballroom-history-art-tour/",
+    "source": "crystal-ballroom"
+  },
+  {
     "id": "auto-a4fe73d5ec6a7b91ad356fd7",
     "artist": "Jacqueline Hyde (EP Release)",
     "date": "2027-01-07",
@@ -996,6 +931,15 @@
     "source": "wonder-ballroom"
   },
   {
+    "id": "auto-9d88c9c221f304bbdb3f565f",
+    "artist": "Crystal Ballroom History & Art Tour",
+    "date": "2027-01-10",
+    "time": "10:00",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/279671-crystal-ballroom-history-art-tour/",
+    "source": "crystal-ballroom"
+  },
+  {
     "id": "auto-9bcc12fe1398a908bc3bc307",
     "artist": "Anna von Hausswolff: Iconoclasts Tour",
     "date": "2027-01-11",
@@ -1021,6 +965,15 @@
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/79948629/local-love-letter-32unspeakable-carnage-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-e8bc184dde2d3a7ae0440b6c",
+    "artist": "Crystal Ballroom History & Art Tour",
+    "date": "2027-01-14",
+    "time": "10:00",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/279670-crystal-ballroom-history-art-tour/",
+    "source": "crystal-ballroom"
   },
   {
     "id": "auto-1960f6d9251199666ebd2cf4",
@@ -1077,6 +1030,15 @@
     "source": "polaris-hall"
   },
   {
+    "id": "auto-463218d78e225bb164c356f3",
+    "artist": "George Saunders With Keith Rosson",
+    "date": "2027-01-19",
+    "time": "19:30",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/79543094/george-saunders-with-keith-rosson-portland-revolution-hall",
+    "source": "revolution-hall"
+  },
+  {
     "id": "auto-3d330c21815ca7f3fbfd33d5",
     "artist": "Carmen Christopher",
     "date": "2027-01-20",
@@ -1084,6 +1046,15 @@
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/89316186/carmen-christopher-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-510087040846c419f4f4121a",
+    "artist": "Crystal Ballroom History & Art Tour",
+    "date": "2027-01-21",
+    "time": "10:00",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/279667-crystal-ballroom-history-art-tour/",
+    "source": "crystal-ballroom"
   },
   {
     "id": "auto-c69fd3a7d948d679f2ee0d12",
@@ -1149,6 +1120,15 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-8f3564816c47eb7e31782162",
+    "artist": "Crystal Ballroom History & Art Tour",
+    "date": "2027-01-24",
+    "time": "10:00",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/279666-crystal-ballroom-history-art-tour/",
+    "source": "crystal-ballroom"
+  },
+  {
     "id": "auto-9897d6afb7fc36701bbbde48",
     "artist": "Sam Burton",
     "date": "2027-01-26",
@@ -1156,6 +1136,15 @@
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/39215187/sam-burton-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-ae098f68a1224ebf018eac7a",
+    "artist": "Crystal Ballroom History & Art Tour",
+    "date": "2027-01-28",
+    "time": "10:00",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/279665-crystal-ballroom-history-art-tour/",
+    "source": "crystal-ballroom"
   },
   {
     "id": "auto-38e017c5b24fac6c5574e1dc",
@@ -1185,6 +1174,15 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-5d8d75a0d30893693b4cd0ef",
+    "artist": "Nat & Alex Wolff - The Soon Tour",
+    "date": "2027-01-29",
+    "time": "20:00",
+    "venueId": "polaris-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/79718693",
+    "source": "polaris-hall"
+  },
+  {
     "id": "auto-0ff2c058a9be753d67a5ffa5",
     "artist": "Portland’s Folk Festival",
     "date": "2027-01-30",
@@ -1210,6 +1208,15 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/33087462/bad-suns-disappear-herea-ten-year-celebration-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-2760a62e088f4182c961b27a",
+    "artist": "Crystal Ballroom History & Art Tour",
+    "date": "2027-01-31",
+    "time": "10:00",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/279669-crystal-ballroom-history-art-tour/",
+    "source": "crystal-ballroom"
   },
   {
     "id": "auto-9a5f97e05a67a6b4c2c8b1f8",
@@ -1327,6 +1334,15 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/56319253/michael-shannon-jason-narducy-and-friends-play-rems-document-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-500efec3ba02802f2987cacd",
+    "artist": "The 2027 Portland Mardi Gras Ball",
+    "date": "2027-02-06",
+    "time": "19:00",
+    "venueId": "wonder-ballroom",
+    "ticketUrl": "https://wonderballroom.com/event/the-2027-portland-mardi-gras-ball/wonder-ballroom/portland-oregon/",
+    "source": "wonder-ballroom"
   },
   {
     "id": "auto-66921ed5e5dd5898364e3e52",
@@ -1606,6 +1622,15 @@
     "venueId": "doug-fir",
     "ticketUrl": "https://dougfirlounge.com/event/cloud-nothings/doug-fir/portland-oregon/",
     "source": "doug-fir"
+  },
+  {
+    "id": "auto-56eb68c2fe7d7f00d5028cd7",
+    "artist": "An Evening with Low Cut Connie (SOLO)",
+    "date": "2027-02-24",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/76985740/an-evening-with-low-cut-connie-solo-portland-mississippi-studios",
+    "source": "mississippi-studios"
   },
   {
     "id": "auto-cf527a7ce2a6cfc8337e454f",
@@ -1889,6 +1914,15 @@
     "source": "wonder-ballroom"
   },
   {
+    "id": "auto-b8fa433c1589048387e1f1a4",
+    "artist": "Sparrow Smith and the Resonant Rogues",
+    "date": "2027-03-07",
+    "time": "20:00",
+    "venueId": "polaris-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/30903177",
+    "source": "polaris-hall"
+  },
+  {
     "id": "auto-74cc0e58aa79d77490923d7a",
     "artist": "SOLD OUT: CHVRCHES - LIVE 2027",
     "date": "2027-03-07",
@@ -1941,6 +1975,15 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/279010-braxton-keith/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-414c9bd6a29aae9b44bf2a73",
+    "artist": "Holy Fawn",
+    "date": "2027-03-10",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/67958557/holy-fawn-portland-mississippi-studios",
+    "source": "mississippi-studios"
   },
   {
     "id": "auto-042a5b71f3be751bb19a473a",
@@ -2159,6 +2202,15 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-6c2dc6babfe99c37cfec2747",
+    "artist": "Yoke Lore – Kisses + Fists Tour",
+    "date": "2027-03-23",
+    "time": "20:00",
+    "venueId": "wonder-ballroom",
+    "ticketUrl": "https://wonderballroom.com/event/yoke-lore-kisses-fists-tour/wonder-ballroom/portland-oregon/",
+    "source": "wonder-ballroom"
+  },
+  {
     "id": "auto-7f904d97cf3a5d77d692c59b",
     "artist": "Islandman",
     "date": "2027-03-24",
@@ -2348,6 +2400,15 @@
     "source": "doug-fir"
   },
   {
+    "id": "auto-022b5fe12f90b85ba8db9609",
+    "artist": "The Braymores",
+    "date": "2027-03-31",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/31536223/the-braymores-portland-mississippi-studios",
+    "source": "mississippi-studios"
+  },
+  {
     "id": "auto-1377aa4c74b0513e0aabd3f8",
     "artist": "Worldpeace DMT",
     "date": "2027-03-31",
@@ -2408,6 +2469,15 @@
     "time": "19:00",
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/68185498/michellewolfbest-job-in-the-world-portland-revolution-hall",
+    "source": "revolution-hall"
+  },
+  {
+    "id": "auto-51bf68a4b5e05b7081ecb20e",
+    "artist": "Michelle Wolf: Best Job in the World (Late Show)",
+    "date": "2027-04-03",
+    "time": "21:30",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/30181435/michellewolfbest-job-in-the-world-late-show-portland-revolution-hall",
     "source": "revolution-hall"
   },
   {
@@ -3066,6 +3136,15 @@
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/38357185/vlad-holiday-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-430e52076370e335fb10b9a0",
+    "artist": "Joshua Slone",
+    "date": "2027-07-24",
+    "time": "19:30",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/280606-joshua-slone/",
+    "source": "crystal-ballroom"
   },
   {
     "id": "auto-86375e5b0e286ab014db71c5",
