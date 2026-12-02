@@ -1383,6 +1383,15 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-d48d3ad95748612d19d3cf14",
+    "artist": "CIARAN",
+    "date": "2027-02-13",
+    "time": "21:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/ciaran/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
     "id": "auto-35dde52479e233c73bfd8152",
     "artist": "Frankie Quiñones - Good Vibes Only Tour",
     "date": "2027-02-13",
@@ -1437,6 +1446,15 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-08d5cfeb5770ea15afb45864",
+    "artist": "Horse Feathers",
+    "date": "2027-02-18",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/horse-feathers/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
     "id": "auto-b34d6f4962842dcd18584367",
     "artist": "Kendall Lujan (Album Release)",
     "date": "2027-02-18",
@@ -1453,6 +1471,15 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/279149-trampled-by-turtles/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-f2cf056cb8d17bc75743ef32",
+    "artist": "Horse Feathers",
+    "date": "2027-02-19",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/horse-feathers-2/doug-fir/portland-oregon/",
+    "source": "doug-fir"
   },
   {
     "id": "auto-6696198d78c520b701fb764a",
@@ -1482,6 +1509,15 @@
     "source": "wonder-ballroom"
   },
   {
+    "id": "auto-697f4df80c29ded58b8a7e2e",
+    "artist": "Deerhoof",
+    "date": "2027-02-20",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/deerhoof/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
     "id": "auto-8a7b1dabb0f6eae241b98343",
     "artist": "Ryan Conner",
     "date": "2027-02-20",
@@ -1509,6 +1545,15 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-eb9fa1237c8ef5907a0a7135",
+    "artist": "Deerhoof",
+    "date": "2027-02-21",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/deerhoof-2/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
     "id": "auto-cb100cfe7b48dcc967e175f3",
     "artist": "@",
     "date": "2027-02-21",
@@ -1525,6 +1570,15 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/277205-sylvan-esso/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-dde92c70ce3800620f63b5ba",
+    "artist": "Sylvan Esso (DJ Set)",
+    "date": "2027-02-22",
+    "time": "22:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/sylvan-esso-dj-set/doug-fir/portland-oregon/",
+    "source": "doug-fir"
   },
   {
     "id": "auto-fa064f3ed327b6735e57ce32",
@@ -1545,6 +1599,15 @@
     "source": "polaris-hall"
   },
   {
+    "id": "auto-d9b79879bf089fb64f8618ee",
+    "artist": "Cloud Nothings",
+    "date": "2027-02-24",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/cloud-nothings/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
     "id": "auto-cf527a7ce2a6cfc8337e454f",
     "artist": "Dirtwire",
     "date": "2027-02-25",
@@ -1552,6 +1615,15 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/280198-dirtwire/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-01c5bafd11b67e01c353dc98",
+    "artist": "STRFKR (DJ Set)",
+    "date": "2027-02-25",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/strfkr-dj-set/doug-fir/portland-oregon/",
+    "source": "doug-fir"
   },
   {
     "id": "auto-03e9e3c5b44e9bb8bdb96e2a",
@@ -1590,6 +1662,24 @@
     "source": "polaris-hall"
   },
   {
+    "id": "auto-4c973b78b5b237126f21946b",
+    "artist": "Stephen Malkmus",
+    "date": "2027-02-27",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/stephen-malkmus/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
+    "id": "auto-d77d6d3640ed987c8bba4acf",
+    "artist": "Stephen Malkmus 3-SHOW PACKAGE",
+    "date": "2027-02-27",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/stephen-malkmus-3-show-package/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
     "id": "auto-d07d95915c034de1d215c78c",
     "artist": "Syd & Olivia Talk Sh*t",
     "date": "2027-02-27",
@@ -1608,6 +1698,15 @@
     "source": "wonder-ballroom"
   },
   {
+    "id": "auto-51300cee3dce5260d830cd6a",
+    "artist": "Stephen Malkmus",
+    "date": "2027-02-28",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/stephen-malkmus-2/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
     "id": "auto-ccfebd94ba8e3553f2c75537",
     "artist": "Jack Kays – Jack Kays And His Band",
     "date": "2027-02-28",
@@ -1615,6 +1714,15 @@
     "venueId": "wonder-ballroom",
     "ticketUrl": "https://wonderballroom.com/event/jack-kays-jack-kays-and-his-band/wonder-ballroom/portland-oregon/",
     "source": "wonder-ballroom"
+  },
+  {
+    "id": "auto-6d82a5b5a1e3558f72e35144",
+    "artist": "Stephen Malkmus",
+    "date": "2027-03-01",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/stephen-malkmus-3/doug-fir/portland-oregon/",
+    "source": "doug-fir"
   },
   {
     "id": "auto-1206dc51b0322b55bb6de380",
@@ -1844,6 +1952,15 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-76d1d2ce6b6e62bfd32815ef",
+    "artist": "Brant Bjork",
+    "date": "2027-03-11",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/brant-bjork/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
     "id": "auto-9272b6d46bea9c7afcbda060",
     "artist": "The Body & Cel Genesis",
     "date": "2027-03-11",
@@ -1860,6 +1977,15 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/75262409/oteil-friends-featuring-steve-kimockjason-crosbylamar-williams-jrjohnny-kimocktom-guarna-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-a8b1cee86f3ee2369558aa54",
+    "artist": "Ural Thomas & The Pain",
+    "date": "2027-03-12",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/ural-thomas-the-pain/doug-fir/portland-oregon/",
+    "source": "doug-fir"
   },
   {
     "id": "auto-48fb88d7502667baece64e03",
@@ -2006,6 +2132,15 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-b5ad8966d12d30396297a065",
+    "artist": "Forrest Nolan – Indie Movie Soundtrack Live",
+    "date": "2027-03-21",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/forrest-nolan-indie-movie-soundtrack-live/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
     "id": "auto-347ea220d847d3f1025162b2",
     "artist": "All My Friends Tour with Pivot Gang",
     "date": "2027-03-21",
@@ -2033,6 +2168,15 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-e85dcf52d7288299ff36054b",
+    "artist": "Victor Jones – Broken Brain Tour",
+    "date": "2027-03-25",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/victor-jones-broken-brain-tour/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
     "id": "auto-a6af6fd8eedc7a8a65eacb9e",
     "artist": "Vacations - Pursuit of Anything Tour",
     "date": "2027-03-25",
@@ -2051,6 +2195,24 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-2bd738bfb8b983e79599ca34",
+    "artist": "Garcia Birthday Band",
+    "date": "2027-03-26",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/garcia-birthday-band/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
+    "id": "auto-f56a863656a4435d212b92b7",
+    "artist": "Garcia Birthday Band 2-SHOW PACKAGE",
+    "date": "2027-03-26",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/garcia-birthday-band-2-show-package/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
     "id": "auto-9664692007a284c7bf10a78e",
     "artist": "Charlotte Adigéry & Bolis Pupul - Mainland Madinina",
     "date": "2027-03-26",
@@ -2067,6 +2229,15 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/99582487/daniel-donatos-cosmic-country-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-a708b895f27a08ee7b971f8a",
+    "artist": "Garcia Birthday Band",
+    "date": "2027-03-27",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/garcia-birthday-band-2/doug-fir/portland-oregon/",
+    "source": "doug-fir"
   },
   {
     "id": "auto-c00a9c6381905adf48384a4e",
@@ -2114,6 +2285,15 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-c0bf7eb71398f81b2fdf6195",
+    "artist": "Delivery",
+    "date": "2027-03-29",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/delivery/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
     "id": "auto-a738d32e5cbcf02aab9329fc",
     "artist": "Rikas North America 2027",
     "date": "2027-03-29",
@@ -2157,6 +2337,15 @@
     "venueId": "polaris-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/55888947",
     "source": "polaris-hall"
+  },
+  {
+    "id": "auto-4d516bfde6cb620a04e92026",
+    "artist": "Flooding + Her New Knife",
+    "date": "2027-03-31",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/flooding-her-new-knife/doug-fir/portland-oregon/",
+    "source": "doug-fir"
   },
   {
     "id": "auto-1377aa4c74b0513e0aabd3f8",
@@ -2229,6 +2418,15 @@
     "venueId": "wonder-ballroom",
     "ticketUrl": "https://wonderballroom.com/event/gang-of-youths/wonder-ballroom/portland-oregon/",
     "source": "wonder-ballroom"
+  },
+  {
+    "id": "auto-6ee4cf0dc21f64cc36f0350f",
+    "artist": "Gotts Street Park Presents: Somewhere Here Tour 2027 USA",
+    "date": "2027-04-05",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/gotts-street-park-presents-somewhere-here-tour-2027-usa/doug-fir/portland-oregon/",
+    "source": "doug-fir"
   },
   {
     "id": "auto-b1afbcee06559011d6492032",
@@ -2429,6 +2627,24 @@
     "source": "wonder-ballroom"
   },
   {
+    "id": "auto-57d2c816ec49df308acf17b8",
+    "artist": "Quasi",
+    "date": "2027-04-23",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/quasi/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
+    "id": "auto-dc244b388f026b187298118d",
+    "artist": "Quasi",
+    "date": "2027-04-24",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/quasi-2/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
     "id": "auto-8718835d3974d05bca294092",
     "artist": "An Evening with Matt Nathanson - To The Point Solo Tour 2027 (Night 1)",
     "date": "2027-04-24",
@@ -2483,6 +2699,15 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-a84e94c76471bea2956fc573",
+    "artist": "The Palms",
+    "date": "2027-04-27",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/the-palms/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
     "id": "auto-f45686e964e06a374a96d86d",
     "artist": "Ron Gallo",
     "date": "2027-04-27",
@@ -2517,6 +2742,15 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/279373-ricky-montgomery-the-monty-tour/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-2b6f0286ee6c4b79a3ea212b",
+    "artist": "Earth Tongue",
+    "date": "2027-05-04",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/earth-tongue/doug-fir/portland-oregon/",
+    "source": "doug-fir"
   },
   {
     "id": "auto-94dcf039458b2b86161842da",
@@ -2708,6 +2942,24 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-9d33e11f8dfa12a63fd5540e",
+    "artist": "Jerry’s Middle Finger",
+    "date": "2027-05-21",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/jerrys-middle-finger/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
+    "id": "auto-d1db2710e90eb386d064cf29",
+    "artist": "Jerry’s Middle Finger",
+    "date": "2027-05-22",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/jerrys-middle-finger-2/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
     "id": "auto-435239baf2376486571aa7ee",
     "artist": "Angus & Julia Stone - Karaoke Bar World Tour",
     "date": "2027-05-27",
@@ -2715,6 +2967,15 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/76976454/angus-julia-stone-karaoke-bar-world-tour-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-a1e508eb0acc4422c75fd894",
+    "artist": "The Apricots",
+    "date": "2027-05-28",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/the-apricots/doug-fir/portland-oregon/",
+    "source": "doug-fir"
   },
   {
     "id": "auto-1fbb0faf0962f321a75630d1",
@@ -2735,6 +2996,15 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-cfb36c72c203e19c273755fe",
+    "artist": "Blitzen Trapper",
+    "date": "2027-06-04",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/blitzen-trapper/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
     "id": "auto-1a85ef37b0a92a35d1dd1692",
     "artist": "An evening with They Might Be Giants",
     "date": "2027-06-05",
@@ -2742,6 +3012,15 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/279493-an-evening-with-they-might-be-giants/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-b935455309ca3113822e4549",
+    "artist": "Blitzen Trapper",
+    "date": "2027-06-05",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/blitzen-trapper-2/doug-fir/portland-oregon/",
+    "source": "doug-fir"
   },
   {
     "id": "auto-ca5d159b954fee9c09a7e732",

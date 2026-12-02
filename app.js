@@ -6,6 +6,7 @@ const VENUES=[
  {id:'polaris-hall',name:'Polaris Hall',address:'635 N Killingsworth Ct, Portland, OR 97217',website:'https://www.polarishall.com/',description:'An intimate concert venue in North Portland.'},
  {id:'synth-library-portland',name:'Synth Library Portland (S1)',address:'123 NE 3rd Ave, Suite 012, Portland, OR 97232',website:'https://www.synthlibraryportland.org/events',description:'Electronic music workshops, performances, and community events. Check each listing for registration and location.'},
  {id:'age-of-reflections',name:'Age of Reflections',address:'Various Portland venues',website:'https://ageofreflections.com/Calendar',description:'An immersive concert series. See each listing for the performance venue.'},
+ {id:'doug-fir',name:'Doug Fir Lounge',address:'Portland, OR',website:'https://dougfirlounge.com/',description:'Live music in Portland’s Central Eastside.'},
  {id:'wonder-ballroom',name:'Wonder Ballroom',address:'128 NE Russell St, Portland, OR 97212',website:'https://wonderballroom.com/',description:'A concert hall in Portland’s Eliot neighborhood.'}
 ];
 const KEY='portland-live-edits-v1';let baseShows=[],shows=[],selectedWeek=startWeek(portlandToday()),selectedVenue='all',editingId=null;

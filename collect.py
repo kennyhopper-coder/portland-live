@@ -21,6 +21,7 @@ SITES = {
     "crystal-ballroom": "https://www.crystalballroompdx.com/wp-json/tribe/events/v1/events?per_page=50",
     "synth-library-portland": "https://www.synthlibraryportland.org/events",
     "age-of-reflections": "https://ageofreflections.com/Calendar",
+    "doug-fir": "https://dougfirlounge.com/events/",
     "wonder-ballroom": "https://wonderballroom.com/events/",
 }
 
@@ -76,7 +77,7 @@ def reflection_rows(doc, url):
 def rows(venue, today):
     url = SITES[venue]
     visited = set()
-    wonder_pages = set()
+    calendar_pages = set()
     while url:
         if url in visited or urlsplit(url).hostname != urlsplit(SITES[venue]).hostname:
             raise ValueError("Unexpected calendar pagination")
@@ -114,17 +115,25 @@ def rows(venue, today):
                     summary = summary[:217].rsplit(" ", 1)[0] + "…"
                 yield (link.text_content(), start.date(), start.strftime("%H:%M") if "T" in stamp else "",
                        urljoin(SITES[venue], link.get("href")), location, summary)
-        elif venue == "wonder-ballroom":
+        elif venue in ("wonder-ballroom", "doug-fir"):
             cards = nodes(doc, "eventWrapper")
             signature = tuple(value(card,'.//a[@id="eventTitle"]/@href') for card in cards)
-            if signature in wonder_pages:
+            if signature in calendar_pages:
                 break
-            wonder_pages.add(signature)
+            calendar_pages.add(signature)
             if not cards and len(visited)>1:
                 break
             for card in cards:
                 link = card.xpath('.//a[@id="eventTitle"]')[0]
-                if "/wonder-ballroom/" in link.get("href"):
+                if venue == "doug-fir":
+                    if "/doug-fir/" not in link.get("href"):
+                        continue
+                    month = value(card, 'preceding::span[contains(@class,"rhp-events-list-separator-month")][1]')
+                    label = value(card, './/*[@id="eventDate"]')
+                    date = parse(f"{label} {month.split()[-1]}").date()
+                    time = show_time(value(card, './/*[contains(@class,"eventDoorStartDate")]'))
+                    yield link.text_content(), date, time, link.get("href")
+                elif "/wonder-ballroom/" in link.get("href"):
                     yield link.text_content().strip(), parse(value(card,'.//*[@id="eventDate"]')).date(), show_time(value(card,'.//*[contains(@class,"eventDoorStartDate")]')), link.get("href")
             url = value(doc,'//link[@rel="next"]/@href')
         elif venue == "polaris-hall":
