@@ -410,6 +410,15 @@
     "summary": "We're inviting you to join us for a new monthly event series that provides a warm space for gay people to learn, jam, and connect with other artists in the area. Inclusivity is at the heart of our ethos so queers of…"
   },
   {
+    "id": "auto-57a4bf36ae96962d7e1918bc",
+    "artist": "Spike and the Gimme Gimmes",
+    "date": "2026-12-09",
+    "time": "20:00",
+    "venueId": "wonder-ballroom",
+    "ticketUrl": "https://wonderballroom.com/event/spike-and-the-gimme-gimmes/wonder-ballroom/portland-oregon/",
+    "source": "wonder-ballroom"
+  },
+  {
     "id": "auto-8c3def3144c1dae3b487144a",
     "artist": "Angine De Poitrine",
     "date": "2026-12-10",
@@ -1381,6 +1390,15 @@
     "source": "holocene"
   },
   {
+    "id": "auto-cbd946639b5f658aeb63d44e",
+    "artist": "Pocket",
+    "date": "2027-01-27",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/93703921/pocket-portland-mississippi-studios",
+    "source": "mississippi-studios"
+  },
+  {
     "id": "auto-ae098f68a1224ebf018eac7a",
     "artist": "Crystal Ballroom History & Art Tour",
     "date": "2027-01-28",
@@ -1631,6 +1649,15 @@
     "venueId": "wonder-ballroom",
     "ticketUrl": "https://wonderballroom.com/event/the-2027-portland-mardi-gras-ball/wonder-ballroom/portland-oregon/",
     "source": "wonder-ballroom"
+  },
+  {
+    "id": "auto-aa7144ba43ca6fb469974fdd",
+    "artist": "Jeremiah Coughlan’s Super Cool Sunday Live Special Taping",
+    "date": "2027-02-07",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/69253819/jeremiah-coughlans-super-cool-sunday-live-special-taping-portland-mississippi-studios",
+    "source": "mississippi-studios"
   },
   {
     "id": "auto-66921ed5e5dd5898364e3e52",
@@ -2018,6 +2045,15 @@
     "venueId": "polaris-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/79230493",
     "source": "polaris-hall"
+  },
+  {
+    "id": "auto-ab431cebf1c74da3f25d3b66",
+    "artist": "Stomptown",
+    "date": "2027-02-27",
+    "time": "19:00",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/280683-stomptown/",
+    "source": "crystal-ballroom"
   },
   {
     "id": "auto-4c973b78b5b237126f21946b",
@@ -2562,12 +2598,12 @@
     "source": "holocene"
   },
   {
-    "id": "auto-b5ad8966d12d30396297a065",
-    "artist": "Forrest Nolan – Indie Movie Soundtrack Live",
+    "id": "auto-8d8ba9e4ac8a9485e4ff38e1",
+    "artist": "Forrest Nolan",
     "date": "2027-03-21",
     "time": "20:00",
     "venueId": "doug-fir",
-    "ticketUrl": "https://dougfirlounge.com/event/forrest-nolan-indie-movie-soundtrack-live/doug-fir/portland-oregon/",
+    "ticketUrl": "https://dougfirlounge.com/event/forrest-nolan/doug-fir/portland-oregon/",
     "source": "doug-fir"
   },
   {
@@ -2859,6 +2895,15 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-8e60846110ea0aa40062f3a7",
+    "artist": "Fat Dog",
+    "date": "2027-04-02",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/fat-dog/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
     "id": "auto-47426b6e3088ab7365a32951",
     "artist": "Radio Free Alice",
     "date": "2027-04-02",
@@ -2913,12 +2958,12 @@
     "source": "holocene"
   },
   {
-    "id": "auto-6ee4cf0dc21f64cc36f0350f",
-    "artist": "Gotts Street Park Presents: Somewhere Here Tour 2027 USA",
+    "id": "auto-146d96531c459dacd5db3d2b",
+    "artist": "Gotts Street Park",
     "date": "2027-04-05",
     "time": "20:00",
     "venueId": "doug-fir",
-    "ticketUrl": "https://dougfirlounge.com/event/gotts-street-park-presents-somewhere-here-tour-2027-usa/doug-fir/portland-oregon/",
+    "ticketUrl": "https://dougfirlounge.com/event/gotts-street-park/doug-fir/portland-oregon/",
     "source": "doug-fir"
   },
   {
@@ -3181,6 +3226,15 @@
     "venueId": "polaris-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/41106184",
     "source": "polaris-hall"
+  },
+  {
+    "id": "auto-8b038c742fe8a599fbe52e4c",
+    "artist": "THE CALIFORNIA HONEYDROPS - DOWN HOME TOUR 2027",
+    "date": "2027-04-25",
+    "time": "20:00",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/86241567/the-california-honeydrops-down-home-tour-2027-portland-revolution-hall",
+    "source": "revolution-hall"
   },
   {
     "id": "auto-547603b0762d73c6bb6f7c5a",
@@ -3621,6 +3675,15 @@
     "time": "20:00",
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/34434662/osees-portland-revolution-hall",
+    "source": "revolution-hall"
+  },
+  {
+    "id": "auto-4b6746758c6fb31b8a902c61",
+    "artist": "WINDHAND",
+    "date": "2027-09-15",
+    "time": "20:30",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/51765052/windhand-portland-revolution-hall",
     "source": "revolution-hall"
   },
   {
