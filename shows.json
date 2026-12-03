@@ -1,34 +1,5 @@
 [
   {
-    "id": "auto-c4bbf62f5d7d5500a011bdf4",
-    "artist": "Tommy Fleece: Live. Loud. Ultrasonic. Tour",
-    "date": "2026-12-02",
-    "time": "19:00",
-    "venueId": "holocene",
-    "ticketUrl": "https://www.holocene.org/events/2026-12-02-tommy-fleece-live-loud-ultrasonic-tour-w-reserv",
-    "source": "holocene"
-  },
-  {
-    "id": "auto-99aeb3e47fbffd7aaa17cf9f",
-    "artist": "Thoughts on Bowling",
-    "date": "2026-12-02",
-    "time": "20:00",
-    "venueId": "polaris-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/64205006",
-    "source": "polaris-hall"
-  },
-  {
-    "id": "auto-87bc2a0b76aa3a4800bb00bf",
-    "artist": "Synth DIY Meetup",
-    "date": "2026-12-02",
-    "time": "17:30",
-    "venueId": "synth-library-portland",
-    "ticketUrl": "https://www.synthlibraryportland.org/events/sdiymeetupndecember2nd",
-    "source": "synth-library-portland",
-    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
-    "summary": "Come join us at Synth Library Portland for a Synth DIY Meetup every two weeks.A place for SDIY folks to discuss their current projects, build, debug, and grow community together.While this isn't a place to drop off…"
-  },
-  {
     "id": "auto-fd598bbbe9ae8543f5b5052c",
     "artist": "Dirty Heads",
     "date": "2026-12-03",
@@ -863,7 +834,7 @@
     "id": "auto-5dbf91bf1759325455935360",
     "artist": "MAE.SUN 6th Annual Winter Solstice Party",
     "date": "2026-12-21",
-    "time": "",
+    "time": "20:00",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/78436853/maesun-6th-annual-winter-solstice-party-portland-mississippi-studios",
     "source": "mississippi-studios"
