@@ -21,6 +21,7 @@ SITES = {
     "crystal-ballroom": "https://www.crystalballroompdx.com/wp-json/tribe/events/v1/events?per_page=50",
     "synth-library-portland": "https://www.synthlibraryportland.org/events",
     "age-of-reflections": "https://ageofreflections.com/Calendar",
+    "holocene": "https://www.holocene.org/calendar",
     "doug-fir": "https://dougfirlounge.com/events/",
     "wonder-ballroom": "https://wonderballroom.com/events/",
 }
@@ -94,6 +95,17 @@ def rows(venue, today):
         doc = html.fromstring(json.loads(raw) if raw.lstrip().startswith(chr(34)) else raw)
         if venue == "age-of-reflections":
             yield from reflection_rows(doc, SITES[venue])
+        elif venue == "holocene":
+            for card in nodes(doc, "crow"):
+                link = nodes(card, "crow-title")[0].xpath(".//a")[0]
+                path = link.get("href")
+                stamp = re.search(r"/events/(\d{4}-\d{2}-\d{2})-", path)
+                if not stamp:
+                    raise ValueError(f"Missing Holocene event date in {path}")
+                date = datetime.fromisoformat(stamp[1]).date()
+                when = value(card, './/*[@class="crow-when"]')
+                tickets = value(card, './/a[contains(@class,"spec-buy")]/@href')
+                yield link.text_content(), date, show_time(when), urljoin(SITES[venue], tickets or path)
         elif venue == "synth-library-portland":
             cards = nodes(doc, "eventlist-event")
             if not cards:

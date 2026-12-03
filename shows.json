@@ -1,5 +1,14 @@
 [
   {
+    "id": "auto-c4bbf62f5d7d5500a011bdf4",
+    "artist": "Tommy Fleece: Live. Loud. Ultrasonic. Tour",
+    "date": "2026-12-02",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.holocene.org/events/2026-12-02-tommy-fleece-live-loud-ultrasonic-tour-w-reserv",
+    "source": "holocene"
+  },
+  {
     "id": "auto-99aeb3e47fbffd7aaa17cf9f",
     "artist": "Thoughts on Bowling",
     "date": "2026-12-02",
@@ -27,6 +36,15 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/279125-dirty-heads/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-7c40cf253fdaf3f805af286a",
+    "artist": "Una Noche De Bienestar ft. Barrio Mestizo",
+    "date": "2026-12-03",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/52044054/una-noche-de-bienestar-ft-barrio-mestizo-21-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-ef42420f7607350b76ceddad",
@@ -65,6 +83,24 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/278582-yule-benefit-tour-2026/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-ae597c101587c3aaae69de39",
+    "artist": "Renee Christine",
+    "date": "2026-12-04",
+    "time": "17:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/66675165/renee-christine-w-katy-and-the-null-sets-early-show-21-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
+    "id": "auto-e7a1739df4f0892c5c03b41e",
+    "artist": "Emo Nite at Holocene presented by Emo Nite LA",
+    "date": "2026-12-04",
+    "time": "21:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/95218364/emo-nite-at-holocene-presented-by-emo-nite-la-21-event-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-1348982b4158abc575e6247e",
@@ -110,6 +146,15 @@
     "venueId": "wonder-ballroom",
     "ticketUrl": "https://wonderballroom.com/event/new-constellations-it-comes-in-waves-tour/wonder-ballroom/portland-oregon/",
     "source": "wonder-ballroom"
+  },
+  {
+    "id": "auto-0485c561adf95ecb34e09d73",
+    "artist": "Global Based: 12 Year Anniversary",
+    "date": "2026-12-05",
+    "time": "22:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/62777213/global-based-12-year-anniversary-w-mijo-friends-21-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-a5c8e9ff2d4939fb5cc81b19",
@@ -179,6 +224,15 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-620344992b4b31e92fb939d7",
+    "artist": "Jeremiah Chiu",
+    "date": "2026-12-06",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/46707871/jeremiah-chiu-w-limanjaya-dj-cuica-21-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-669263c24b7f5fd12fe22315",
     "artist": "School of Rock Vancouver - Fall 2026 Mid-Season Showcase",
     "date": "2026-12-06",
@@ -242,6 +296,15 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/279127-cannons/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-95c9b4cc62eb5c7f2617e5bd",
+    "artist": "Father Of Peace",
+    "date": "2026-12-07",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/43232147/father-of-peace-the-year-of-madness-the-mystery-century-tour-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-81b5db81eed035450fcb0c0e",
@@ -309,6 +372,15 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-4f5defc7a783f57423ad029b",
+    "artist": "Salo // Psychic Guilt // Mourning Service",
+    "date": "2026-12-09",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/83125422/salo-psychic-guilt-mourning-service-21-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-edf2cccfd65c40c9e84a98b9",
     "artist": "Local Love Letter #31: Mary Eliza & Pillow Spiders",
     "date": "2026-12-09",
@@ -345,6 +417,15 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/277005-angine-de-poitrine/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-2ab0fd0741bdb1ddea37e780",
+    "artist": "daine",
+    "date": "2026-12-10",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/90460512/sold-out-daine-w-eilish-constance-all-ages-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-02d3f05bae108c2e357ce820",
@@ -394,6 +475,15 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-6e2b75b30adc76daba51c1c4",
+    "artist": "Candi Pop Christmas Party: A Girly Pop Dance Party",
+    "date": "2026-12-11",
+    "time": "21:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/78551275/candi-pop-christmas-party-a-girly-pop-dance-party-21-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-e2e5c9b7ee4363f3f74a965a",
     "artist": "SOLD OUT: Willi Carlisle - The Universal Bubba Tour",
     "date": "2026-12-11",
@@ -419,6 +509,15 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/69921224/desi-banksyour-favorite-cousin-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-aa7c5de72ecad80f60b2b44d",
+    "artist": "Santo Perreo: Reggaeton, Dembow, and Latin hits dance party",
+    "date": "2026-12-12",
+    "time": "21:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/99205532/santo-perreo-reggaeton-dembow-and-latin-hits-dance-party-21-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-2e69f1cc8fa3c2927182196f",
@@ -468,6 +567,15 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-1a7cadcd0af6ae1e175c6fcb",
+    "artist": "Josie Edwards",
+    "date": "2026-12-13",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/65149336/josie-edwards-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-94c90772d9f2a9a9a01c6830",
     "artist": "ML Johnson (Release Show)",
     "date": "2026-12-13",
@@ -495,6 +603,15 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, Oregon, 97232, United States",
     "summary": "In this hands-on workshop, we demonstrate generative composition techniques and breaks down evolving modular patches."
+  },
+  {
+    "id": "auto-b2a5b7d1d036ceff59cbcd40",
+    "artist": "The Moth StorySLAM: ANYTHING GOES",
+    "date": "2026-12-14",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/57391778/the-moth-storyslam-anything-goes-21-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-010ecba1c113731c0aff20fc",
@@ -573,6 +690,15 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-d193b26c795e1e31993b4405",
+    "artist": "FINGER HEART: THE K-POP NIGHT feat. DJ Emoji Heap & performance by Nikki NiHao",
+    "date": "2026-12-17",
+    "time": "20:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/62355048/finger-heart-the-k-pop-night-feat-dj-emoji-heap-performance-by-nikki-nihao-21-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-c7e019ed3b2ac3469379f932",
     "artist": "Portland Songwriters Guild: Holiday Hits Vol. 5",
     "date": "2026-12-17",
@@ -611,6 +737,15 @@
     "summary": "Drop-in hours for members of any tier to drop by the library every Thursday 4-8:30pm, no RSVP needed!"
   },
   {
+    "id": "auto-0306e4212f3a9959f6631717",
+    "artist": "SATISFACTION (EDM Throwbacks Party)",
+    "date": "2026-12-18",
+    "time": "21:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/45205401/satisfaction-edm-throwbacks-party-21-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-50caaee7ec68b835a3a88a93",
     "artist": "Nasalrod (7-Inch Release)",
     "date": "2026-12-18",
@@ -638,6 +773,15 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
     "summary": "In this brief in-person gathering you can learn about our organization, how to begin checking out gear from our lending program, and how to access all our member resources including weekly drop-in hours, studio…"
+  },
+  {
+    "id": "auto-a907a24fc9e9aeffe3d4b215",
+    "artist": "Laffy Taffy: Nice and Naughty Edition",
+    "date": "2026-12-19",
+    "time": "21:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/86956224/laffy-taffy-nice-and-naughty-edition-21-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-787e36af19ee66c678aa16c2",
@@ -676,6 +820,15 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
     "summary": "Join us to build HAGIWO's MOD2, a flexible reprogrammable DIY Eurorack Module. This compact 8hp open source module is able to flexibly swap between several premade firmwares including a sample player, individual…"
+  },
+  {
+    "id": "auto-c140453387a03040bec5d989",
+    "artist": "Gothmas: Constant Debauchery (Depeche Mode), Kiss Me Kiss Me Kiss Me (The Cure), Precious Machinery (Siouxsie and the Banshees)",
+    "date": "2026-12-20",
+    "time": "18:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/45458927/gothmas-constant-debauchery-depeche-mode-kiss-me-kiss-me-kiss-me-the-cure-precious-machinery-siouxsie-and-the-banshees-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-8f87e85f2440b38b627029ca",
@@ -756,6 +909,15 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-918b26142110461f32e84d5b",
+    "artist": "NEW YEAR, NEW DIVA: NYE DISCO SPA",
+    "date": "2026-12-31",
+    "time": "20:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/67735162/new-year-new-diva-nye-disco-spa-21-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-2d0ab21666fadd2001b9cf2a",
     "artist": "The Macks",
     "date": "2026-12-31",
@@ -821,6 +983,15 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-ffeb6d9cd7285c58446fae04",
+    "artist": "CUMBIATRON: THE CUMBIA RAVE",
+    "date": "2027-01-02",
+    "time": "21:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/95528223/cumbiatron-the-cumbia-rave-21-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-dd1058886e3aba3cf808d25f",
     "artist": "50 First Jokes",
     "date": "2027-01-02",
@@ -837,6 +1008,15 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/30191515/the-disco-biscuits-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-579bc4978f4e6c00f71c97d1",
+    "artist": "The Hugs // Brites // Tradie",
+    "date": "2027-01-03",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/57344181/the-hugs-brites-tradie-21-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-878fd5a527d70676cb423441",
@@ -884,6 +1064,15 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-ca8db0be236142dcc77bafb2",
+    "artist": "Party Girl: A Night of Party Girl Anthems",
+    "date": "2027-01-08",
+    "time": "21:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/60571175/party-girl-a-night-of-party-girl-anthems-21-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-4311150fc8cc47d40b291708",
     "artist": "Family Worship Center & White Lightning Co. (Album Release)",
     "date": "2027-01-08",
@@ -891,6 +1080,15 @@
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/65563353/family-worship-center-white-lightning-coalbum-release-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-05671026848cbb456adf783d",
+    "artist": "Spend The Night Presents: Portland Loves UK Garage",
+    "date": "2027-01-09",
+    "time": "22:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/68669551/spend-the-night-presents-portland-loves-uk-garage-21-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-7df1b92f86e58db284fcd0c0",
@@ -974,6 +1172,15 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/279670-crystal-ballroom-history-art-tour/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-658dec83b744b55450fe0b3c",
+    "artist": "CLUB SLAYYY: SLAYYYTER + HYPERPOP NIGHT 🐰",
+    "date": "2027-01-14",
+    "time": "21:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/53208442/club-slayyy-slayyyter-hyperpop-night-21-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-1960f6d9251199666ebd2cf4",
@@ -1075,6 +1282,15 @@
     "source": "polaris-hall"
   },
   {
+    "id": "auto-b76917b5fe9951a589529ad0",
+    "artist": "BOUND: A Dyke Dance",
+    "date": "2027-01-22",
+    "time": "21:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/77746382/bound-a-dyke-dance-21-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-41974067a30e60f24e44c8d8",
     "artist": "Taper's Choice",
     "date": "2027-01-22",
@@ -1100,6 +1316,24 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/279034-super-diamond-the-neil-diamond-tribute/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-c8209e33f04c4c178b60a660",
+    "artist": "Dungeons & Drag Queens",
+    "date": "2027-01-23",
+    "time": "17:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/40491785/dungeons-drag-queens-early-show-21-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
+    "id": "auto-1df8abf1743f9411540e0374",
+    "artist": "KLUB NOCTURNO: Haus Party Portland",
+    "date": "2027-01-23",
+    "time": "21:30",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/71986612/klub-nocturno-haus-party-portland-rock-en-espanol-cumbia-reggaeton-80s-new-wave-21-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-d07d19f086e924502763cfd3",
@@ -1138,6 +1372,15 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-fcc24d99352074a9afda201e",
+    "artist": "RENDER FAIRE 2027: FULL DUNGEON ACTIVATION, A Feast of Fools and NPCs feat. Morgan Garrett",
+    "date": "2027-01-27",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/39628518/render-faire-2027-full-dungeon-activation-a-feast-of-fools-and-npcs-feat-morgan-garrett-21-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-ae098f68a1224ebf018eac7a",
     "artist": "Crystal Ballroom History & Art Tour",
     "date": "2027-01-28",
@@ -1154,6 +1397,15 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/278536-fruition/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-2168242f44bcc0143f43bf0c",
+    "artist": "Madds Buckley 2026/2027 North American Tour",
+    "date": "2027-01-28",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/44368005/madds-buckley-2026-2027-north-american-tour-w-sparkbird-all-ages-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-a98f7c4ec96838231160c3cd",
@@ -1192,6 +1444,24 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-34f03f5d380b3049a6e5a0c4",
+    "artist": "Tessa Violet: There Will Be Joy",
+    "date": "2027-01-30",
+    "time": "17:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/71938595/tessa-violet-there-will-be-joy-album-release-show-early-show-all-ages-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
+    "id": "auto-1d85ac68711d5178b2867fc5",
+    "artist": "[BOO’D UP] THA RNB NITE",
+    "date": "2027-01-30",
+    "time": "21:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/47598337/boo-d-up-tha-rnb-nite-21-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-4d3d0816ad7962c4611bad78",
     "artist": "Cytrus",
     "date": "2027-01-30",
@@ -1228,6 +1498,15 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-6d108d7dc5ea45cd9a99c6d9",
+    "artist": "Tony Jupiter",
+    "date": "2027-02-02",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/47171298/tony-jupiter-21-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-1c2fff19ac46cb72bd62f27c",
     "artist": "Elephant Stone",
     "date": "2027-02-03",
@@ -1262,6 +1541,15 @@
     "venueId": "wonder-ballroom",
     "ticketUrl": "https://wonderballroom.com/event/rare-americans-welcome-to-crooked-city-tour/wonder-ballroom/portland-oregon/",
     "source": "wonder-ballroom"
+  },
+  {
+    "id": "auto-cdb206ad79498999c5ae0769",
+    "artist": "Romare (live)",
+    "date": "2027-02-04",
+    "time": "20:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/34393956/romare-live-w-limanjaya-oscurita-21-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-08750f83a82554d4ddb252a5",
@@ -1372,6 +1660,15 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-af6e37ae3c3d5c91b02dbbbe",
+    "artist": "paris jackson",
+    "date": "2027-02-11",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/30668154/paris-jackson-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-a089270d7f6ede2d82e2cf9f",
     "artist": "Abbie Gamboa",
     "date": "2027-02-12",
@@ -1408,6 +1705,15 @@
     "source": "doug-fir"
   },
   {
+    "id": "auto-53352951b0026925a6fb302e",
+    "artist": "Spend The Night Presents: Jacques Greene",
+    "date": "2027-02-13",
+    "time": "21:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/45782678/spend-the-night-presents-jacques-greene-jg-album-tour-21-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-35dde52479e233c73bfd8152",
     "artist": "Frankie Quiñones - Good Vibes Only Tour",
     "date": "2027-02-13",
@@ -1415,6 +1721,15 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/47279703/frankie-qui%C3%B1ones-good-vibes-only-tour-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-804da4cd3f997dafb2610a33",
+    "artist": "CITY POP Valentine's!! Japanese Boogie, J-jazz, & New Wave Night",
+    "date": "2027-02-14",
+    "time": "20:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/63418349/city-pop-valentine-s-japanese-boogie-j-jazz-new-wave-night-w-seaside-fm-joe-ball-21-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-09f3946c326f99f0dce6328a",
@@ -1570,6 +1885,15 @@
     "source": "doug-fir"
   },
   {
+    "id": "auto-82d7ef3b182a7419ce5380fa",
+    "artist": "Sylvie",
+    "date": "2027-02-21",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/41621050/sylvie-21-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-cb100cfe7b48dcc967e175f3",
     "artist": "@",
     "date": "2027-02-21",
@@ -1649,6 +1973,15 @@
     "venueId": "doug-fir",
     "ticketUrl": "https://dougfirlounge.com/event/strfkr-dj-set/doug-fir/portland-oregon/",
     "source": "doug-fir"
+  },
+  {
+    "id": "auto-c2a1c7a174c26649f5b29fa3",
+    "artist": "Amira Elfeky: It Was Only A Dream Tour",
+    "date": "2027-02-25",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/57626257/amira-elfeky-it-was-only-a-dream-tour-w-my-upside-down-meghan-curtin-all-ages-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-03e9e3c5b44e9bb8bdb96e2a",
@@ -1815,6 +2148,15 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-08d53303a4be0b7f7ba201ea",
+    "artist": "Brothel in Belize: Machine Machine Tour",
+    "date": "2027-03-04",
+    "time": "20:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/57724622/brothel-in-belize-machine-machine-tour-all-ages-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-c5fedab040b2e77f10008504",
     "artist": "Lilly Hiatt & Trever M. Keith",
     "date": "2027-03-04",
@@ -1876,6 +2218,15 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/56630167/tophouse-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-de5385493aadd6202602c34a",
+    "artist": "Sam Gendel + Sam Wilkes",
+    "date": "2027-03-06",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/55502710/sam-gendel-sam-wilkes-21-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-3f1498f629dce26c070c4692",
@@ -2103,6 +2454,15 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-e5010f7ea3e114a5691ef47f",
+    "artist": "Bo Staloch",
+    "date": "2027-03-16",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/38131370/bo-staloch-the-too-big-too-big-tour-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-cb656a6c5f33f71b45d20cc2",
     "artist": "Beach Bunny: Out of Office Tour",
     "date": "2027-03-16",
@@ -2137,6 +2497,15 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/35673579/teenage-fanclub-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-082ea2de541229c33396251d",
+    "artist": "MOVED TO WONDER BALLROOM: sophia stel: the greatest tour of all time",
+    "date": "2027-03-18",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/70319745/moved-to-wonder-ballroom-sophia-stel-the-greatest-tour-of-all-time-all-ages-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-662dd14169b0fd48fd3750c2",
@@ -2184,6 +2553,15 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-12153a0b58cf5edad604ea6a",
+    "artist": "Helena Deland",
+    "date": "2027-03-20",
+    "time": "17:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/62171577/helena-deland-early-show-21-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-b5ad8966d12d30396297a065",
     "artist": "Forrest Nolan – Indie Movie Soundtrack Live",
     "date": "2027-03-21",
@@ -2220,6 +2598,15 @@
     "source": "wonder-ballroom"
   },
   {
+    "id": "auto-92cead0850ab503e6ce87e96",
+    "artist": "JOHNNIE GUILBERT",
+    "date": "2027-03-24",
+    "time": "18:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/50716880/johnnie-guilbert-all-ages-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-7f904d97cf3a5d77d692c59b",
     "artist": "Islandman",
     "date": "2027-03-24",
@@ -2236,6 +2623,15 @@
     "venueId": "doug-fir",
     "ticketUrl": "https://dougfirlounge.com/event/victor-jones-broken-brain-tour/doug-fir/portland-oregon/",
     "source": "doug-fir"
+  },
+  {
+    "id": "auto-925266a050a2b2513118f0af",
+    "artist": "Video Game Rave",
+    "date": "2027-03-25",
+    "time": "21:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/86054663/video-game-rave-21-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-a6af6fd8eedc7a8a65eacb9e",
@@ -2299,6 +2695,15 @@
     "venueId": "doug-fir",
     "ticketUrl": "https://dougfirlounge.com/event/garcia-birthday-band-2/doug-fir/portland-oregon/",
     "source": "doug-fir"
+  },
+  {
+    "id": "auto-97387650829215435fbf017e",
+    "artist": "Meldrop",
+    "date": "2027-03-27",
+    "time": "17:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/89029941/meldrop-early-show-all-ages-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-c00a9c6381905adf48384a4e",
@@ -2499,6 +2904,15 @@
     "source": "wonder-ballroom"
   },
   {
+    "id": "auto-7783ccdd6b24e2ed79315613",
+    "artist": "Rocco: The Comedy Romantic Tour (Pt. 1)",
+    "date": "2027-04-04",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/92053030/rocco-the-comedy-romantic-tour-pt-1-all-ages-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-6ee4cf0dc21f64cc36f0350f",
     "artist": "Gotts Street Park Presents: Somewhere Here Tour 2027 USA",
     "date": "2027-04-05",
@@ -2596,6 +3010,15 @@
     "venueId": "wonder-ballroom",
     "ticketUrl": "https://wonderballroom.com/event/gus-dapperton-4-dear-life-tour/wonder-ballroom/portland-oregon/",
     "source": "wonder-ballroom"
+  },
+  {
+    "id": "auto-10ebf551d0c3dbb23e6b42c0",
+    "artist": "Jack & Jack",
+    "date": "2027-04-11",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/61640364/jack-jack-all-ages-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-414e3245ddec7fbe09808a92",
@@ -2704,6 +3127,15 @@
     "venueId": "wonder-ballroom",
     "ticketUrl": "https://wonderballroom.com/event/rescheduled-moved-to-hawthorne-theatre-sim-hooman-world-tour/wonder-ballroom/portland-oregon/",
     "source": "wonder-ballroom"
+  },
+  {
+    "id": "auto-4c8be78c2cae3f3ef158163d",
+    "artist": "DJ_Dave: Hardcore Software Tour",
+    "date": "2027-04-22",
+    "time": "21:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/73111126/dj-dave-hardcore-software-tour-21-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-57d2c816ec49df308acf17b8",
@@ -2832,6 +3264,15 @@
     "source": "doug-fir"
   },
   {
+    "id": "auto-4a8220c0adc9239885c74536",
+    "artist": "Terrian: Mad Big World Tour",
+    "date": "2027-05-04",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/95443127/terrian-mad-big-world-tour-all-ages-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-94dcf039458b2b86161842da",
     "artist": "The Chameleons",
     "date": "2027-05-04",
@@ -2929,6 +3370,15 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/280220-tori-kelly/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-6a260bc52b68badd9d2fbb8f",
+    "artist": "Ryley Walker",
+    "date": "2027-05-14",
+    "time": "17:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/36176248/ryley-walker-early-show-21-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-a873a70b605751ea7e60ad49",
@@ -3145,6 +3595,15 @@
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/38357185/vlad-holiday-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-0bb58d82bdcf632fd9ffc110",
+    "artist": "Boogie Belgique: Arcade Tour 2027",
+    "date": "2027-06-23",
+    "time": "20:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/62079453/boogie-belgique-arcade-tour-2027-21-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-430e52076370e335fb10b9a0",
