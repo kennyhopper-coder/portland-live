@@ -1,52 +1,5 @@
 [
   {
-    "id": "auto-fd598bbbe9ae8543f5b5052c",
-    "artist": "Dirty Heads",
-    "date": "2026-12-03",
-    "time": "20:00",
-    "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/279125-dirty-heads/",
-    "source": "crystal-ballroom"
-  },
-  {
-    "id": "auto-7c40cf253fdaf3f805af286a",
-    "artist": "Una Noche De Bienestar ft. Barrio Mestizo",
-    "date": "2026-12-03",
-    "time": "19:00",
-    "venueId": "holocene",
-    "ticketUrl": "https://www.etix.com/ticket/p/52044054/una-noche-de-bienestar-ft-barrio-mestizo-21-portland-holocene?partner_id=100",
-    "source": "holocene"
-  },
-  {
-    "id": "auto-ef42420f7607350b76ceddad",
-    "artist": "Fat, Evil Children",
-    "date": "2026-12-03",
-    "time": "20:00",
-    "venueId": "polaris-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/61233706",
-    "source": "polaris-hall"
-  },
-  {
-    "id": "auto-858a3f6c8600f564314d12a5",
-    "artist": "Dweezil Zappa DZ20: Like Father, Like Son",
-    "date": "2026-12-03",
-    "time": "20:00",
-    "venueId": "revolution-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/47430112/dweezil-zappa-dz20like-fatherlike-son-portland-revolution-hall",
-    "source": "revolution-hall"
-  },
-  {
-    "id": "auto-dd11f31f8a511b82243cd009",
-    "artist": "Member Drop-In Hours",
-    "date": "2026-12-03",
-    "time": "16:00",
-    "venueId": "synth-library-portland",
-    "ticketUrl": "https://www.synthlibraryportland.org/events/memberdrop-inhours-december3",
-    "source": "synth-library-portland",
-    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
-    "summary": "Drop-in hours for members of any tier to drop by the library every Thursday 4-8:30pm, no RSVP needed!"
-  },
-  {
     "id": "auto-521c581ac5cde1b34e8da6b7",
     "artist": "Yule Benefit Tour 2026",
     "date": "2026-12-04",
@@ -433,6 +386,17 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/32891845/live-wire-with-luke-burbank-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-ce11a8ba1efeda63accc9141",
+    "artist": "(Shortened Hours) Member Drop-In Hours",
+    "date": "2026-12-10",
+    "time": "16:00",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/memberdrop-inhours-december3-ymjgy",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
+    "summary": "See time info below as this event is different from our normal thursday drop in hours due to our fundaiser event later that evening."
   },
   {
     "id": "auto-31c1c685ed6df0aa79434f40",
@@ -871,10 +835,19 @@
     "summary": "Drop-in hours for members of any tier to drop by the library every Thursday 4-8:30pm, no RSVP needed!"
   },
   {
+    "id": "auto-c031edbf430a39d4548e023f",
+    "artist": "SNAP! '90s Dance Party!: Ugly Sweater Party",
+    "date": "2026-12-26",
+    "time": "20:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/74579624/snap-90s-dance-party-ugly-sweater-party-21-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-557e0215d298eb87b45fd354",
     "artist": "Holiday Rehab Comedy Show",
     "date": "2026-12-26",
-    "time": "",
+    "time": "19:30",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/70741866/holiday-rehab-comedy-show-portland-mississippi-studios",
     "source": "mississippi-studios"
@@ -1415,6 +1388,15 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-3f25de29370318543a3ef695",
+    "artist": "Port Velvet",
+    "date": "2027-01-29",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/59021946/port-velvet-portland-mississippi-studios",
+    "source": "mississippi-studios"
+  },
+  {
     "id": "auto-5d8d75a0d30893693b4cd0ef",
     "artist": "Nat & Alex Wolff - The Soon Tour",
     "date": "2027-01-29",
@@ -1492,7 +1474,7 @@
     "date": "2027-02-02",
     "time": "19:00",
     "venueId": "holocene",
-    "ticketUrl": "https://www.etix.com/ticket/p/47171298/tony-jupiter-21-portland-holocene?partner_id=100",
+    "ticketUrl": "https://www.etix.com/ticket/p/47171298/tony-jupiter-w-chicano-mosh-21-portland-holocene?partner_id=100",
     "source": "holocene"
   },
   {
@@ -1712,6 +1694,15 @@
     "source": "holocene"
   },
   {
+    "id": "auto-7aad59af35fa27088ed1e4c1",
+    "artist": "Generación Suicida",
+    "date": "2027-02-13",
+    "time": "21:00",
+    "venueId": "polaris-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/41286494",
+    "source": "polaris-hall"
+  },
+  {
     "id": "auto-35dde52479e233c73bfd8152",
     "artist": "Frankie Quiñones - Good Vibes Only Tour",
     "date": "2027-02-13",
@@ -1838,12 +1829,12 @@
     "source": "wonder-ballroom"
   },
   {
-    "id": "auto-697f4df80c29ded58b8a7e2e",
-    "artist": "Deerhoof",
+    "id": "auto-3aebc03d13374423f52d91d5",
+    "artist": "Deerhoof (Masks Requested by Artist)",
     "date": "2027-02-20",
     "time": "20:00",
     "venueId": "doug-fir",
-    "ticketUrl": "https://dougfirlounge.com/event/deerhoof/doug-fir/portland-oregon/",
+    "ticketUrl": "https://dougfirlounge.com/event/deerhoof-masks-requested-by-artist/doug-fir/portland-oregon/",
     "source": "doug-fir"
   },
   {
@@ -1874,12 +1865,12 @@
     "source": "crystal-ballroom"
   },
   {
-    "id": "auto-eb9fa1237c8ef5907a0a7135",
-    "artist": "Deerhoof",
+    "id": "auto-4bfe6f311195c86e8443a365",
+    "artist": "Deerhoof (Masks Requested by Artist)",
     "date": "2027-02-21",
     "time": "20:00",
     "venueId": "doug-fir",
-    "ticketUrl": "https://dougfirlounge.com/event/deerhoof-2/doug-fir/portland-oregon/",
+    "ticketUrl": "https://dougfirlounge.com/event/deerhoof-masks-requested-by-artist-2/doug-fir/portland-oregon/",
     "source": "doug-fir"
   },
   {
@@ -2569,12 +2560,12 @@
     "source": "holocene"
   },
   {
-    "id": "auto-8d8ba9e4ac8a9485e4ff38e1",
-    "artist": "Forrest Nolan",
+    "id": "auto-b5ad8966d12d30396297a065",
+    "artist": "Forrest Nolan – Indie Movie Soundtrack Live",
     "date": "2027-03-21",
     "time": "20:00",
     "venueId": "doug-fir",
-    "ticketUrl": "https://dougfirlounge.com/event/forrest-nolan/doug-fir/portland-oregon/",
+    "ticketUrl": "https://dougfirlounge.com/event/forrest-nolan-indie-movie-soundtrack-live/doug-fir/portland-oregon/",
     "source": "doug-fir"
   },
   {
@@ -2929,12 +2920,12 @@
     "source": "holocene"
   },
   {
-    "id": "auto-146d96531c459dacd5db3d2b",
-    "artist": "Gotts Street Park",
+    "id": "auto-6ee4cf0dc21f64cc36f0350f",
+    "artist": "Gotts Street Park Presents: Somewhere Here Tour 2027 USA",
     "date": "2027-04-05",
     "time": "20:00",
     "venueId": "doug-fir",
-    "ticketUrl": "https://dougfirlounge.com/event/gotts-street-park/doug-fir/portland-oregon/",
+    "ticketUrl": "https://dougfirlounge.com/event/gotts-street-park-presents-somewhere-here-tour-2027-usa/doug-fir/portland-oregon/",
     "source": "doug-fir"
   },
   {
@@ -3064,6 +3055,15 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-f773c44ccfa5bff52c051aef",
+    "artist": "KUMO 99 – UP FOR AIR TOUR",
+    "date": "2027-04-16",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/kumo-99-up-for-air-tour/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
     "id": "auto-ae09d60670af19c45dae0d06",
     "artist": "Clap Your Hands Say Yeah",
     "date": "2027-04-16",
@@ -3080,6 +3080,15 @@
     "venueId": "wonder-ballroom",
     "ticketUrl": "https://wonderballroom.com/event/slow-crush/wonder-ballroom/portland-oregon/",
     "source": "wonder-ballroom"
+  },
+  {
+    "id": "auto-70e2f3222bb6a1d9fc3a749b",
+    "artist": "The Portland Record Show",
+    "date": "2027-04-17",
+    "time": "12:00",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/280776-the-portland-record-show/",
+    "source": "crystal-ballroom"
   },
   {
     "id": "auto-18fef41f0e6ced589a5878a3",
