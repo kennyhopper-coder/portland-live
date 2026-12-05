@@ -15,6 +15,10 @@ from lxml import html
 
 PORTLAND = ZoneInfo("America/Los_Angeles")
 SITES = {
+    "pam-exhibitions": "https://portlandartmuseum.org/exhibitions/",
+    "pam-events": "https://portlandartmuseum.org/calendar/",
+    "turn-turn-turn": "https://app.opendate.io/v/turn-turn-turn-3116?layout=iframe",
+    "newmark-theatre": "https://www.axs.com/venues/102293/newmark-theatre-portland-tickets",
     "mississippi-studios": "https://mississippistudios.com/",
     "polaris-hall": "https://polarishall.com/",
     "revolution-hall": "https://www.revolutionhall.com/",
@@ -75,8 +79,110 @@ def reflection_rows(doc, url):
             yield title, date, "", urljoin(url, link.get("href")), fields[1], summary
 
 
+DATE_TEXT = r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d{1,2},\s+\d{4}"
+
+
+def card_for(link, pattern, selector):
+    for card in link.iterancestors():
+        if len(card.xpath(selector)) > 1:
+            break
+        label = " ".join(" ".join(card.itertext()).split())
+        match = re.search(pattern, label, re.I)
+        if match:
+            return label, match
+    raise ValueError(f"Missing date on {link.get('href')}")
+
+
+def museum_exhibitions(url):
+    doc = html.fromstring(fetch(url))
+    for link in doc.xpath('//h3/a[@href] | //a[@href][h3]'):
+        href = urljoin(url, link.get("href"))
+        if "/event/" not in href and "/exhib" not in urlsplit(href).path:
+            continue
+        _, dates = card_for(link, f"({DATE_TEXT})\\s*[-–—]\\s*({DATE_TEXT})", ".//h3")
+        yield (link.text_content(), parse(dates[1]).date(), "", href, "", "",
+               parse(dates[2]).date(), "Exhibition")
+
+
+def museum_events(today):
+    url = "https://portlandartmuseum.org/wp-json/tribe/events/v1/events?per_page=50&start_date=" + today.isoformat()
+    visited = set()
+    while url:
+        if url in visited or urlsplit(url).hostname != "portlandartmuseum.org":
+            raise ValueError("Unexpected museum pagination")
+        visited.add(url)
+        page = json.loads(fetch(url))
+        for event in page["events"]:
+            categories = " ".join(c["name"] for c in event.get("categories", []))
+            if not re.search(r"screening|film|performance|cinema|theater|theatre|concert|exhibit", categories + " " + event["title"], re.I):
+                continue
+            start = parse(event["start_date"])
+            end = parse(event["end_date"]).date()
+            room = event.get("venue") or {}
+            yield (unescape(event["title"]), start.date(),
+                   "" if event.get("all_day") else start.strftime("%H:%M"),
+                   event["url"], unescape(room.get("venue", "")) if isinstance(room, dict) else "",
+                   "", end, "Screening or experience" if "Screenings" in categories else "Event")
+        url = page.get("next_rest_url")
+
+
+def turn_rows(url):
+    doc = html.fromstring(fetch(url))
+    for link in doc.xpath('//a[contains(@href,"/e/")]'):
+        title = " ".join(link.text_content().split())
+        if not title or title.lower() in ("buy tickets", "tickets", "get tickets", "more info"):
+            continue
+        # Links for the poster, title and tickets may share one event URL.
+        card = link
+        while card is not None:
+            hrefs = set(card.xpath('.//a[contains(@href,"/e/")]/@href'))
+            if len(hrefs) > 1:
+                break
+            label = " ".join(" ".join(card.itertext()).split())
+            date = re.search(DATE_TEXT, label, re.I)
+            if date and re.search(r"show\s*:", label, re.I):
+                yield title, parse(date[0]).date(), show_time(label), urljoin(url, link.get("href"))
+                break
+            card = card.getparent()
+
+
+def newmark_rows(url):
+    visited = set()
+    while url:
+        if url in visited or urlsplit(url).hostname != "www.axs.com":
+            raise ValueError("Unexpected Newmark pagination")
+        visited.add(url)
+        doc = html.fromstring(fetch(url))
+        for link in doc.xpath('//a[contains(@href,"/events/")]'):
+            parts = [" ".join(v.split()).strip("… ") for v in link.itertext() if v.strip()]
+            label = " ".join(parts)
+            # AXS includes visually hidden month and weekday expansions.
+            clean = re.sub(r"\b([A-Za-z]{3})\s*\(?\1[a-z]+\)?", r"\1", label, flags=re.I)
+            date = re.search(DATE_TEXT, clean, re.I)
+            clock = re.search(r"\d{1,2}:\d{2}\s*[AP]M", clean, re.I)
+            if date and clock:
+                title = re.split(r"Newmark Theatre|See Event", clean[clock.end():], flags=re.I)[0].strip(" …-")
+                if title:
+                    yield title, parse(date[0]).date(), show_time(clock[0]), urljoin(url, link.get("href"))
+        more = doc.xpath('//a[contains(normalize-space(.),"More Results")]/@href')
+        url = urljoin(url, more[0]) if more else None
+
+
 def rows(venue, today):
     url = SITES[venue]
+    if venue == "pam-exhibitions":
+        yield from museum_exhibitions(url)
+        yield from museum_exhibitions(urljoin(url, "/upcoming-exhibitions/"))
+        return
+    if venue == "pam-events":
+        yield from museum_events(today)
+        return
+    if venue == "turn-turn-turn":
+        yield from turn_rows(url)
+        return
+    if venue == "newmark-theatre":
+        yield from newmark_rows(url)
+        return
     visited = set()
     calendar_pages = set()
     while url:
@@ -192,13 +298,20 @@ def collect(venue, today):
         artist = " ".join(title.split())
         if not artist or urlsplit(url).scheme not in ("http","https") or not urlsplit(url).hostname:
             raise ValueError("Incomplete event")
-        if date < today:
+        end = location[2] if len(location) > 2 else date
+        if end < today:
             continue
         etix = re.search(r'etix\.com/ticket/p/(\d+)',url)
         key = etix[1] if etix else urlsplit(url).path.rstrip("/")
+        if venue in ("pam-events", "newmark-theatre", "turn-turn-turn"):
+            key += "|" + time
         uid = "auto-" + hashlib.sha256(f"{venue}|{key}|{date}".encode()).hexdigest()[:24]
         if uid not in result or time:
-            result[uid] = dict(id=uid, artist=artist,date=date.isoformat(),time=time,venueId=venue,ticketUrl=url,source=venue)
+            result[uid] = dict(id=uid, artist=artist,date=date.isoformat(),time=time,venueId="portland-art-museum" if venue.startswith("pam-") else venue,ticketUrl=url,source=venue)
+            if end > date:
+                result[uid]["endDate"] = end.isoformat()
+            if len(location) > 3:
+                result[uid]["kind"] = location[3]
             if location and location[0]:
                 result[uid]["location"] = location[0]
             if len(location) > 1 and location[1]:
@@ -224,7 +337,7 @@ def main():
             print(f"::warning::{venue}: {exc}. Keeping published records.",flush=True)
             batch = [r for r in old if r.get("source")==venue]
         for item in batch:
-            if not any(m["id"]==item["id"] or (m["venueId"]==venue and m["date"]==item["date"] and m.get("artist","").casefold()==item["artist"].casefold() and (not m.get("time") or m["time"]==item["time"])) for m in manual):
+            if not any(m["id"]==item["id"] or (m["venueId"]==item["venueId"] and m["date"]==item["date"] and m.get("artist","").casefold()==item["artist"].casefold() and (not m.get("time") or m["time"]==item["time"])) for m in manual):
                 records.append(item)
     records.sort(key=lambda r:(r["date"],r["venueId"],r.get("time",""),r["id"]))
     temp = path.with_suffix(".tmp")
