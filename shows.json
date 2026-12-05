@@ -1,5 +1,390 @@
 [
   {
+    "id": "auto-51bb3f2f80392132a7daed79",
+    "artist": "American Land",
+    "date": "2025-01-19",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/american-land/",
+    "source": "pam-exhibitions",
+    "endDate": "2028-01-16",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-8c5fcb3cba421549ae174753",
+    "artist": "Highest Heaven",
+    "date": "2025-01-19",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/highest-heaven/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-06-06",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-93519d73c544296b806690af",
+    "artist": "Conversations in Clay",
+    "date": "2025-03-10",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/conversations-in-clay/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-06-06",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-6ece3fc35f48cb82d8a99c8e",
+    "artist": "Global Impressionism",
+    "date": "2025-06-11",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/global-impressionism/",
+    "source": "pam-exhibitions",
+    "endDate": "2028-06-11",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-778fd5b406c5c99aeab66ea6",
+    "artist": "Facing Ourselves",
+    "date": "2025-06-11",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/facing-ourselves/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-11-28",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-e4d2735bc2400155433991ac",
+    "artist": "For the Enjoyment of All: Celebrating the Kress Gift",
+    "date": "2025-10-08",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/for-the-enjoyment-of-all/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-10-08",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-045983983cffe0435aef5dae",
+    "artist": "Mystic Mountain: Mount Hood in Art",
+    "date": "2025-11-20",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/mystic-mountain/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-11-28",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-054508bb732c20a29b8f99dc",
+    "artist": "Pipilotti Rist: 4th Floor to Mildness",
+    "date": "2025-11-20",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/pipilotti-rist/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-02-07",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-09cb6438a072f02560211bfd",
+    "artist": "Im/Material",
+    "date": "2025-11-20",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/im-material/",
+    "source": "pam-exhibitions",
+    "endDate": "2028-06-11",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-0eb90e2e9133e5aaf3dadb57",
+    "artist": "Myth and Memory: Mediterranean Antiquity and its Revivals",
+    "date": "2025-11-20",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/myth-and-memory/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-11-28",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-139da260d0586f2f9afbcf6e",
+    "artist": "Black Art and Experiences",
+    "date": "2025-11-20",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/black-art-and-experiences/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-01-03",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-15fb13ae7550c9563968ef64",
+    "artist": "MAKERS: The Culture of Craft",
+    "date": "2025-11-20",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/makers-the-culture-of-craft/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-05-23",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-27211cf2d3559d294a983987",
+    "artist": "Heaven and Earth: Chinese Art from the Collections",
+    "date": "2025-11-20",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/heaven-and-earth-chinese-art-from-the-collections/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-11-28",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-33939ca76a75d2bbdeca27d7",
+    "artist": "Black Arts PDX at the CREATE SPACE",
+    "date": "2025-11-20",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/black-arts-pdx-at-the-create-space/",
+    "source": "pam-exhibitions",
+    "endDate": "2028-11-26",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-3f9dd3dd5c62bcc9937c2d04",
+    "artist": "To Gather Your Leaving: Themes of Diasporic Experiences in the Northwest",
+    "date": "2025-11-20",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/to-gather-your-leaving/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-05-23",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-5d4b4de3d138095712209ab5",
+    "artist": "Lisa Jarrett: Tenderhead",
+    "date": "2025-11-20",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/lisa-jarrett-tenderhead/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-01-03",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-6105c1e05deaa251e3923661",
+    "artist": "Mirror Mirror: Silver in the 20th Century",
+    "date": "2025-11-20",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/mirror-mirror/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-11-28",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-7e69150f29b4f522b77877d8",
+    "artist": "Mary Henry: A Long Unbroken Line",
+    "date": "2025-11-20",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/mary-henry-a-long-unbroken-line/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-11-28",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-8612e0955bb54a502bb2c1a1",
+    "artist": "Rick Bartow: Storyteller",
+    "date": "2025-11-20",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/rick-bartow-storyteller/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-11-28",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-b94c0b8644fccabe7a07141d",
+    "artist": "Word in Flower: Arts of Buddhism",
+    "date": "2025-11-20",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/word-in-flower-arts-of-buddhism/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-08-22",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-be4089145526fd006bb45bf9",
+    "artist": "The Art of Mark Rothko",
+    "date": "2025-11-20",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/the-art-of-mark-rothko/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-05-30",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-dad5f03ae6c98d316d848c3d",
+    "artist": "Marco Brambilla: Maximalist Dreamscapes",
+    "date": "2025-11-20",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/marco-brambilla/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-02-21",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-dff395dd7b37a89cdce092f9",
+    "artist": "Here we are",
+    "date": "2025-11-20",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/here-we-are/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-05-23",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-e1e32532bbde4a6bab23d33e",
+    "artist": "Abstraction Since Mark Rothko",
+    "date": "2025-11-20",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/abstraction-since-mark-rothko/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-05-30",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-f4ffd136372b54385aba300c",
+    "artist": "Shifting the Narrative: 21st Century Acquisitions",
+    "date": "2025-11-20",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/shifting-the-narrative/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-12-12",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-fa483f8db2e467f45aa6578f",
+    "artist": "Forming Nature, Nature Formed",
+    "date": "2025-11-20",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/forming-nature-nature-formed/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-01-03",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-032fbab528d5597a5c060209",
+    "artist": "Todd McGrain: Debut of York",
+    "date": "2026-03-31",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/todd-mcgrain-debut-of-york/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-02-07",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-5601b363c162437104a1670e",
+    "artist": "Harriet Tubman Center Museum",
+    "date": "2026-05-30",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/harriet-tubman-center-museum/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-01-03",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-e5ae0df85a236c4b450118c9",
+    "artist": "Nine Women Artists",
+    "date": "2026-06-20",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/nine-women-artists/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-02-21",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-1a335927b47ea813ce990cee",
+    "artist": "An Honest Day’s Work: Photographs of Labor",
+    "date": "2026-07-18",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/an-honest-days-work-photographs-of-labor/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-03-07",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-d0e3f3fcbeaceffa096c60be",
+    "artist": "A Brief History of Photography: The Portrait",
+    "date": "2026-07-18",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/a-brief-history-of-photography-the-portrait/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-03-14",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-d5ac3fa4fa498065dd87cb07",
+    "artist": "Yinka Ilori: Mountains Full of Blessings",
+    "date": "2026-08-08",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/yinka-ilori-mountains-full-of-blessings/",
+    "source": "pam-exhibitions",
+    "endDate": "2028-08-31",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-9ddf7fe722068ac952a4a996",
+    "artist": "The Stars We Do Not See: Australian Indigenous Art",
+    "date": "2026-09-05",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/the-stars-we-do-not-see-australian-indigenous-art/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-01-03",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-f014405c58fa33d42219eb47",
+    "artist": "Watanabe Sadao",
+    "date": "2026-09-19",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/watanabe-sadao/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-09-12",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-7ddd5fe6f0d4cd22f8f3d45f",
+    "artist": "Imagine Monuments: A Partnership with Arts in Education of the Gorge",
+    "date": "2026-10-10",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/imagine-monuments-a-partnership-with-arts-in-education-of-the-gorge/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-03-21",
+    "kind": "Exhibition"
+  },
+  {
     "id": "auto-521c581ac5cde1b34e8da6b7",
     "artist": "Yule Benefit Tour 2026",
     "date": "2026-12-04",
@@ -9,12 +394,12 @@
     "source": "crystal-ballroom"
   },
   {
-    "id": "auto-ae597c101587c3aaae69de39",
+    "id": "auto-c53e3266cb920bbd6b38869e",
     "artist": "Renee Christine",
     "date": "2026-12-04",
     "time": "17:00",
     "venueId": "holocene",
-    "ticketUrl": "https://www.etix.com/ticket/p/66675165/renee-christine-w-katy-and-the-null-sets-early-show-21-portland-holocene?partner_id=100",
+    "ticketUrl": "https://www.holocene.org/events/2026-12-04-renee-christine-w-katy-and-the-null-sets-early-show",
     "source": "holocene"
   },
   {
@@ -28,11 +413,11 @@
   },
   {
     "id": "auto-1348982b4158abc575e6247e",
-    "artist": "Buck Meek",
+    "artist": "SOLD OUT: Buck Meek",
     "date": "2026-12-04",
     "time": "21:00",
     "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/56106710/buck-meek-portland-mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/56106710/sold-outbuck-meek-portland-mississippi-studios",
     "source": "mississippi-studios"
   },
   {
@@ -43,6 +428,17 @@
     "venueId": "polaris-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/47408418",
     "source": "polaris-hall"
+  },
+  {
+    "id": "auto-3b01592ad32d9aa8ccf497a2",
+    "artist": "RENT Movie Bingo",
+    "date": "2026-12-04",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/rent-movie-bingo/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
   },
   {
     "id": "auto-201a36d11b9ec100d5c5a640",
@@ -61,6 +457,15 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/50577979/sold-outamber-autryhappy-holler-tour-late-show-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-792760f1a94a8203c0144a96",
+    "artist": "Sluzz + -IST + Orian's Cock + Casual Violence",
+    "date": "2026-12-04",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/sluzz-ist-orian-s-cock-casual-violence-december-04-2026-805024",
+    "source": "turn-turn-turn"
   },
   {
     "id": "auto-64bbe8a988551fea0402a407",
@@ -99,6 +504,39 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-1868f2cd6ffb467e3139a62f",
+    "artist": "Eyes Wide Shut (1999) 35mm",
+    "date": "2026-12-05",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/eyes-wide-shut-1999-35mm/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
+    "id": "auto-b87d388150f30409981f44d1",
+    "artist": "The Muppet Christmas Carol",
+    "date": "2026-12-05",
+    "time": "15:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/the-muppet-christmas-carol-2/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
+    "id": "auto-7adc7ee86fb748c9f5b599da",
+    "artist": "Serendipity x Book of Dates",
+    "date": "2026-12-05",
+    "time": "18:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/serendipity-x-book-of-dates/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
     "id": "auto-a971d38c487ce641748b1eac",
     "artist": "SOLD OUT: Sanctuary Park Tour: Celebrating 40 Years of The Jayhawks",
     "date": "2026-12-05",
@@ -128,6 +566,15 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, Oregon, 97232, United States",
     "summary": "All people in recovery are welcome to join us at Synth Library Portland for a monthly event series designed to foster connection, creativity, collaboration, and community among local artists."
+  },
+  {
+    "id": "auto-d8683ef79b320130a1ec84e6",
+    "artist": "Wonderhorse + Walkawy Wendies",
+    "date": "2026-12-05",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/wonderhorse-walkawy-wendies-december-05-2026-805025",
+    "source": "turn-turn-turn"
   },
   {
     "id": "auto-cc4ef56db0062fee3a3d45ff",
@@ -182,6 +629,39 @@
     "venueId": "polaris-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/38655516",
     "source": "polaris-hall"
+  },
+  {
+    "id": "auto-83d44d3cd50e5c213e3d5e87",
+    "artist": "Harold and Maude (1971)",
+    "date": "2026-12-06",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/harold-and-maude-1971/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
+    "id": "auto-689775906893589eb46457fe",
+    "artist": "The Shining x Movie Book Club",
+    "date": "2026-12-06",
+    "time": "14:30",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/the-shining-x-movie-book-club/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
+    "id": "auto-98ebdf6a44f4e6337dd9523a",
+    "artist": "Carol x Pride Northwest",
+    "date": "2026-12-06",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/carol-x-pride-northwest/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
   },
   {
     "id": "auto-2ac0f9d1244dc0f1e4cdf1f4",
@@ -250,11 +730,11 @@
   },
   {
     "id": "auto-5466c28a10a7dc91aa3c23ba",
-    "artist": "Oliver Hazard",
+    "artist": "SOLD OUT: Oliver Hazard",
     "date": "2026-12-08",
     "time": "20:00",
     "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/90221796/oliver-hazard-portland-mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/90221796/sold-outoliver-hazard-portland-mississippi-studios",
     "source": "mississippi-studios"
   },
   {
@@ -285,6 +765,15 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, Oregon, 97232, United States",
     "summary": "Ableton Racks are the powerful DAW tool in focus in this intermediate workshop.We will deep dive into how Ableton's Rack system works by exploring their Instrument Rack, Effect Rack, MIDI Effect Racks, and Drum Rack…"
+  },
+  {
+    "id": "auto-9969b7d298a51858ee92e3b1",
+    "artist": "Mother Soki + baileyrp",
+    "date": "2026-12-08",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/mother-soki-baileyrp-december-08-2026-759224",
+    "source": "turn-turn-turn"
   },
   {
     "id": "auto-65c1256a0326e09125ccb1bd",
@@ -321,6 +810,17 @@
     "venueId": "polaris-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/70407603",
     "source": "polaris-hall"
+  },
+  {
+    "id": "auto-fd7e574e6a8d19d7d5f450b5",
+    "artist": "Rise Short Film Fest",
+    "date": "2026-12-09",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/rise-short-film-fest/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
   },
   {
     "id": "auto-d475b5e8aa0d0e3a44067ddf",
@@ -379,6 +879,17 @@
     "source": "polaris-hall"
   },
   {
+    "id": "auto-12717c137fdbae4275debe80",
+    "artist": "Barbara Forever x Lesbian Cinema Club",
+    "date": "2026-12-10",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/barbara-forever-x-lesbian-cinema-club/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
     "id": "auto-e684e7c0c032bdf9fa47a362",
     "artist": "Live Wire with Luke Burbank",
     "date": "2026-12-10",
@@ -408,6 +919,15 @@
     "source": "synth-library-portland",
     "location": "5040 Southeast Milwaukie Avenue, Portland, OR, 97202, United States",
     "summary": "We’re celebrating 2026 with our biggest event of the year! Join us at Process PDX for this special night featuring live electronic music and visuals, DJ sets curated by SLP members, and a prize raffle."
+  },
+  {
+    "id": "auto-446a3c7a72df85db7b9547ec",
+    "artist": "Super Taken + Zwongr + Dan Lurie",
+    "date": "2026-12-10",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/super-taken-zwongr-dan-lurie-december-10-2026-805026",
+    "source": "turn-turn-turn"
   },
   {
     "id": "auto-79ebe6a9b03224c93983fe1b",
@@ -446,6 +966,17 @@
     "source": "polaris-hall"
   },
   {
+    "id": "auto-c401d5f695fb7c655c564138",
+    "artist": "Rough Crowd w/ Mary Houlihan",
+    "date": "2026-12-11",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/rough-crowd-w-mary-houlihan/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
     "id": "auto-c0ce42ab14539ecd993a0c72",
     "artist": "DESI BANKS: YOUR FAVORITE COUSIN",
     "date": "2026-12-11",
@@ -453,6 +984,15 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/69921224/desi-banksyour-favorite-cousin-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-964ba4e062e79c5f2f77db3c",
+    "artist": "Quickly Quickly + Swinging + Slipper Elm",
+    "date": "2026-12-11",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/quickly-quickly-swinging-slipper-elm-december-11-2026-805027",
+    "source": "turn-turn-turn"
   },
   {
     "id": "auto-aa7c5de72ecad80f60b2b44d",
@@ -465,11 +1005,11 @@
   },
   {
     "id": "auto-2e69f1cc8fa3c2927182196f",
-    "artist": "OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
+    "artist": "SOLD OUT: OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
     "date": "2026-12-12",
     "time": "21:00",
     "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/32694648/ok-not-ok-radiohead-tributeplays-the-bends-live-portland-mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/32694648/sold-outok-not-ok-radiohead-tributeplays-the-bends-live-portland-mississippi-studios",
     "source": "mississippi-studios"
   },
   {
@@ -480,6 +1020,28 @@
     "venueId": "polaris-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/71876197",
     "source": "polaris-hall"
+  },
+  {
+    "id": "auto-7529cab39c555b01ce53dd7d",
+    "artist": "Once Upon a Time in Harlem (2026)",
+    "date": "2026-12-12",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/once-upon-a-time-in-harlem-2026/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
+    "id": "auto-8994e816d28a777e7bbe3997",
+    "artist": "Home Alone: CineWhimsy // Presented by Gosh Darn Delightful, LLC",
+    "date": "2026-12-12",
+    "time": "18:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/home-alone-cinewhimsy-presented-by-gosh-darn-delightful-llc/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
   },
   {
     "id": "auto-a833165b599c5860aa358f19",
@@ -500,6 +1062,24 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, Oregon, 97232, United States",
     "summary": "New to Ableton Live? This workshop covers the basics so you can start making music on your own."
+  },
+  {
+    "id": "auto-8edf8deca5098c3a5a2c54df",
+    "artist": "She Ate: A Food Drive for Esther's Pantry",
+    "date": "2026-12-12",
+    "time": "16:30",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/she-ate-a-food-drive-for-esther-s-pantry-december-12-2026-788550",
+    "source": "turn-turn-turn"
+  },
+  {
+    "id": "auto-ad2a6c3f7054c3e256773e9d",
+    "artist": "Sea Holly + Gravure + Brotherhusbands + Quinn Gatsby",
+    "date": "2026-12-12",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/sea-holly-gravure-brotherhusbands-quinn-gatsby-december-12-2026-805017",
+    "source": "turn-turn-turn"
   },
   {
     "id": "auto-362f355ce422983d508466bc",
@@ -538,6 +1118,28 @@
     "source": "polaris-hall"
   },
   {
+    "id": "auto-dc8b77ac3e9b787eae1c04aa",
+    "artist": "Little Women (1994) x Woonwinkel",
+    "date": "2026-12-13",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/little-women-1994-x-woonwinkel/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
+    "id": "auto-dfe63e2d6872c556b59ab4ca",
+    "artist": "Pee-wee’s Playhouse Christmas Special",
+    "date": "2026-12-13",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/pee-wees-playhouse-christmas-special/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
     "id": "auto-76693abd8eba177a3c703b6d",
     "artist": "Emergent Patching: Utilizing Ecological Principles in Generative Composition",
     "date": "2026-12-13",
@@ -547,6 +1149,24 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, Oregon, 97232, United States",
     "summary": "In this hands-on workshop, we demonstrate generative composition techniques and breaks down evolving modular patches."
+  },
+  {
+    "id": "auto-6aa91e544703f973b91c15e9",
+    "artist": "Love Hiss (duo) + AC Sapphire + Elizabeth Veneble",
+    "date": "2026-12-13",
+    "time": "16:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/love-hiss-duo-ac-sapphire-elizabeth-veneble-december-13-2026-805028",
+    "source": "turn-turn-turn"
+  },
+  {
+    "id": "auto-10c5bc8624620b08c7ba009f",
+    "artist": "An Orange Vanilla Christmas: An Original Musical w/ Tradie",
+    "date": "2026-12-13",
+    "time": "19:30",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/an-orange-vanilla-christmas-an-original-musical-w-tradie-december-13-2026-794075",
+    "source": "turn-turn-turn"
   },
   {
     "id": "auto-b2a5b7d1d036ceff59cbcd40",
@@ -565,6 +1185,15 @@
     "venueId": "polaris-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/44720856",
     "source": "polaris-hall"
+  },
+  {
+    "id": "auto-e8f3a40fabd555cdb3c26313",
+    "artist": "Cruise Control + Nighttime (LA) + Strange Pilgrim + DJ Jeffrey Silverstein",
+    "date": "2026-12-14",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/cruise-control-nighttime-la-strange-pilgrim-dj-jeffrey-silverstein-december-14-2026-799010",
+    "source": "turn-turn-turn"
   },
   {
     "id": "auto-489f78a28ca2a2ebd976bbbb",
@@ -596,6 +1225,15 @@
     "summary": "Big Challenges is a new keyboard ensemble for members of Synth Library Portland"
   },
   {
+    "id": "auto-8c67b9b4fd2a187d5c476e64",
+    "artist": "Tracey Nelson + Joe Glass",
+    "date": "2026-12-15",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/tracey-nelson-joe-glass-december-15-2026-779468",
+    "source": "turn-turn-turn"
+  },
+  {
     "id": "auto-b67a1db7ed6d136755fc02b6",
     "artist": "almost monday",
     "date": "2026-12-16",
@@ -614,6 +1252,17 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-e800c2a1cbf6f67a083c2c0a",
+    "artist": "Nobody Broke Your Heart: An Elliott Smith Benefit Concert",
+    "date": "2026-12-16",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/nobody-broke-your-heart-an-elliott-smith-benefit-concert/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
     "id": "auto-1db3f14895cf4aaac514ba08",
     "artist": "Synth DIY Meetup",
     "date": "2026-12-16",
@@ -623,6 +1272,15 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
     "summary": "Come join us at Synth Library Portland for a Synth DIY Meetup every two weeks.A place for SDIY folks to discuss their current projects, build, debug, and grow community together.While this isn't a place to drop off…"
+  },
+  {
+    "id": "auto-d7d5efbcac452401d9be1f61",
+    "artist": "Hazel Ra + Sister Species (MPLS) + Marty Badov & Bailey Diemer",
+    "date": "2026-12-16",
+    "time": "19:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/hazel-ra-sister-species-mpls-marty-badov-bailey-diemer-december-16-2026-802071",
+    "source": "turn-turn-turn"
   },
   {
     "id": "auto-ee4be93203088df14c724998",
@@ -635,11 +1293,11 @@
   },
   {
     "id": "auto-d193b26c795e1e31993b4405",
-    "artist": "FINGER HEART: THE K-POP NIGHT feat. DJ Emoji Heap & performance by Nikki NiHao",
+    "artist": "FINGER HEART: THE K-POP NIGHT",
     "date": "2026-12-17",
     "time": "20:00",
     "venueId": "holocene",
-    "ticketUrl": "https://www.etix.com/ticket/p/62355048/finger-heart-the-k-pop-night-feat-dj-emoji-heap-performance-by-nikki-nihao-21-portland-holocene?partner_id=100",
+    "ticketUrl": "https://www.etix.com/ticket/p/62355048/finger-heart-the-k-pop-night-21-portland-holocene?partner_id=100",
     "source": "holocene"
   },
   {
@@ -659,6 +1317,28 @@
     "venueId": "polaris-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/87684712",
     "source": "polaris-hall"
+  },
+  {
+    "id": "auto-f092fd2d7f6a24f46f809560",
+    "artist": "Pop-Up Performance: In Mulieribus",
+    "date": "2026-12-17",
+    "time": "16:30",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/pop-up-performance-in-mulieribus/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
+    "id": "auto-a743ea7c1532af565ea9cd04",
+    "artist": "Pee-wee’s Playhouse Christmas Special: A Queer Celebration w/ Drag Show! VIOLET HEX PRESENTS",
+    "date": "2026-12-17",
+    "time": "19:30",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/pee-wees-playhouse-christmas-special-a-queer-celebration-w-drag-show-violet-hex-presents-2/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
   },
   {
     "id": "auto-7957d1ab7e0bc6269b3ee117",
@@ -681,6 +1361,15 @@
     "summary": "Drop-in hours for members of any tier to drop by the library every Thursday 4-8:30pm, no RSVP needed!"
   },
   {
+    "id": "auto-6e450a060ffc08fc594209bb",
+    "artist": "Water Shrews + V. Vecker (Fla) + Tom Scully (Sea) + PatrickMcCauley",
+    "date": "2026-12-17",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/water-shrews-v-vecker-fla-tom-scully-sea-patrickmccauley-december-17-2026-806010",
+    "source": "turn-turn-turn"
+  },
+  {
     "id": "auto-0306e4212f3a9959f6631717",
     "artist": "SATISFACTION (EDM Throwbacks Party)",
     "date": "2026-12-18",
@@ -697,6 +1386,17 @@
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/82138674/nasalrod-7inch-release-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-e4a4c675cb421ce5ce418701",
+    "artist": "Pee-wee’s Playhouse Christmas Special: A Queer Celebration w/ Drag Show! VIOLET HEX PRESENTS",
+    "date": "2026-12-18",
+    "time": "19:30",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/pee-wees-playhouse-christmas-special-a-queer-celebration-w-drag-show-violet-hex-presents-3/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
   },
   {
     "id": "auto-56abb6ee4a0582a9ddb9b1ee",
@@ -746,6 +1446,39 @@
     "source": "polaris-hall"
   },
   {
+    "id": "auto-4771ad699950dce644a49212",
+    "artist": "Prints of Darkness: The Modern Mezzotint",
+    "date": "2026-12-19",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/prints-of-darkness-the-modern-mezzotint/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-06-20",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-c517e3b802365737b95603d6",
+    "artist": "Son of the White Mare (1981) x Perfume for the Eyes",
+    "date": "2026-12-19",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/son-of-the-white-mare-1981-x-perfume-for-the-eyes/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
+    "id": "auto-359ddbec5e5e2567cad79d4b",
+    "artist": "Home Alone: CineWhimsy // Presented by Gosh Darn Delightful, LLC",
+    "date": "2026-12-19",
+    "time": "18:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/home-alone-cinewhimsy-presented-by-gosh-darn-delightful-llc-2/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
     "id": "auto-f274aa35dff0c5c670aeca2e",
     "artist": "Snow Bar Chorale",
     "date": "2026-12-19",
@@ -782,6 +1515,39 @@
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/91055154/the-shivas-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-96cd5e594361019bdd33f653",
+    "artist": "White Christmas Sing-A-Long (1954) x ScreenPLAY!",
+    "date": "2026-12-20",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/white-christmas-sing-a-long-1954/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
+    "id": "auto-d6b59e341f652d95a9befd73",
+    "artist": "Little Women (2019) Crafternoon x Ritual Dyes",
+    "date": "2026-12-20",
+    "time": "15:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/little-women-2019-crafternoon-x-ritual-dyes/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
+    "id": "auto-c121adc9a917cce5cec4ebdb",
+    "artist": "The Haunted Season – A Multimedia Remix of Ghostly Holiday Traditions",
+    "date": "2026-12-20",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/the-haunted-season-a-multimedia-remix-of-ghostly-holiday-traditions/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
   },
   {
     "id": "auto-b4aec8b7b78e75a1134200e3",
@@ -851,6 +1617,37 @@
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/70741866/holiday-rehab-comedy-show-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-1632e7a75cf3cfc2d28500ab",
+    "artist": "Fantasia (1940)",
+    "date": "2026-12-26",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/fantasia-1940/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
+    "id": "auto-aedeb1888df3798d6f050629",
+    "artist": "Marcia Bassett & St Celfer + Nowhere Flower + The Tenses",
+    "date": "2026-12-26",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/marcia-bassett-st-celfer-nowhere-flower-the-tenses-december-26-2026-806257",
+    "source": "turn-turn-turn"
+  },
+  {
+    "id": "auto-f6a27dbb3e097948772b7f56",
+    "artist": "The Wizard of Oz (1939)",
+    "date": "2026-12-27",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/the-wizard-of-oz-1939-2/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
   },
   {
     "id": "auto-476e9ba089d0f9f8d3ef0804",
@@ -954,6 +1751,17 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-d58677059d85f2f07a48a56b",
+    "artist": "Wild Strawberries (1957), Sweden 35mm",
+    "date": "2027-01-02",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/wild-strawberries-1957-35mm/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
     "id": "auto-125a95f441d7fecd197cfc8b",
     "artist": "The Disco Biscuits",
     "date": "2027-01-02",
@@ -963,6 +1771,15 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-c500f88f74af630e28b5b47c",
+    "artist": "Crystal Ballroom History & Art Tour",
+    "date": "2027-01-03",
+    "time": "10:00",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/280795-crystal-ballroom-history-art-tour/",
+    "source": "crystal-ballroom"
+  },
+  {
     "id": "auto-579bc4978f4e6c00f71c97d1",
     "artist": "The Hugs // Brites // Tradie",
     "date": "2027-01-03",
@@ -970,6 +1787,17 @@
     "venueId": "holocene",
     "ticketUrl": "https://www.etix.com/ticket/p/57344181/the-hugs-brites-tradie-21-portland-holocene?partner_id=100",
     "source": "holocene"
+  },
+  {
+    "id": "auto-b0236b4a59a327b570c95583",
+    "artist": "Belle de Jour (1967, France)",
+    "date": "2027-01-03",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/belle-de-jour-1967-france/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
   },
   {
     "id": "auto-878fd5a527d70676cb423441",
@@ -997,6 +1825,15 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/279672-crystal-ballroom-history-art-tour/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-333bf68a06fb4b6d4a5b1b7d",
+    "artist": "Tenants // New Body Electric // Good Time Cowboy",
+    "date": "2027-01-07",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/30707871/tenants-new-body-electric-good-time-cowboy-21-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-a4fe73d5ec6a7b91ad356fd7",
@@ -1053,6 +1890,28 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-8bf2d090f54cfb7458a2757f",
+    "artist": "News from Home (1977, Belgium)",
+    "date": "2027-01-09",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/news-from-home-1977-belgium/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
+    "id": "auto-eda842b31c57294011992643",
+    "artist": "Kiki’s Delivery Service",
+    "date": "2027-01-09",
+    "time": "16:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/kikis-delivery-service-2/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
     "id": "auto-50c95984920984485c87cd52",
     "artist": "Dogs in a Pile",
     "date": "2027-01-09",
@@ -1091,6 +1950,17 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-3ddb0fc9c588d7ebd1f77899",
+    "artist": "Wings of Desire (1987, West Germany)",
+    "date": "2027-01-10",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/wings-of-desire-1987-west-germany/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
     "id": "auto-9bcc12fe1398a908bc3bc307",
     "artist": "Anna von Hausswolff: Iconoclasts Tour",
     "date": "2027-01-11",
@@ -1098,6 +1968,15 @@
     "venueId": "wonder-ballroom",
     "ticketUrl": "https://wonderballroom.com/event/anna-von-hausswolff-iconoclasts-tour/wonder-ballroom/portland-oregon/",
     "source": "wonder-ballroom"
+  },
+  {
+    "id": "auto-3a88cc50f43ffc30d843d8ed",
+    "artist": "Low Bar Chorale",
+    "date": "2027-01-12",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/34599930/low-bar-chorale-portland-mississippi-studios",
+    "source": "mississippi-studios"
   },
   {
     "id": "auto-c21985b26aaa66bbf8be9ab8",
@@ -1172,6 +2051,17 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-f0217d96d67c9e3291b60c70",
+    "artist": "Cure (1997, Japan)",
+    "date": "2027-01-16",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/cure-1997-japan/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
     "id": "auto-9b5ccb1045a23a1ae820bdd8",
     "artist": "Garcia Birthday Band",
     "date": "2027-01-16",
@@ -1179,6 +2069,17 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/69058105/garcia-birthday-band-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-38290083e88a88d50dd2011c",
+    "artist": "Persepolis (2007, Iran) x ScreenPLAY!",
+    "date": "2027-01-17",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/persepolis-2007-iran-x-screenplay/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
   },
   {
     "id": "auto-eb4db984e7690d95c18b1743",
@@ -1233,6 +2134,15 @@
     "venueId": "polaris-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/35763427",
     "source": "polaris-hall"
+  },
+  {
+    "id": "auto-44bca7da6c956fb60c0eb316",
+    "artist": "Lea Bertucci // Marcus Fischer",
+    "date": "2027-01-22",
+    "time": "17:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/36122752/lea-bertucci-marcus-fischer-early-show-21-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-b76917b5fe9951a589529ad0",
@@ -1298,6 +2208,17 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-97420fa76fa53bc9824a755d",
+    "artist": "I Am Not a Witch (2017, Zambia)",
+    "date": "2027-01-23",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/i-am-not-a-witch-2017-zambia/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
     "id": "auto-8841b36a95da4560e3b7904f",
     "artist": "Pigs on the Wing: Beyond Pompeii",
     "date": "2027-01-23",
@@ -1307,6 +2228,15 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-11e6d3637779fbed307eb213",
+    "artist": "John Roseboro",
+    "date": "2027-01-23",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/john-roseboro-january-23-2027-800990",
+    "source": "turn-turn-turn"
+  },
+  {
     "id": "auto-8f3564816c47eb7e31782162",
     "artist": "Crystal Ballroom History & Art Tour",
     "date": "2027-01-24",
@@ -1314,6 +2244,17 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/279666-crystal-ballroom-history-art-tour/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-5eb8c83b57dab8add5c4bf93",
+    "artist": "Possible Love (2026, South Korea)",
+    "date": "2027-01-24",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/possible-love-2026-south-korea/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
   },
   {
     "id": "auto-9897d6afb7fc36701bbbde48",
@@ -1442,6 +2383,28 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-608547b54fc409526ed1a641",
+    "artist": "Data Consciousness: Reframing Blackness in Contemporary Print",
+    "date": "2027-01-30",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/data-consciousness-reframing-blackness-in-contemporary-print/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-08-22",
+    "kind": "Exhibition"
+  },
+  {
+    "id": "auto-51ac130f5549b6e852e976da",
+    "artist": "Blue Heron (2026, Canada / Hungary)",
+    "date": "2027-01-30",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/blue-heron-2026-canada-hungary/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
     "id": "auto-8cfbe750d88c001dd3b6a884",
     "artist": "Bad Suns - Disappear Here: A Ten Year Celebration",
     "date": "2027-01-30",
@@ -1460,6 +2423,26 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-fdc5162c25daf6cb68f8dc89",
+    "artist": "Sama Dams",
+    "date": "2027-01-31",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/77003683/sama-dams-portland-mississippi-studios",
+    "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-5334473961fa51deb72cc67e",
+    "artist": "Minotaur (2026, Russia)",
+    "date": "2027-01-31",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/minotaur-2026-russia/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
     "id": "auto-9a5f97e05a67a6b4c2c8b1f8",
     "artist": "Lotus",
     "date": "2027-01-31",
@@ -1474,7 +2457,7 @@
     "date": "2027-02-02",
     "time": "19:00",
     "venueId": "holocene",
-    "ticketUrl": "https://www.etix.com/ticket/p/47171298/tony-jupiter-w-chicano-mosh-21-portland-holocene?partner_id=100",
+    "ticketUrl": "https://www.etix.com/ticket/p/47171298/tony-jupiter-21-portland-holocene?partner_id=100",
     "source": "holocene"
   },
   {
@@ -1550,6 +2533,17 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-61b479bf91ee5dce41205bac",
+    "artist": "Member Preview – German Expressionism in Art and Film",
+    "date": "2027-02-05",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/member-preview-german-expressionism-in-art-and-film/",
+    "source": "pam-events",
+    "kind": "Event",
+    "location": "Portland Art Museum"
+  },
+  {
     "id": "auto-727480602822544af596d18b",
     "artist": "Michael Shannon & Jason Narducy and Friends play R.E.M.’s Document",
     "date": "2027-02-05",
@@ -1557,6 +2551,15 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/81350965/michael-shannon-jason-narducy-and-friends-play-rems-document-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-54f34bc1d2ee35811ed3d762",
+    "artist": "Fungal Abyss (Seattle) + World Three + Cue the Sun",
+    "date": "2027-02-05",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/fungal-abyss-seattle-world-three-cue-the-sun-february-05-2027-799403",
+    "source": "turn-turn-turn"
   },
   {
     "id": "auto-ff2bc5e21991deee3bbfd137",
@@ -1584,6 +2587,17 @@
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/73766197/the-sheepdogs-out-all-night-tour-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-d76818ba10faec3ef8472348",
+    "artist": "German Expressionism in Art and Film",
+    "date": "2027-02-06",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/german-expressionism-in-art-and-film/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-07-11",
+    "kind": "Exhibition"
   },
   {
     "id": "auto-f9f132bf5870cb871c12dd82",
@@ -1811,6 +2825,17 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-9fe049865b79c19050f4979d",
+    "artist": "Black Mystery Month",
+    "date": "2027-02-19",
+    "time": "18:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/albina-music-trust-be-present-art-group-present-black-mystery-month/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum, Mark Building"
+  },
+  {
     "id": "auto-1a9946dcab2d83c829b8fc3b",
     "artist": "THE BOUNCING SOULS 'Born To Be Tour' with The Suicide Machines",
     "date": "2027-02-19",
@@ -1883,6 +2908,15 @@
     "source": "holocene"
   },
   {
+    "id": "auto-77abc9cd9330b608e1929b7d",
+    "artist": "Blu & Khrysis / R.A.P. Ferreira",
+    "date": "2027-02-21",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/41302365/blu-khrysis-rapferreira-portland-mississippi-studios",
+    "source": "mississippi-studios"
+  },
+  {
     "id": "auto-cb100cfe7b48dcc967e175f3",
     "artist": "@",
     "date": "2027-02-21",
@@ -1926,6 +2960,15 @@
     "venueId": "polaris-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/49245439",
     "source": "polaris-hall"
+  },
+  {
+    "id": "auto-569c835827ea0f847f7618ee",
+    "artist": "Lennon Stella - The Sleeping Lion Tour",
+    "date": "2027-02-23",
+    "time": "20:00",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/56551856/lennon-stella-the-sleeping-lion-tour-portland-revolution-hall",
+    "source": "revolution-hall"
   },
   {
     "id": "auto-d9b79879bf089fb64f8618ee",
@@ -2236,6 +3279,15 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-543fa9423be65ccc4a884dea",
+    "artist": "Knoll",
+    "date": "2027-03-06",
+    "time": "20:00",
+    "venueId": "polaris-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/43647584",
+    "source": "polaris-hall"
+  },
+  {
     "id": "auto-ce6394175c7f04b6a48f8f32",
     "artist": "SOLD OUT: ZOLTAN KASZAS: COMEDY SPECIAL TAPING",
     "date": "2027-03-06",
@@ -2291,11 +3343,11 @@
   },
   {
     "id": "auto-802af03e214eb815a511da5d",
-    "artist": "Danielle Ponder - Everything Has Changed: The Tour",
+    "artist": "SOLD OUT: Danielle Ponder - Everything Has Changed: The Tour",
     "date": "2027-03-09",
     "time": "",
     "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/52316729/danielle-ponder-everything-has-changedthe-tour-portland-mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/52316729/sold-outdanielle-ponder-everything-has-changedthe-tour-portland-mississippi-studios",
     "source": "mississippi-studios"
   },
   {
@@ -2405,6 +3457,17 @@
     "venueId": "wonder-ballroom",
     "ticketUrl": "https://wonderballroom.com/event/noah-rinker/wonder-ballroom/portland-oregon/",
     "source": "wonder-ballroom"
+  },
+  {
+    "id": "auto-8a91ace4cacbd83087092744",
+    "artist": "Titus Kaphar: Ascension",
+    "date": "2027-03-13",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/titus-kaphar-ascension/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-09-19",
+    "kind": "Exhibition"
   },
   {
     "id": "auto-e3b31fc7978b9e95201757b2",
@@ -3460,6 +4523,15 @@
     "source": "polaris-hall"
   },
   {
+    "id": "auto-69a47202dafc34393e13a99a",
+    "artist": "The Hellp",
+    "date": "2027-05-18",
+    "time": "20:00",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/280787-the-hellp/",
+    "source": "crystal-ballroom"
+  },
+  {
     "id": "auto-6cb12a76594b44791ac0c8a5",
     "artist": "Whitney: Light Upon The Lake (10th Anniversary Tour) w/ Tyler Ballgame",
     "date": "2027-05-18",
@@ -3521,6 +4593,15 @@
     "venueId": "doug-fir",
     "ticketUrl": "https://dougfirlounge.com/event/jerrys-middle-finger-2/doug-fir/portland-oregon/",
     "source": "doug-fir"
+  },
+  {
+    "id": "auto-e2fa3376f9d70d150eda32a3",
+    "artist": "Gabe Quinn",
+    "date": "2027-05-22",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/gabe-quinn-may-22-2027-801720",
+    "source": "turn-turn-turn"
   },
   {
     "id": "auto-435239baf2376486571aa7ee",
@@ -3647,6 +4728,17 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/280606-joshua-slone/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-4fb979cbe7e97015d66aaee0",
+    "artist": "M. C. Escher: Infinite Variations",
+    "date": "2027-08-14",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/m-c-escher-infinite-variations/",
+    "source": "pam-exhibitions",
+    "endDate": "2028-01-09",
+    "kind": "Exhibition"
   },
   {
     "id": "auto-86375e5b0e286ab014db71c5",
