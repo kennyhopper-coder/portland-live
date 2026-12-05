@@ -385,98 +385,6 @@
     "kind": "Exhibition"
   },
   {
-    "id": "auto-521c581ac5cde1b34e8da6b7",
-    "artist": "Yule Benefit Tour 2026",
-    "date": "2026-12-04",
-    "time": "20:00",
-    "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/278582-yule-benefit-tour-2026/",
-    "source": "crystal-ballroom"
-  },
-  {
-    "id": "auto-c53e3266cb920bbd6b38869e",
-    "artist": "Renee Christine",
-    "date": "2026-12-04",
-    "time": "17:00",
-    "venueId": "holocene",
-    "ticketUrl": "https://www.holocene.org/events/2026-12-04-renee-christine-w-katy-and-the-null-sets-early-show",
-    "source": "holocene"
-  },
-  {
-    "id": "auto-e7a1739df4f0892c5c03b41e",
-    "artist": "Emo Nite at Holocene presented by Emo Nite LA",
-    "date": "2026-12-04",
-    "time": "21:00",
-    "venueId": "holocene",
-    "ticketUrl": "https://www.etix.com/ticket/p/95218364/emo-nite-at-holocene-presented-by-emo-nite-la-21-event-portland-holocene?partner_id=100",
-    "source": "holocene"
-  },
-  {
-    "id": "auto-1348982b4158abc575e6247e",
-    "artist": "SOLD OUT: Buck Meek",
-    "date": "2026-12-04",
-    "time": "21:00",
-    "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/56106710/sold-outbuck-meek-portland-mississippi-studios",
-    "source": "mississippi-studios"
-  },
-  {
-    "id": "auto-dd00656dc89c311c24953958",
-    "artist": "HARBOUR",
-    "date": "2026-12-04",
-    "time": "20:00",
-    "venueId": "polaris-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/47408418",
-    "source": "polaris-hall"
-  },
-  {
-    "id": "auto-3b01592ad32d9aa8ccf497a2",
-    "artist": "RENT Movie Bingo",
-    "date": "2026-12-04",
-    "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/rent-movie-bingo/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
-    "id": "auto-201a36d11b9ec100d5c5a640",
-    "artist": "SOLD OUT: Amber Autry: Happy Holler Tour (Early Show)",
-    "date": "2026-12-04",
-    "time": "19:00",
-    "venueId": "revolution-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/82008250/sold-outamber-autryhappy-holler-tour-early-show-portland-revolution-hall",
-    "source": "revolution-hall"
-  },
-  {
-    "id": "auto-8e376165fd55711428156cc3",
-    "artist": "SOLD OUT: Amber Autry: Happy Holler Tour (Late Show)",
-    "date": "2026-12-04",
-    "time": "21:30",
-    "venueId": "revolution-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/50577979/sold-outamber-autryhappy-holler-tour-late-show-portland-revolution-hall",
-    "source": "revolution-hall"
-  },
-  {
-    "id": "auto-792760f1a94a8203c0144a96",
-    "artist": "Sluzz + -IST + Orian's Cock + Casual Violence",
-    "date": "2026-12-04",
-    "time": "20:00",
-    "venueId": "turn-turn-turn",
-    "ticketUrl": "https://app.opendate.io/e/sluzz-ist-orian-s-cock-casual-violence-december-04-2026-805024",
-    "source": "turn-turn-turn"
-  },
-  {
-    "id": "auto-64bbe8a988551fea0402a407",
-    "artist": "New Constellations: It Comes In Waves Tour",
-    "date": "2026-12-04",
-    "time": "20:00",
-    "venueId": "wonder-ballroom",
-    "ticketUrl": "https://wonderballroom.com/event/new-constellations-it-comes-in-waves-tour/wonder-ballroom/portland-oregon/",
-    "source": "wonder-ballroom"
-  },
-  {
     "id": "auto-0485c561adf95ecb34e09d73",
     "artist": "Global Based: 12 Year Anniversary",
     "date": "2026-12-05",
@@ -1293,11 +1201,11 @@
   },
   {
     "id": "auto-d193b26c795e1e31993b4405",
-    "artist": "FINGER HEART: THE K-POP NIGHT",
+    "artist": "FINGER HEART: THE K-POP NIGHT feat. DJ Emoji Heap & performance by Nikki NiHao",
     "date": "2026-12-17",
     "time": "20:00",
     "venueId": "holocene",
-    "ticketUrl": "https://www.etix.com/ticket/p/62355048/finger-heart-the-k-pop-night-21-portland-holocene?partner_id=100",
+    "ticketUrl": "https://www.etix.com/ticket/p/62355048/finger-heart-the-k-pop-night-feat-dj-emoji-heap-performance-by-nikki-nihao-21-portland-holocene?partner_id=100",
     "source": "holocene"
   },
   {
@@ -1671,7 +1579,7 @@
     "id": "auto-2d0ab21666fadd2001b9cf2a",
     "artist": "The Macks",
     "date": "2026-12-31",
-    "time": "",
+    "time": "21:00",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/80232497/the-macks-portland-mississippi-studios",
     "source": "mississippi-studios"
@@ -2457,7 +2365,7 @@
     "date": "2027-02-02",
     "time": "19:00",
     "venueId": "holocene",
-    "ticketUrl": "https://www.etix.com/ticket/p/47171298/tony-jupiter-21-portland-holocene?partner_id=100",
+    "ticketUrl": "https://www.etix.com/ticket/p/47171298/tony-jupiter-w-chicano-mosh-21-portland-holocene?partner_id=100",
     "source": "holocene"
   },
   {
