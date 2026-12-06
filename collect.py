@@ -18,7 +18,7 @@ SITES = {
     "pam-exhibitions": "https://portlandartmuseum.org/exhibitions/",
     "pam-events": "https://portlandartmuseum.org/calendar/",
     "turn-turn-turn": "https://app.opendate.io/v/turn-turn-turn-3116?layout=iframe",
-    "newmark-theatre": "https://www.axs.com/venues/102293/newmark-theatre-portland-tickets",
+    "newmark-theatre": "https://www.portland5.com/events?venue%5B146%5D=146",
     "mississippi-studios": "https://mississippistudios.com/",
     "polaris-hall": "https://polarishall.com/",
     "revolution-hall": "https://www.revolutionhall.com/",
@@ -149,23 +149,34 @@ def turn_rows(url):
 def newmark_rows(url):
     visited = set()
     while url:
-        if url in visited or urlsplit(url).hostname != "www.axs.com":
+        if url in visited or urlsplit(url).hostname != "www.portland5.com":
             raise ValueError("Unexpected Newmark pagination")
         visited.add(url)
         doc = html.fromstring(fetch(url))
-        for link in doc.xpath('//a[contains(@href,"/events/")]'):
-            parts = [" ".join(v.split()).strip("… ") for v in link.itertext() if v.strip()]
-            label = " ".join(parts)
-            # AXS includes visually hidden month and weekday expansions.
-            clean = re.sub(r"\b([A-Za-z]{3})\s*\(?\1[a-z]+\)?", r"\1", label, flags=re.I)
-            date = re.search(DATE_TEXT, clean, re.I)
-            clock = re.search(r"\d{1,2}:\d{2}\s*[AP]M", clean, re.I)
-            if date and clock:
-                title = re.split(r"Newmark Theatre|See Event", clean[clock.end():], flags=re.I)[0].strip(" …-")
-                if title:
-                    yield title, parse(date[0]).date(), show_time(clock[0]), urljoin(url, link.get("href"))
-        more = doc.xpath('//a[contains(normalize-space(.),"More Results")]/@href')
-        url = urljoin(url, more[0]) if more else None
+        for card in nodes(doc, "newmark-theatre"):
+            links = nodes(card, "teaser__link")
+            if not links:
+                continue
+            link = links[0]
+            label = " ".join(" ".join(nodes(card, "teaser__body")[0].itertext()).split())
+            times = re.search(r"\d{1,2}:\d{2}\s*[AP]M", label, re.I)
+            dates = label[:times.start()].strip() if times else label
+            parts = re.split(r"\s+to\s+|\s+[–—-]\s+", dates, flags=re.I)
+            if len(parts) == 2:
+                # The venue abbreviates ranges such as December 4 to 6, 2026.
+                year = re.search(r"\d{4}", parts[1])[0]
+                start = parse(parts[0], default=datetime(int(year), 1, 1)).date()
+                if parts[1][0].isdigit():
+                    parts[1] = start.strftime("%B ") + parts[1]
+                end = parse(parts[1], default=datetime(start.year, start.month, 1)).date()
+                if end < start and not re.search(r"\d{4}", parts[0]):
+                    start = start.replace(year=start.year - 1)
+            else:
+                start = end = parse(dates).date()
+            yield (link.text_content(), start, show_time(times[0]) if times else "",
+                   urljoin(url, link.get("href")), "", "", end, "Performance")
+        next_page = doc.xpath('//a[@rel="next"]/@href')
+        url = urljoin(url, next_page[0]) if next_page else None
 
 
 def rows(venue, today):
