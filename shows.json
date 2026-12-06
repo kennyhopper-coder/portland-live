@@ -385,6 +385,17 @@
     "kind": "Exhibition"
   },
   {
+    "id": "auto-f6f49469c3d12e696f7b22a9",
+    "artist": "NOT-Cracker",
+    "date": "2026-12-04",
+    "time": "",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/not-cracker",
+    "source": "newmark-theatre",
+    "endDate": "2026-12-06",
+    "kind": "Performance"
+  },
+  {
     "id": "auto-0485c561adf95ecb34e09d73",
     "artist": "Global Based: 12 Year Anniversary",
     "date": "2026-12-05",
@@ -638,12 +649,22 @@
   },
   {
     "id": "auto-5466c28a10a7dc91aa3c23ba",
-    "artist": "SOLD OUT: Oliver Hazard",
+    "artist": "Oliver Hazard",
     "date": "2026-12-08",
     "time": "20:00",
     "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/90221796/sold-outoliver-hazard-portland-mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/90221796/oliver-hazard-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-cc803b4ab3513644c494df8d",
+    "artist": "In the Christmas Mood with the Glenn Miller Orchestra",
+    "date": "2026-12-08",
+    "time": "19:00",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/christmas-mood-glenn-miller-orchestra",
+    "source": "newmark-theatre",
+    "kind": "Performance"
   },
   {
     "id": "auto-230ef535b50e5cd80be40a73",
@@ -865,6 +886,17 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-97c46f9369da91a5a5082f02",
+    "artist": "Cool Yule",
+    "date": "2026-12-11",
+    "time": "",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/cool-yule",
+    "source": "newmark-theatre",
+    "endDate": "2026-12-13",
+    "kind": "Performance"
+  },
+  {
     "id": "auto-67ed36f0370987306e763cfd",
     "artist": "Mason Jennings",
     "date": "2026-12-11",
@@ -913,11 +945,11 @@
   },
   {
     "id": "auto-2e69f1cc8fa3c2927182196f",
-    "artist": "SOLD OUT: OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
+    "artist": "OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
     "date": "2026-12-12",
     "time": "21:00",
     "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/32694648/sold-outok-not-ok-radiohead-tributeplays-the-bends-live-portland-mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/32694648/ok-not-ok-radiohead-tributeplays-the-bends-live-portland-mississippi-studios",
     "source": "mississippi-studios"
   },
   {
@@ -1059,12 +1091,12 @@
     "summary": "In this hands-on workshop, we demonstrate generative composition techniques and breaks down evolving modular patches."
   },
   {
-    "id": "auto-6aa91e544703f973b91c15e9",
-    "artist": "Love Hiss (duo) + AC Sapphire + Elizabeth Veneble",
+    "id": "auto-9ff1db2b821e7d7a92817f44",
+    "artist": "Love Hiss (duo) + AC Sapphire + Elizabeth Venable (Fronjentress)",
     "date": "2026-12-13",
     "time": "16:00",
     "venueId": "turn-turn-turn",
-    "ticketUrl": "https://app.opendate.io/e/love-hiss-duo-ac-sapphire-elizabeth-veneble-december-13-2026-805028",
+    "ticketUrl": "https://app.opendate.io/e/love-hiss-duo-ac-sapphire-elizabeth-venable-fronjentress-december-13-2026-805028",
     "source": "turn-turn-turn"
   },
   {
@@ -1216,6 +1248,16 @@
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/41737560/portland-songwriters-guildholiday-hits-vol5-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-d9a8754eba9533edf28edf53",
+    "artist": "Dusty Slay: The Neighborhood Guy",
+    "date": "2026-12-17",
+    "time": "19:00",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/dusty-slay-neighborhood-guy",
+    "source": "newmark-theatre",
+    "kind": "Performance"
   },
   {
     "id": "auto-9c3786271f87d72719b36a81",
@@ -1950,6 +1992,16 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-9e76abfa62322ad234f3b1ea",
+    "artist": "Jesse Cook - Forever Live Tour",
+    "date": "2027-01-15",
+    "time": "19:30",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/jesse-cook-forever-live-tour",
+    "source": "newmark-theatre",
+    "kind": "Performance"
+  },
+  {
     "id": "auto-b25a6259a7e4dcbf0be10348",
     "artist": "Immersion",
     "date": "2027-01-16",
@@ -2035,6 +2087,16 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-fd26cc2e69d63bcb4b7699fd",
+    "artist": "Ilana Glazer Live!",
+    "date": "2027-01-21",
+    "time": "19:00",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/ilana-glazer-live",
+    "source": "newmark-theatre",
+    "kind": "Performance"
+  },
+  {
     "id": "auto-121679e2d62379e8990f2b63",
     "artist": "Tara Clerkin Trio",
     "date": "2027-01-21",
@@ -2114,6 +2176,16 @@
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/89518340/youth-fountain-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-62c9dafecc1a0596bbaec67b",
+    "artist": "The Man Who Saw Heaven",
+    "date": "2027-01-23",
+    "time": "18:00",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/man-who-saw-heaven",
+    "source": "newmark-theatre",
+    "kind": "Performance"
   },
   {
     "id": "auto-97420fa76fa53bc9824a755d",
@@ -2246,6 +2318,16 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-91069c39dc6865df7549d863",
+    "artist": "Naked Classics: Enigma Variations",
+    "date": "2027-01-29",
+    "time": "18:30",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/naked-classics-enigma-variations",
+    "source": "newmark-theatre",
+    "kind": "Performance"
+  },
+  {
     "id": "auto-5d8d75a0d30893693b4cd0ef",
     "artist": "Nat & Alex Wolff - The Soon Tour",
     "date": "2027-01-29",
@@ -2289,6 +2371,16 @@
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/34248095/cytrus-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-1ef72f6a73682b52d5f603c6",
+    "artist": "Ryan Hamilton: Making Good Time",
+    "date": "2027-01-30",
+    "time": "19:00",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/ryan-hamilton-making-good-time",
+    "source": "newmark-theatre",
+    "kind": "Performance"
   },
   {
     "id": "auto-608547b54fc409526ed1a641",
@@ -2825,6 +2917,16 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-8ae4e987b58af8924bc18619",
+    "artist": "Community Concert, Downtown!",
+    "date": "2027-02-21",
+    "time": "16:00",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/community-concert-downtown",
+    "source": "newmark-theatre",
+    "kind": "Performance"
+  },
+  {
     "id": "auto-cb100cfe7b48dcc967e175f3",
     "artist": "@",
     "date": "2027-02-21",
@@ -3014,6 +3116,16 @@
     "source": "doug-fir"
   },
   {
+    "id": "auto-f69f33db36b5fe83a5aa07c3",
+    "artist": "By the People, For the People: Bizet & Márquez",
+    "date": "2027-02-28",
+    "time": "16:00",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/people-people-bizet-marquez",
+    "source": "newmark-theatre",
+    "kind": "Performance"
+  },
+  {
     "id": "auto-ccfebd94ba8e3553f2c75537",
     "artist": "Jack Kays – Jack Kays And His Band",
     "date": "2027-02-28",
@@ -3149,6 +3261,17 @@
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/42433332/may-erlewine-with-packy-lundholm-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-31d4fe6a6fccfaabe48f6219",
+    "artist": "Porgy and Bess",
+    "date": "2027-03-05",
+    "time": "",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/porgy-and-bess",
+    "source": "newmark-theatre",
+    "endDate": "2027-03-13",
+    "kind": "Performance"
   },
   {
     "id": "auto-9dd6f03c99b0e4e8e459b28b",
@@ -3513,6 +3636,17 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-2f802561b2e3669336615640",
+    "artist": "Spring Stars",
+    "date": "2027-03-19",
+    "time": "",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/spring-stars",
+    "source": "newmark-theatre",
+    "endDate": "2027-03-20",
+    "kind": "Performance"
+  },
+  {
     "id": "auto-51fcd190a53786d8b2b83530",
     "artist": "BERTHA: Grateful Drag - The World's First All-Drag Grateful Dead Tribute Band",
     "date": "2027-03-19",
@@ -3547,6 +3681,16 @@
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/93050804/all-my-friends-tour-with-pivot-gang-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-2a07f90d4e2581a05fac8491",
+    "artist": "Brian Henson's Puppet Up!",
+    "date": "2027-03-21",
+    "time": "19:00",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/brian-hensons-puppet",
+    "source": "newmark-theatre",
+    "kind": "Performance"
   },
   {
     "id": "auto-0cf4c1c45bf8dc54e25efa6d",
@@ -3637,6 +3781,16 @@
     "venueId": "doug-fir",
     "ticketUrl": "https://dougfirlounge.com/event/garcia-birthday-band-2-show-package/doug-fir/portland-oregon/",
     "source": "doug-fir"
+  },
+  {
+    "id": "auto-c12fe15b6422abf9cc481477",
+    "artist": "Shaila Dúrcal",
+    "date": "2027-03-26",
+    "time": "20:00",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/shaila-durcal",
+    "source": "newmark-theatre",
+    "kind": "Performance"
   },
   {
     "id": "auto-9664692007a284c7bf10a78e",
@@ -3846,6 +4000,17 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-6d26d2f0e96d85023faf98dd",
+    "artist": "MADCAP",
+    "date": "2027-04-02",
+    "time": "",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/madcap",
+    "source": "newmark-theatre",
+    "endDate": "2027-04-10",
+    "kind": "Performance"
+  },
+  {
     "id": "auto-48943bd9f1bce56fcce63e5a",
     "artist": "Midrift",
     "date": "2027-04-02",
@@ -3981,6 +4146,17 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-f7b32f00c54f016c816c8e33",
+    "artist": "OBT Annual School Performance",
+    "date": "2027-04-10",
+    "time": "",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/obt-annual-school-performance",
+    "source": "newmark-theatre",
+    "endDate": "2027-04-11",
+    "kind": "Performance"
+  },
+  {
     "id": "auto-5e19bcdc069660f08991e7d7",
     "artist": "Gus Dapperton: 4 Dear Life Tour",
     "date": "2027-04-10",
@@ -4044,6 +4220,16 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-820d926ec44d983c5354e7f2",
+    "artist": "Heather McMahan: Burning Down The House Tour",
+    "date": "2027-04-16",
+    "time": "20:00",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/heather-mcmahan-burning-down-house-tour",
+    "source": "newmark-theatre",
+    "kind": "Performance"
+  },
+  {
     "id": "auto-c11aa51ae4db619a588137b3",
     "artist": "Slow Crush",
     "date": "2027-04-16",
@@ -4060,6 +4246,16 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/280776-the-portland-record-show/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-4c391d72c013023e18a07e77",
+    "artist": "Maria Bamford",
+    "date": "2027-04-17",
+    "time": "19:30",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/maria-bamford",
+    "source": "newmark-theatre",
+    "kind": "Performance"
   },
   {
     "id": "auto-18fef41f0e6ced589a5878a3",
@@ -4132,6 +4328,17 @@
     "venueId": "holocene",
     "ticketUrl": "https://www.etix.com/ticket/p/73111126/dj-dave-hardcore-software-tour-21-portland-holocene?partner_id=100",
     "source": "holocene"
+  },
+  {
+    "id": "auto-a2d52f7a13c3992241668c4f",
+    "artist": "Tentacle Tribe",
+    "date": "2027-04-22",
+    "time": "",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/tentacle-tribe",
+    "source": "newmark-theatre",
+    "endDate": "2027-04-24",
+    "kind": "Performance"
   },
   {
     "id": "auto-57d2c816ec49df308acf17b8",
@@ -4359,6 +4566,17 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-ce934ba67197e14a8356bd74",
+    "artist": "MOMIX",
+    "date": "2027-05-13",
+    "time": "",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/momix",
+    "source": "newmark-theatre",
+    "endDate": "2027-05-15",
+    "kind": "Performance"
+  },
+  {
     "id": "auto-62027dc68eb0cb14228b1cc4",
     "artist": "Too Many Zooz: Audio Lipstick Tour",
     "date": "2027-05-13",
@@ -4557,6 +4775,17 @@
     "source": "doug-fir"
   },
   {
+    "id": "auto-8d7f7b8759f8208af60782c4",
+    "artist": "Hot Summer",
+    "date": "2027-06-04",
+    "time": "",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/hot-summer",
+    "source": "newmark-theatre",
+    "endDate": "2027-06-05",
+    "kind": "Performance"
+  },
+  {
     "id": "auto-1a85ef37b0a92a35d1dd1692",
     "artist": "An evening with They Might Be Giants",
     "date": "2027-06-05",
@@ -4582,6 +4811,17 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/279495-an-evening-with-they-might-be-giants/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-80ad3b3acb86020a66014982",
+    "artist": "Ragamala Dance Company",
+    "date": "2027-06-09",
+    "time": "",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/ragamala-dance-company",
+    "source": "newmark-theatre",
+    "endDate": "2027-06-10",
+    "kind": "Performance"
   },
   {
     "id": "auto-30a7429ea8caccd279105e12",
@@ -4629,6 +4869,16 @@
     "source": "holocene"
   },
   {
+    "id": "auto-e53167c13bc1a1ddd85d3cbb",
+    "artist": "Swan Lake",
+    "date": "2027-06-29",
+    "time": "19:00",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/swan-lake-0",
+    "source": "newmark-theatre",
+    "kind": "Performance"
+  },
+  {
     "id": "auto-430e52076370e335fb10b9a0",
     "artist": "Joshua Slone",
     "date": "2027-07-24",
@@ -4674,6 +4924,16 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/32713252/welcome-to-night-valeattack-of-the-space-people-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-96cc046f443fe25e537600db",
+    "artist": "Small Town Murder",
+    "date": "2027-10-01",
+    "time": "20:00",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/small-town-murder",
+    "source": "newmark-theatre",
+    "kind": "Performance"
   },
   {
     "id": "auto-cd6cc6a4f1a82b52b2307aae",
