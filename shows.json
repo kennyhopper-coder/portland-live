@@ -385,124 +385,6 @@
     "kind": "Exhibition"
   },
   {
-    "id": "auto-f6f49469c3d12e696f7b22a9",
-    "artist": "NOT-Cracker",
-    "date": "2026-12-04",
-    "time": "",
-    "venueId": "newmark-theatre",
-    "ticketUrl": "https://www.portland5.com/event/not-cracker",
-    "source": "newmark-theatre",
-    "endDate": "2026-12-06",
-    "kind": "Performance"
-  },
-  {
-    "id": "auto-a239a47ad46572c923388206",
-    "artist": "Buffalo Traffic Jam",
-    "date": "2026-12-06",
-    "time": "20:00",
-    "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/279126-buffalo-traffic-jam/",
-    "source": "crystal-ballroom"
-  },
-  {
-    "id": "auto-620344992b4b31e92fb939d7",
-    "artist": "Jeremiah Chiu",
-    "date": "2026-12-06",
-    "time": "19:00",
-    "venueId": "holocene",
-    "ticketUrl": "https://www.etix.com/ticket/p/46707871/jeremiah-chiu-w-limanjaya-dj-cuica-21-portland-holocene?partner_id=100",
-    "source": "holocene"
-  },
-  {
-    "id": "auto-669263c24b7f5fd12fe22315",
-    "artist": "School of Rock Vancouver - Fall 2026 Mid-Season Showcase",
-    "date": "2026-12-06",
-    "time": "11:30",
-    "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/39161074/school-of-rock-vancouver-fall-2026-midseason-showcase-portland-mississippi-studios",
-    "source": "mississippi-studios"
-  },
-  {
-    "id": "auto-700e93f8243ddedcde504b49",
-    "artist": "Wishy - Nature's Pill Tour",
-    "date": "2026-12-06",
-    "time": "20:00",
-    "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/52582032/wishy-natures-pill-tour-portland-mississippi-studios",
-    "source": "mississippi-studios"
-  },
-  {
-    "id": "auto-90d596c096f6fd2ce18558b6",
-    "artist": "WHY?",
-    "date": "2026-12-06",
-    "time": "20:00",
-    "venueId": "polaris-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/38655516",
-    "source": "polaris-hall"
-  },
-  {
-    "id": "auto-83d44d3cd50e5c213e3d5e87",
-    "artist": "Harold and Maude (1971)",
-    "date": "2026-12-06",
-    "time": "14:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/harold-and-maude-1971/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "Portland Art Museum"
-  },
-  {
-    "id": "auto-689775906893589eb46457fe",
-    "artist": "The Shining x Movie Book Club",
-    "date": "2026-12-06",
-    "time": "14:30",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/the-shining-x-movie-book-club/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
-    "id": "auto-98ebdf6a44f4e6337dd9523a",
-    "artist": "Carol x Pride Northwest",
-    "date": "2026-12-06",
-    "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/carol-x-pride-northwest/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
-    "id": "auto-2ac0f9d1244dc0f1e4cdf1f4",
-    "artist": "Choir! Choir! Choir!",
-    "date": "2026-12-06",
-    "time": "20:00",
-    "venueId": "revolution-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/62407948/choirchoirchoir-portland-revolution-hall",
-    "source": "revolution-hall"
-  },
-  {
-    "id": "auto-0abd9d298776e5397d1b7cc3",
-    "artist": "Open Channels",
-    "date": "2026-12-06",
-    "time": "15:00",
-    "venueId": "synth-library-portland",
-    "ticketUrl": "https://www.synthlibraryportland.org/events/open-channels-december6",
-    "source": "synth-library-portland",
-    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
-    "summary": "The mixer channels are open—bring some gear and share your sounds or just come to see what happens. This monthly gathering is for electronic musicians of all experience levels to connect, experiment, and share with…"
-  },
-  {
-    "id": "auto-353b2a767f6a48472a08ba4a",
-    "artist": "**MOVED TO ROSELAND THEATER** FROST CHILDREN",
-    "date": "2026-12-06",
-    "time": "20:00",
-    "venueId": "wonder-ballroom",
-    "ticketUrl": "https://wonderballroom.com/event/moved-to-roseland-theater-frost-children/wonder-ballroom/portland-oregon/",
-    "source": "wonder-ballroom"
-  },
-  {
     "id": "auto-4886e3b8c9ba05fc603788f4",
     "artist": "Cannons",
     "date": "2026-12-07",
@@ -661,6 +543,15 @@
     "venueId": "wonder-ballroom",
     "ticketUrl": "https://wonderballroom.com/event/spike-and-the-gimme-gimmes/wonder-ballroom/portland-oregon/",
     "source": "wonder-ballroom"
+  },
+  {
+    "id": "auto-a660ebbe8fd5c0fbc331c7e9",
+    "artist": "Crystal Ballroom History & Art Tour",
+    "date": "2026-12-10",
+    "time": "10:00",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/280859-crystal-ballroom-history-art-tour/",
+    "source": "crystal-ballroom"
   },
   {
     "id": "auto-8c3def3144c1dae3b487144a",
@@ -1114,6 +1005,15 @@
     "source": "turn-turn-turn"
   },
   {
+    "id": "auto-d49d59103dccc90d76bd6cf8",
+    "artist": "Crystal Ballroom History & Art Tour",
+    "date": "2026-12-17",
+    "time": "10:00",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/280858-crystal-ballroom-history-art-tour/",
+    "source": "crystal-ballroom"
+  },
+  {
     "id": "auto-ee4be93203088df14c724998",
     "artist": "Crystal Ballroom History & Art Tour",
     "date": "2026-12-17",
@@ -1340,6 +1240,24 @@
     "summary": "Join us to build HAGIWO's MOD2, a flexible reprogrammable DIY Eurorack Module. This compact 8hp open source module is able to flexibly swap between several premade firmwares including a sample player, individual…"
   },
   {
+    "id": "auto-fd06ef7562d347077a0f0356",
+    "artist": "Xmas Party w/ The Neon Prairie Dogs + Black Shelton",
+    "date": "2026-12-19",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/xmas-party-w-the-neon-prairie-dogs-black-shelton-december-19-2026-814224",
+    "source": "turn-turn-turn"
+  },
+  {
+    "id": "auto-3abf888e4d272d64fc96672e",
+    "artist": "Crystal Ballroom History & Art Tour",
+    "date": "2026-12-20",
+    "time": "10:00",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/280857-crystal-ballroom-history-art-tour/",
+    "source": "crystal-ballroom"
+  },
+  {
     "id": "auto-c140453387a03040bec5d989",
     "artist": "Gothmas: Constant Debauchery (Depeche Mode), Kiss Me Kiss Me Kiss Me (The Cure), Precious Machinery (Siouxsie and the Banshees)",
     "date": "2026-12-20",
@@ -1420,6 +1338,15 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-e8a9ca59317fa913e15aec60",
+    "artist": "The Windshields (Wipers) w/ Karaoke",
+    "date": "2026-12-21",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/the-windshields-wipers-w-karaoke-december-21-2026-814228",
+    "source": "turn-turn-turn"
+  },
+  {
     "id": "auto-587c3766cc8dbe64623fd2e8",
     "artist": "Women and Non-Binary Electronic Music Meetup",
     "date": "2026-12-23",
@@ -1429,6 +1356,15 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
     "summary": "All women and non-binary folks are welcome to join us for a monthly event series that encourages learning together, jam together, and connect with other artists in the area. We want to create a welcoming environment…"
+  },
+  {
+    "id": "auto-ad7167bde08ca44117505cea",
+    "artist": "Crystal Ballroom History & Art Tour",
+    "date": "2026-12-24",
+    "time": "10:00",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/280856-crystal-ballroom-history-art-tour/",
+    "source": "crystal-ballroom"
   },
   {
     "id": "auto-360ed4b970f4085b8fbe74a8",
@@ -1480,6 +1416,15 @@
     "source": "turn-turn-turn"
   },
   {
+    "id": "auto-4b1344b6846d4703363fd253",
+    "artist": "Crystal Ballroom History & Art Tour",
+    "date": "2026-12-27",
+    "time": "10:00",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/280855-crystal-ballroom-history-art-tour/",
+    "source": "crystal-ballroom"
+  },
+  {
     "id": "auto-f6a27dbb3e097948772b7f56",
     "artist": "The Wizard of Oz (1939)",
     "date": "2026-12-27",
@@ -1489,6 +1434,15 @@
     "source": "pam-events",
     "kind": "Screening or experience",
     "location": "Portland Art Museum"
+  },
+  {
+    "id": "auto-afc77e44d1011c655e850988",
+    "artist": "Crystal Ballroom History & Art Tour",
+    "date": "2026-12-31",
+    "time": "10:00",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/280854-crystal-ballroom-history-art-tour/",
+    "source": "crystal-ballroom"
   },
   {
     "id": "auto-476e9ba089d0f9f8d3ef0804",
@@ -1528,11 +1482,11 @@
   },
   {
     "id": "auto-17647c18e3d2280c923764cc",
-    "artist": "The Disco Biscuits NYE",
+    "artist": "SOLD OUT: The Disco Biscuits NYE",
     "date": "2026-12-31",
     "time": "20:00",
     "venueId": "revolution-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/95972752/the-disco-biscuits-nye-portland-revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/95972752/sold-outthe-disco-biscuits-nye-portland-revolution-hall",
     "source": "revolution-hall"
   },
   {
@@ -1680,7 +1634,7 @@
     "id": "auto-a4fe73d5ec6a7b91ad356fd7",
     "artist": "Jacqueline Hyde (EP Release)",
     "date": "2027-01-07",
-    "time": "",
+    "time": "20:00",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/59417770/jacqueline-hyde-ep-release-portland-mississippi-studios",
     "source": "mississippi-studios"
@@ -1707,10 +1661,19 @@
     "id": "auto-4311150fc8cc47d40b291708",
     "artist": "Family Worship Center & White Lightning Co. (Album Release)",
     "date": "2027-01-08",
-    "time": "",
+    "time": "21:00",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/65563353/family-worship-center-white-lightning-coalbum-release-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-c94a19286b7635aaf5d602c0",
+    "artist": "RHYTHM IS A DANCER: An early evening 90s Dance Party hosted by SNAP!",
+    "date": "2027-01-09",
+    "time": "17:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/95058177/rhythm-is-a-dancer-an-early-evening-90s-dance-party-hosted-by-snap-21-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-05671026848cbb456adf783d",
@@ -1725,7 +1688,7 @@
     "id": "auto-7df1b92f86e58db284fcd0c0",
     "artist": "Lil' Lilith Fair",
     "date": "2027-01-09",
-    "time": "",
+    "time": "20:00",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/69296420/lillilith-fair-portland-mississippi-studios",
     "source": "mississippi-studios"
@@ -2043,11 +2006,11 @@
   },
   {
     "id": "auto-c8209e33f04c4c178b60a660",
-    "artist": "Dungeons & Drag Queens",
+    "artist": "Dungeons & Drag Queens featuring Heidi N Closet",
     "date": "2027-01-23",
     "time": "17:00",
     "venueId": "holocene",
-    "ticketUrl": "https://www.etix.com/ticket/p/40491785/dungeons-drag-queens-early-show-21-portland-holocene?partner_id=100",
+    "ticketUrl": "https://www.etix.com/ticket/p/40491785/dungeons-drag-queens-featuring-heidi-n-closet-early-show-21-portland-holocene?partner_id=100",
     "source": "holocene"
   },
   {
@@ -2274,6 +2237,15 @@
     "kind": "Performance"
   },
   {
+    "id": "auto-5be768b88c3b292b51abb0f7",
+    "artist": "Life During Wartime - Talking Heads Experience",
+    "date": "2027-01-30",
+    "time": "20:00",
+    "venueId": "polaris-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/31777798",
+    "source": "polaris-hall"
+  },
+  {
     "id": "auto-608547b54fc409526ed1a641",
     "artist": "Data Consciousness: Reframing Blackness in Contemporary Print",
     "date": "2027-01-30",
@@ -2349,6 +2321,15 @@
     "time": "19:00",
     "venueId": "holocene",
     "ticketUrl": "https://www.etix.com/ticket/p/47171298/tony-jupiter-w-chicano-mosh-21-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
+    "id": "auto-5cda89aacc99e61d78c9fc41",
+    "artist": "Star Chamber // Glass Rabbit // Hayley Lynn and the Villains",
+    "date": "2027-02-03",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/38577580/star-chamber-glass-rabbit-hayley-lynn-and-the-villains-21-portland-holocene?partner_id=100",
     "source": "holocene"
   },
   {
@@ -2554,6 +2535,15 @@
     "source": "holocene"
   },
   {
+    "id": "auto-b2a84c1a517d5eb36a408d8e",
+    "artist": "Robbie Fulks, Rhett Miller & Tift Merritt: \"True Songs and Tall Tales\" Tour",
+    "date": "2027-02-11",
+    "time": "20:00",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/36147491/robbie-fulksrhett-miller-tift-merritttrue-songs-and-tall-talestour-portland-revolution-hall",
+    "source": "revolution-hall"
+  },
+  {
     "id": "auto-a089270d7f6ede2d82e2cf9f",
     "artist": "Abbie Gamboa",
     "date": "2027-02-12",
@@ -2669,6 +2659,15 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/87407069/andrea-gibsons-love-letter-from-the-afterlife-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-c659c2496568849f0b2346ac",
+    "artist": "Stephen Steinbrink + Kate Davis + Layperson",
+    "date": "2027-02-17",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/stephen-steinbrink-kate-davis-layperson-february-17-2027-814218",
+    "source": "turn-turn-turn"
   },
   {
     "id": "auto-08d5cfeb5770ea15afb45864",
@@ -3536,6 +3535,15 @@
     "source": "newmark-theatre",
     "endDate": "2027-03-20",
     "kind": "Performance"
+  },
+  {
+    "id": "auto-9a3ed93ad0ddd8856df86e1f",
+    "artist": "Rhododendron",
+    "date": "2027-03-19",
+    "time": "20:00",
+    "venueId": "polaris-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/90650549",
+    "source": "polaris-hall"
   },
   {
     "id": "auto-51fcd190a53786d8b2b83530",
