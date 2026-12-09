@@ -385,33 +385,6 @@
     "kind": "Exhibition"
   },
   {
-    "id": "auto-4886e3b8c9ba05fc603788f4",
-    "artist": "Cannons",
-    "date": "2026-12-07",
-    "time": "20:00",
-    "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/279127-cannons/",
-    "source": "crystal-ballroom"
-  },
-  {
-    "id": "auto-95c9b4cc62eb5c7f2617e5bd",
-    "artist": "Father Of Peace",
-    "date": "2026-12-07",
-    "time": "19:00",
-    "venueId": "holocene",
-    "ticketUrl": "https://www.etix.com/ticket/p/43232147/father-of-peace-the-year-of-madness-the-mystery-century-tour-portland-holocene?partner_id=100",
-    "source": "holocene"
-  },
-  {
-    "id": "auto-81b5db81eed035450fcb0c0e",
-    "artist": "TINY HABITS – The Keepers Tour",
-    "date": "2026-12-07",
-    "time": "19:30",
-    "venueId": "wonder-ballroom",
-    "ticketUrl": "https://wonderballroom.com/event/tiny-habits-the-keepers-tour/wonder-ballroom/portland-oregon/",
-    "source": "wonder-ballroom"
-  },
-  {
     "id": "auto-9c4857115df0d54ddb4d09d3",
     "artist": "YAELOKRE",
     "date": "2026-12-08",
@@ -1237,7 +1210,7 @@
     "ticketUrl": "https://www.synthlibraryportland.org/events/build-a-mod2-reprogrammable-sample-drum-module",
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
-    "summary": "Join us to build HAGIWO's MOD2, a flexible reprogrammable DIY Eurorack Module. This compact 8hp open source module is able to flexibly swap between several premade firmwares including a sample player, individual…"
+    "summary": "Join us to build HAGIWO's MOD2, a flexible reprogrammable DIY Eurorack Module. This compact 8hp open-source module is able to flexibly swap between several premade firmwares including a sample player, individual…"
   },
   {
     "id": "auto-fd06ef7562d347077a0f0356",
@@ -1499,6 +1472,15 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
     "summary": "Drop-in hours for members of any tier to drop by the library every Thursday 4-8:30pm, no RSVP needed!"
+  },
+  {
+    "id": "auto-433a4eafdfe98c544560c326",
+    "artist": "Emo Nite at Holocene presented by Emo Nite LA",
+    "date": "2027-01-01",
+    "time": "21:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/77185808/emo-nite-at-holocene-presented-by-emo-nite-la-21-event-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-d4d09847077856e188a98de0",
@@ -1885,6 +1867,15 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-ccc2ba164d551cc1ac9ff9ef",
+    "artist": "Xray Xeroxx (LA) + Muscle Cats + The Stress Balls (Boston) + Girl Drink Drunks",
+    "date": "2027-01-16",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/xray-xeroxx-la-muscle-cats-the-stress-balls-boston-girl-drink-drunks-january-16-2027-815364",
+    "source": "turn-turn-turn"
+  },
+  {
     "id": "auto-38290083e88a88d50dd2011c",
     "artist": "Persepolis (2007, Iran) x ScreenPLAY!",
     "date": "2027-01-17",
@@ -1941,10 +1932,10 @@
     "source": "mississippi-studios"
   },
   {
-    "id": "auto-fd26cc2e69d63bcb4b7699fd",
+    "id": "auto-4b560c943a1bb02d0adf7dbf",
     "artist": "Ilana Glazer Live!",
     "date": "2027-01-21",
-    "time": "19:00",
+    "time": "",
     "venueId": "newmark-theatre",
     "ticketUrl": "https://www.portland5.com/event/ilana-glazer-live",
     "source": "newmark-theatre",
@@ -2753,6 +2744,15 @@
     "source": "doug-fir"
   },
   {
+    "id": "auto-305c51999147e201ac5605f6",
+    "artist": "The Criticals",
+    "date": "2027-02-20",
+    "time": "17:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/39780014/the-criticals-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-8a7b1dabb0f6eae241b98343",
     "artist": "Ryan Conner",
     "date": "2027-02-20",
@@ -2934,6 +2934,15 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-17d1b7e55591e27a5f2cc8b5",
+    "artist": "Stephen Malkmus",
+    "date": "2027-02-26",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/stephen-malkmus-4/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
     "id": "auto-3a00db469baa576c9d7f31b6",
     "artist": "Sparklmami",
     "date": "2027-02-26",
@@ -2986,6 +2995,15 @@
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/92834953/syd-olivia-talk-sht-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-c75110b49db214b7034339c1",
+    "artist": "Cut Worms",
+    "date": "2027-02-27",
+    "time": "20:00",
+    "venueId": "polaris-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/72747116",
+    "source": "polaris-hall"
   },
   {
     "id": "auto-c0af0f1bcb9adcede9588a9c",
@@ -3236,6 +3254,15 @@
     "source": "wonder-ballroom"
   },
   {
+    "id": "auto-82130e48bcc24f223ab38b94",
+    "artist": "Colemine Revue feat. Parlor Greens, Kendra Morris, & Taylor Williams",
+    "date": "2027-03-07",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/33320640/colemine-revue-featparlor-greenskendra-morristaylor-williams-portland-mississippi-studios",
+    "source": "mississippi-studios"
+  },
+  {
     "id": "auto-b8fa433c1589048387e1f1a4",
     "artist": "Sparrow Smith and the Resonant Rogues",
     "date": "2027-03-07",
@@ -3299,6 +3326,15 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-569da7deb1e30644e8918856",
+    "artist": "The Free Label",
+    "date": "2027-03-10",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/71842893/the-free-label-21-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-414c9bd6a29aae9b44bf2a73",
     "artist": "Holy Fawn",
     "date": "2027-03-10",
@@ -3351,6 +3387,15 @@
     "venueId": "doug-fir",
     "ticketUrl": "https://dougfirlounge.com/event/ural-thomas-the-pain/doug-fir/portland-oregon/",
     "source": "doug-fir"
+  },
+  {
+    "id": "auto-1c2efb9393f1a57091818fb5",
+    "artist": "HARD PROMISES: The Songs of Tom Petty",
+    "date": "2027-03-12",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/39566216/hard-promisesthe-songs-of-tom-petty-portland-mississippi-studios",
+    "source": "mississippi-studios"
   },
   {
     "id": "auto-48fb88d7502667baece64e03",
@@ -3407,6 +3452,15 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/280191-chiodos/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-a12ca24615cea94061feba79",
+    "artist": "REBOUNDER - The \"Downtown People\" Tour",
+    "date": "2027-03-14",
+    "time": "20:00",
+    "venueId": "polaris-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/63168005",
+    "source": "polaris-hall"
   },
   {
     "id": "auto-90251a0463cdb05632f0bbbe",
@@ -3646,6 +3700,15 @@
     "source": "holocene"
   },
   {
+    "id": "auto-a76a84448041881e12aa5511",
+    "artist": "Benjamin Tod - Live & Alone 2027 Solo Tour",
+    "date": "2027-03-25",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/42299689/benjamin-tod-live-alone-2027-solo-tour-portland-mississippi-studios",
+    "source": "mississippi-studios"
+  },
+  {
     "id": "auto-a6af6fd8eedc7a8a65eacb9e",
     "artist": "Vacations - Pursuit of Anything Tour",
     "date": "2027-03-25",
@@ -3680,6 +3743,15 @@
     "venueId": "doug-fir",
     "ticketUrl": "https://dougfirlounge.com/event/garcia-birthday-band-2-show-package/doug-fir/portland-oregon/",
     "source": "doug-fir"
+  },
+  {
+    "id": "auto-6f48b3dec7bc5d62c6841bb0",
+    "artist": "Delicate Steve",
+    "date": "2027-03-26",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/70535588/delicate-steve-portland-mississippi-studios",
+    "source": "mississippi-studios"
   },
   {
     "id": "auto-c12fe15b6422abf9cc481477",
@@ -3836,6 +3908,15 @@
     "source": "doug-fir"
   },
   {
+    "id": "auto-ed454fb867cc48446b6a3c3f",
+    "artist": "mercury",
+    "date": "2027-03-31",
+    "time": "19:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/31521783/mercury-w-softly-all-ages-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-022b5fe12f90b85ba8db9609",
     "artist": "The Braymores",
     "date": "2027-03-31",
@@ -3919,6 +4000,15 @@
     "source": "polaris-hall"
   },
   {
+    "id": "auto-4c238137a95854c0ded761ea",
+    "artist": "Nicole Atkins Drama 2027 Tour",
+    "date": "2027-04-03",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/45815316/nicole-atkins-drama-2027-tour-portland-mississippi-studios",
+    "source": "mississippi-studios"
+  },
+  {
     "id": "auto-033068b131fba0e1217a2218",
     "artist": "Michelle Wolf: Best Job in the World",
     "date": "2027-04-03",
@@ -3955,6 +4045,15 @@
     "source": "holocene"
   },
   {
+    "id": "auto-a38a6cd5e8c3b3cf2c7e4eed",
+    "artist": "This is Lorelei",
+    "date": "2027-04-04",
+    "time": "20:00",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/34676124/this-is-lorelei-portland-revolution-hall",
+    "source": "revolution-hall"
+  },
+  {
     "id": "auto-6ee4cf0dc21f64cc36f0350f",
     "artist": "Gotts Street Park Presents: Somewhere Here Tour 2027 USA",
     "date": "2027-04-05",
@@ -3962,6 +4061,15 @@
     "venueId": "doug-fir",
     "ticketUrl": "https://dougfirlounge.com/event/gotts-street-park-presents-somewhere-here-tour-2027-usa/doug-fir/portland-oregon/",
     "source": "doug-fir"
+  },
+  {
+    "id": "auto-a57a5ed78f0dab65a8f89634",
+    "artist": "GUSTER",
+    "date": "2027-04-05",
+    "time": "20:00",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/71497933/guster-portland-revolution-hall",
+    "source": "revolution-hall"
   },
   {
     "id": "auto-b1afbcee06559011d6492032",
@@ -4025,6 +4133,15 @@
     "venueId": "polaris-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/83463584",
     "source": "polaris-hall"
+  },
+  {
+    "id": "auto-21bc81ea2d23d8bd63c24c30",
+    "artist": "PISS",
+    "date": "2027-04-08",
+    "time": "20:00",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/81377468/piss-portland-revolution-hall",
+    "source": "revolution-hall"
   },
   {
     "id": "auto-4f8c18bc61dc49d47c7d32d8",
@@ -4346,6 +4463,15 @@
     "venueId": "polaris-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/45287656",
     "source": "polaris-hall"
+  },
+  {
+    "id": "auto-4bf2896b03da8f467dbbd52f",
+    "artist": "The Longest Johns",
+    "date": "2027-04-29",
+    "time": "20:00",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/53874988/the-longest-johns-portland-revolution-hall",
+    "source": "revolution-hall"
   },
   {
     "id": "auto-1cbb35dec7c195ab3b24d06c",
