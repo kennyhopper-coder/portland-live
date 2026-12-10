@@ -385,72 +385,6 @@
     "kind": "Exhibition"
   },
   {
-    "id": "auto-9c4857115df0d54ddb4d09d3",
-    "artist": "YAELOKRE",
-    "date": "2026-12-08",
-    "time": "18:30",
-    "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/277448-yaelokre/",
-    "source": "crystal-ballroom"
-  },
-  {
-    "id": "auto-5466c28a10a7dc91aa3c23ba",
-    "artist": "SOLD OUT: Oliver Hazard",
-    "date": "2026-12-08",
-    "time": "20:00",
-    "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/90221796/sold-outoliver-hazard-portland-mississippi-studios",
-    "source": "mississippi-studios"
-  },
-  {
-    "id": "auto-cc803b4ab3513644c494df8d",
-    "artist": "In the Christmas Mood with the Glenn Miller Orchestra",
-    "date": "2026-12-08",
-    "time": "19:00",
-    "venueId": "newmark-theatre",
-    "ticketUrl": "https://www.portland5.com/event/christmas-mood-glenn-miller-orchestra",
-    "source": "newmark-theatre",
-    "kind": "Performance"
-  },
-  {
-    "id": "auto-230ef535b50e5cd80be40a73",
-    "artist": "Alison's Halo",
-    "date": "2026-12-08",
-    "time": "20:00",
-    "venueId": "polaris-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/50221107",
-    "source": "polaris-hall"
-  },
-  {
-    "id": "auto-3f27f9289e60f5157f715b6e",
-    "artist": "Strawberry Guy",
-    "date": "2026-12-08",
-    "time": "20:00",
-    "venueId": "revolution-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/72341210/strawberry-guy-portland-revolution-hall",
-    "source": "revolution-hall"
-  },
-  {
-    "id": "auto-f6799592b2bbf95e300c67e2",
-    "artist": "Ableton Rack Design",
-    "date": "2026-12-08",
-    "time": "18:00",
-    "venueId": "synth-library-portland",
-    "ticketUrl": "https://www.synthlibraryportland.org/events/abletonrackdesign-dec8",
-    "source": "synth-library-portland",
-    "location": "123 Northeast 3rd Avenue, Portland, Oregon, 97232, United States",
-    "summary": "Ableton Racks are the powerful DAW tool in focus in this intermediate workshop.We will deep dive into how Ableton's Rack system works by exploring their Instrument Rack, Effect Rack, MIDI Effect Racks, and Drum Rack…"
-  },
-  {
-    "id": "auto-9969b7d298a51858ee92e3b1",
-    "artist": "Mother Soki + baileyrp",
-    "date": "2026-12-08",
-    "time": "20:00",
-    "venueId": "turn-turn-turn",
-    "ticketUrl": "https://app.opendate.io/e/mother-soki-baileyrp-december-08-2026-759224",
-    "source": "turn-turn-turn"
-  },
-  {
     "id": "auto-65c1256a0326e09125ccb1bd",
     "artist": "Spike and the Gimme Gimmes",
     "date": "2026-12-09",
@@ -460,12 +394,12 @@
     "source": "crystal-ballroom"
   },
   {
-    "id": "auto-4f5defc7a783f57423ad029b",
+    "id": "auto-e9bef2033279a66d26779761",
     "artist": "Salo // Psychic Guilt // Mourning Service",
     "date": "2026-12-09",
     "time": "19:00",
     "venueId": "holocene",
-    "ticketUrl": "https://www.etix.com/ticket/p/83125422/salo-psychic-guilt-mourning-service-21-portland-holocene?partner_id=100",
+    "ticketUrl": "https://www.holocene.org/events/2026-12-09-salo-psychic-guilt-mourning-service",
     "source": "holocene"
   },
   {
@@ -537,11 +471,11 @@
   },
   {
     "id": "auto-2ab0fd0741bdb1ddea37e780",
-    "artist": "daine",
+    "artist": "POSTPONED: daine",
     "date": "2026-12-10",
     "time": "19:00",
     "venueId": "holocene",
-    "ticketUrl": "https://www.etix.com/ticket/p/90460512/sold-out-daine-w-eilish-constance-all-ages-portland-holocene?partner_id=100",
+    "ticketUrl": "https://www.etix.com/ticket/p/90460512/postponed-daine-w-eilish-constance-all-ages-portland-holocene?partner_id=100",
     "source": "holocene"
   },
   {
@@ -978,15 +912,6 @@
     "source": "turn-turn-turn"
   },
   {
-    "id": "auto-d49d59103dccc90d76bd6cf8",
-    "artist": "Crystal Ballroom History & Art Tour",
-    "date": "2026-12-17",
-    "time": "10:00",
-    "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/280858-crystal-ballroom-history-art-tour/",
-    "source": "crystal-ballroom"
-  },
-  {
     "id": "auto-ee4be93203088df14c724998",
     "artist": "Crystal Ballroom History & Art Tour",
     "date": "2026-12-17",
@@ -1293,6 +1218,15 @@
     "summary": "Learn the fundamentals of synthesis (focusing on hardware modular) in this beginner workshop, with no prior knowledge necessary. Hands-on instruction puts concepts into practice. Open to all. Great for total…"
   },
   {
+    "id": "auto-ff572b8ac65c267766ab798f",
+    "artist": "Junkface + Happy Sad Face (LA)",
+    "date": "2026-12-20",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/junkface-happy-sad-face-la-december-20-2026-816331",
+    "source": "turn-turn-turn"
+  },
+  {
     "id": "auto-5dbf91bf1759325455935360",
     "artist": "MAE.SUN 6th Annual Winter Solstice Party",
     "date": "2026-12-21",
@@ -1329,6 +1263,15 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
     "summary": "All women and non-binary folks are welcome to join us for a monthly event series that encourages learning together, jam together, and connect with other artists in the area. We want to create a welcoming environment…"
+  },
+  {
+    "id": "auto-ca8cd93907384a1d64f9cd0f",
+    "artist": "Xmas Dance Night w/ DJ's Nosewitheyes + Miz Kitty + Space Cadet + Black Shelton",
+    "date": "2026-12-23",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/xmas-dance-night-w-dj-s-nosewitheyes-miz-kitty-space-cadet-black-shelton-december-23-2026-816362",
+    "source": "turn-turn-turn"
   },
   {
     "id": "auto-ad7167bde08ca44117505cea",
@@ -1548,6 +1491,17 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-e37a6305cd4d3ba3b8b1fc8f",
+    "artist": "New Volunteer Orientation",
+    "date": "2027-01-02",
+    "time": "13:30",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/new-volunteer-orientation-december25",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, Oregon, 97232, United States",
+    "summary": "Have you wanted to get more involved with the library but didn’t know where to start? This in-person onboarding seminar will get you up to speed about the many types of work that helps run and grow our organization.…"
+  },
+  {
     "id": "auto-c500f88f74af630e28b5b47c",
     "artist": "Crystal Ballroom History & Art Tour",
     "date": "2027-01-03",
@@ -1759,7 +1713,7 @@
     "id": "auto-3a88cc50f43ffc30d843d8ed",
     "artist": "Low Bar Chorale",
     "date": "2027-01-12",
-    "time": "",
+    "time": "19:30",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/34599930/low-bar-chorale-portland-mississippi-studios",
     "source": "mississippi-studios"
@@ -2443,6 +2397,15 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-80e5b0ce2e69fc45854fc366",
+    "artist": "CLUB CARTER: JAY-Z & BEYONCÉ CLUB NIGHT 👑 Feat. DJ Timothy Bee",
+    "date": "2027-02-06",
+    "time": "21:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/98796240/club-carter-jay-z-beyonc-club-night-feat-dj-timothy-bee-21-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-9f5cec58e12a5a007a649236",
     "artist": "The Sheepdogs - Out All Night Tour",
     "date": "2027-02-06",
@@ -2487,6 +2450,15 @@
     "time": "",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/69253819/jeremiah-coughlans-super-cool-sunday-live-special-taping-portland-mississippi-studios",
+    "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-ecbccaea3ec5371c9f7d54ef",
+    "artist": "Broken Compass",
+    "date": "2027-02-09",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/62354724/broken-compass-portland-mississippi-studios",
     "source": "mississippi-studios"
   },
   {
@@ -2762,6 +2734,15 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-9cb797757e7bdf8bf35e3523",
+    "artist": "CHARLIE BERENS: THE LOST AND FOUND TOUR (EARLY SHOW)",
+    "date": "2027-02-20",
+    "time": "16:00",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/74724244/charlie-berensthe-lost-and-found-tour-early-show-portland-revolution-hall",
+    "source": "revolution-hall"
+  },
+  {
     "id": "auto-1cadb49875767a6a8a82f80f",
     "artist": "CHARLIE BERENS: THE LOST AND FOUND TOUR",
     "date": "2027-02-20",
@@ -2961,12 +2942,12 @@
     "source": "polaris-hall"
   },
   {
-    "id": "auto-ab431cebf1c74da3f25d3b66",
-    "artist": "Stomptown",
+    "id": "auto-ac4c99f58558b0d2c0fed8cd",
+    "artist": "Line ’em Up – Queer Line Dancing",
     "date": "2027-02-27",
     "time": "19:00",
     "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/280683-stomptown/",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/280683-line-em-up-queer-line-dancing/",
     "source": "crystal-ballroom"
   },
   {
@@ -4191,6 +4172,15 @@
     "source": "holocene"
   },
   {
+    "id": "auto-eed2e6c72ac2cd8e34fa4108",
+    "artist": "Yasuaki Shimizu",
+    "date": "2027-04-12",
+    "time": "20:00",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/39211844/yasuaki-shimizu-portland-revolution-hall",
+    "source": "revolution-hall"
+  },
+  {
     "id": "auto-414e3245ddec7fbe09808a92",
     "artist": "DESTROY BOYS",
     "date": "2027-04-12",
@@ -4611,6 +4601,15 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-79edadd045ec1fd71ca8652f",
+    "artist": "Marc Scibilia – Buffalo Summer World Tour 2027",
+    "date": "2027-05-13",
+    "time": "20:00",
+    "venueId": "wonder-ballroom",
+    "ticketUrl": "https://wonderballroom.com/event/marc-scibilia-buffalo-summer-world-tour-2027/wonder-ballroom/portland-oregon/",
+    "source": "wonder-ballroom"
+  },
+  {
     "id": "auto-07132f62abfcc72d32d94117",
     "artist": "Tori Kelly",
     "date": "2027-05-14",
@@ -4665,6 +4664,15 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-08da2fef7c133952c8089b8b",
+    "artist": "Dustin Kensrue - The American Fable Tour",
+    "date": "2027-05-16",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/32774655/dustin-kensrue-the-american-fable-tour-portland-mississippi-studios",
+    "source": "mississippi-studios"
+  },
+  {
     "id": "auto-9217d8ce0a678bad9b22d615",
     "artist": "Jealousy To Collaboration",
     "date": "2027-05-17",
@@ -4672,6 +4680,15 @@
     "venueId": "polaris-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/55187444",
     "source": "polaris-hall"
+  },
+  {
+    "id": "auto-8624372d48f3dc370d4d2132",
+    "artist": "Hurray For The Riff Raff",
+    "date": "2027-05-17",
+    "time": "20:00",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/64066165/hurray-for-the-riff-raff-portland-revolution-hall",
+    "source": "revolution-hall"
   },
   {
     "id": "auto-69a47202dafc34393e13a99a",
