@@ -385,73 +385,6 @@
     "kind": "Exhibition"
   },
   {
-    "id": "auto-65c1256a0326e09125ccb1bd",
-    "artist": "Spike and the Gimme Gimmes",
-    "date": "2026-12-09",
-    "time": "20:00",
-    "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/278878-spike-and-the-gimme-gimmes/",
-    "source": "crystal-ballroom"
-  },
-  {
-    "id": "auto-e9bef2033279a66d26779761",
-    "artist": "Salo // Psychic Guilt // Mourning Service",
-    "date": "2026-12-09",
-    "time": "19:00",
-    "venueId": "holocene",
-    "ticketUrl": "https://www.holocene.org/events/2026-12-09-salo-psychic-guilt-mourning-service",
-    "source": "holocene"
-  },
-  {
-    "id": "auto-edf2cccfd65c40c9e84a98b9",
-    "artist": "Local Love Letter #31: Mary Eliza & Pillow Spiders",
-    "date": "2026-12-09",
-    "time": "20:00",
-    "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/47377019/local-love-letter-31mary-eliza-pillow-spiders-portland-mississippi-studios",
-    "source": "mississippi-studios"
-  },
-  {
-    "id": "auto-33b4f5cd03079d8c12d65166",
-    "artist": "Bryan Andrews",
-    "date": "2026-12-09",
-    "time": "20:00",
-    "venueId": "polaris-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/70407603",
-    "source": "polaris-hall"
-  },
-  {
-    "id": "auto-fd7e574e6a8d19d7d5f450b5",
-    "artist": "Rise Short Film Fest",
-    "date": "2026-12-09",
-    "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/rise-short-film-fest/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
-    "id": "auto-d475b5e8aa0d0e3a44067ddf",
-    "artist": "Gay Synth Hang",
-    "date": "2026-12-09",
-    "time": "17:30",
-    "venueId": "synth-library-portland",
-    "ticketUrl": "https://www.synthlibraryportland.org/events/gay-synth-hang-dec9",
-    "source": "synth-library-portland",
-    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
-    "summary": "We're inviting you to join us for a new monthly event series that provides a warm space for gay people to learn, jam, and connect with other artists in the area. Inclusivity is at the heart of our ethos so queers of…"
-  },
-  {
-    "id": "auto-57a4bf36ae96962d7e1918bc",
-    "artist": "Spike and the Gimme Gimmes",
-    "date": "2026-12-09",
-    "time": "20:00",
-    "venueId": "wonder-ballroom",
-    "ticketUrl": "https://wonderballroom.com/event/spike-and-the-gimme-gimmes/wonder-ballroom/portland-oregon/",
-    "source": "wonder-ballroom"
-  },
-  {
     "id": "auto-a660ebbe8fd5c0fbc331c7e9",
     "artist": "Crystal Ballroom History & Art Tour",
     "date": "2026-12-10",
@@ -539,12 +472,12 @@
     "summary": "We’re celebrating 2026 with our biggest event of the year! Join us at Process PDX for this special night featuring live electronic music and visuals, DJ sets curated by SLP members, and a prize raffle."
   },
   {
-    "id": "auto-446a3c7a72df85db7b9547ec",
-    "artist": "Super Taken + Zwongr + Dan Lurie",
+    "id": "auto-5eb1b6f896c630131a267c96",
+    "artist": "Super Taken + The Legendary Mark Peter Savage + Dan Lurie",
     "date": "2026-12-10",
     "time": "20:00",
     "venueId": "turn-turn-turn",
-    "ticketUrl": "https://app.opendate.io/e/super-taken-zwongr-dan-lurie-december-10-2026-805026",
+    "ticketUrl": "https://app.opendate.io/e/super-taken-the-legendary-mark-peter-savage-dan-lurie-december-10-2026-805026",
     "source": "turn-turn-turn"
   },
   {
@@ -1138,12 +1071,12 @@
     "summary": "Join us to build HAGIWO's MOD2, a flexible reprogrammable DIY Eurorack Module. This compact 8hp open-source module is able to flexibly swap between several premade firmwares including a sample player, individual…"
   },
   {
-    "id": "auto-fd06ef7562d347077a0f0356",
-    "artist": "Xmas Party w/ The Neon Prairie Dogs + Black Shelton",
+    "id": "auto-9fae433424955302d35c4079",
+    "artist": "Buddy Wynkoop + The Neon Prairie Dogs + Black Shelton",
     "date": "2026-12-19",
     "time": "20:00",
     "venueId": "turn-turn-turn",
-    "ticketUrl": "https://app.opendate.io/e/xmas-party-w-the-neon-prairie-dogs-black-shelton-december-19-2026-814224",
+    "ticketUrl": "https://app.opendate.io/e/buddy-wynkoop-the-neon-prairie-dogs-black-shelton-december-19-2026-814224",
     "source": "turn-turn-turn"
   },
   {
@@ -1218,12 +1151,12 @@
     "summary": "Learn the fundamentals of synthesis (focusing on hardware modular) in this beginner workshop, with no prior knowledge necessary. Hands-on instruction puts concepts into practice. Open to all. Great for total…"
   },
   {
-    "id": "auto-ff572b8ac65c267766ab798f",
-    "artist": "Junkface + Happy Sad Face (LA)",
+    "id": "auto-d0cc83da7320a09780c54307",
+    "artist": "Junkface + Happy Sad Face (LA) + Sweet Treats",
     "date": "2026-12-20",
     "time": "20:00",
     "venueId": "turn-turn-turn",
-    "ticketUrl": "https://app.opendate.io/e/junkface-happy-sad-face-la-december-20-2026-816331",
+    "ticketUrl": "https://app.opendate.io/e/junkface-happy-sad-face-la-sweet-treats-december-20-2026-816331",
     "source": "turn-turn-turn"
   },
   {
@@ -1731,7 +1664,7 @@
     "id": "auto-801b6cd39e889e7b00c89e73",
     "artist": "Local Love Letter #32: Unspeakable Carnage",
     "date": "2027-01-13",
-    "time": "",
+    "time": "20:00",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/79948629/local-love-letter-32unspeakable-carnage-portland-mississippi-studios",
     "source": "mississippi-studios"
@@ -1758,7 +1691,7 @@
     "id": "auto-1960f6d9251199666ebd2cf4",
     "artist": "Ismael Loutfi",
     "date": "2027-01-14",
-    "time": "",
+    "time": "20:00",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/75830664/ismael-loutfi-portland-mississippi-studios",
     "source": "mississippi-studios"
@@ -1875,6 +1808,15 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/279667-crystal-ballroom-history-art-tour/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-89207a59a7be4f23f57f90ed",
+    "artist": "Winter Formal! featuring musical guest Bijoux Cone, and DJ Disco Bill",
+    "date": "2027-01-21",
+    "time": "20:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/49076487/winter-formal-featuring-musical-guest-bijoux-cone-and-dj-disco-bill-21-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-c69fd3a7d948d679f2ee0d12",
@@ -3595,7 +3537,7 @@
     "date": "2027-03-20",
     "time": "17:00",
     "venueId": "holocene",
-    "ticketUrl": "https://www.etix.com/ticket/p/62171577/helena-deland-early-show-21-portland-holocene?partner_id=100",
+    "ticketUrl": "https://www.etix.com/ticket/p/62171577/helena-deland-w-le-ren-early-show-21-portland-holocene?partner_id=100",
     "source": "holocene"
   },
   {
@@ -3625,6 +3567,15 @@
     "ticketUrl": "https://www.portland5.com/event/brian-hensons-puppet",
     "source": "newmark-theatre",
     "kind": "Performance"
+  },
+  {
+    "id": "auto-e6a89b5a1ac38fa64de1386e",
+    "artist": "Bay Ledges",
+    "date": "2027-03-22",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/65192261/bay-ledges-portland-mississippi-studios",
+    "source": "mississippi-studios"
   },
   {
     "id": "auto-0cf4c1c45bf8dc54e25efa6d",
@@ -3880,6 +3831,15 @@
     "source": "polaris-hall"
   },
   {
+    "id": "auto-79e78bd5dd8e874898aaae15",
+    "artist": "American Culture (Denver) + Spiderling + Bory + How Strange It Is",
+    "date": "2027-03-30",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/american-culture-denver-spiderling-bory-how-strange-it-is-march-30-2027-816998",
+    "source": "turn-turn-turn"
+  },
+  {
     "id": "auto-4d516bfde6cb620a04e92026",
     "artist": "Flooding + Her New Knife",
     "date": "2027-03-31",
@@ -3979,6 +3939,15 @@
     "venueId": "polaris-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/33938580",
     "source": "polaris-hall"
+  },
+  {
+    "id": "auto-0255e3172e2f25f880afe621",
+    "artist": "Martin Luke Brown",
+    "date": "2027-04-03",
+    "time": "17:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/32282959/martin-luke-brown-early-show-21-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-4c238137a95854c0ded761ea",
