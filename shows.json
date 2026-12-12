@@ -385,102 +385,6 @@
     "kind": "Exhibition"
   },
   {
-    "id": "auto-a660ebbe8fd5c0fbc331c7e9",
-    "artist": "Crystal Ballroom History & Art Tour",
-    "date": "2026-12-10",
-    "time": "10:00",
-    "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/280859-crystal-ballroom-history-art-tour/",
-    "source": "crystal-ballroom"
-  },
-  {
-    "id": "auto-8c3def3144c1dae3b487144a",
-    "artist": "Angine De Poitrine",
-    "date": "2026-12-10",
-    "time": "18:30",
-    "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/277005-angine-de-poitrine/",
-    "source": "crystal-ballroom"
-  },
-  {
-    "id": "auto-2ab0fd0741bdb1ddea37e780",
-    "artist": "POSTPONED: daine",
-    "date": "2026-12-10",
-    "time": "19:00",
-    "venueId": "holocene",
-    "ticketUrl": "https://www.etix.com/ticket/p/90460512/postponed-daine-w-eilish-constance-all-ages-portland-holocene?partner_id=100",
-    "source": "holocene"
-  },
-  {
-    "id": "auto-02d3f05bae108c2e357ce820",
-    "artist": "Nori Reed: Nori Is Present LIVE at Mississippi Studios",
-    "date": "2026-12-10",
-    "time": "20:00",
-    "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/95870738/nori-reednori-is-present-live-at-mississippi-studios-portland-mississippi-studios",
-    "source": "mississippi-studios"
-  },
-  {
-    "id": "auto-a007dc3e33923d3980ac4f17",
-    "artist": "The Duke Of Cello",
-    "date": "2026-12-10",
-    "time": "19:00",
-    "venueId": "polaris-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/82870240",
-    "source": "polaris-hall"
-  },
-  {
-    "id": "auto-12717c137fdbae4275debe80",
-    "artist": "Barbara Forever x Lesbian Cinema Club",
-    "date": "2026-12-10",
-    "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/barbara-forever-x-lesbian-cinema-club/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
-    "id": "auto-e684e7c0c032bdf9fa47a362",
-    "artist": "Live Wire with Luke Burbank",
-    "date": "2026-12-10",
-    "time": "19:30",
-    "venueId": "revolution-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/32891845/live-wire-with-luke-burbank-portland-revolution-hall",
-    "source": "revolution-hall"
-  },
-  {
-    "id": "auto-ce11a8ba1efeda63accc9141",
-    "artist": "(Shortened Hours) Member Drop-In Hours",
-    "date": "2026-12-10",
-    "time": "16:00",
-    "venueId": "synth-library-portland",
-    "ticketUrl": "https://www.synthlibraryportland.org/events/memberdrop-inhours-december3-ymjgy",
-    "source": "synth-library-portland",
-    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
-    "summary": "See time info below as this event is different from our normal thursday drop in hours due to our fundaiser event later that evening."
-  },
-  {
-    "id": "auto-31c1c685ed6df0aa79434f40",
-    "artist": "SLP Benefit Party 2026",
-    "date": "2026-12-10",
-    "time": "20:00",
-    "venueId": "synth-library-portland",
-    "ticketUrl": "https://www.synthlibraryportland.org/events/endofyearfundraiser2026",
-    "source": "synth-library-portland",
-    "location": "5040 Southeast Milwaukie Avenue, Portland, OR, 97202, United States",
-    "summary": "We’re celebrating 2026 with our biggest event of the year! Join us at Process PDX for this special night featuring live electronic music and visuals, DJ sets curated by SLP members, and a prize raffle."
-  },
-  {
-    "id": "auto-5eb1b6f896c630131a267c96",
-    "artist": "Super Taken + The Legendary Mark Peter Savage + Dan Lurie",
-    "date": "2026-12-10",
-    "time": "20:00",
-    "venueId": "turn-turn-turn",
-    "ticketUrl": "https://app.opendate.io/e/super-taken-the-legendary-mark-peter-savage-dan-lurie-december-10-2026-805026",
-    "source": "turn-turn-turn"
-  },
-  {
     "id": "auto-79ebe6a9b03224c93983fe1b",
     "artist": "Angine De Poitrine",
     "date": "2026-12-11",
@@ -490,12 +394,12 @@
     "source": "crystal-ballroom"
   },
   {
-    "id": "auto-6e2b75b30adc76daba51c1c4",
+    "id": "auto-2ab807d49b0a2013d562345c",
     "artist": "Candi Pop Christmas Party: A Girly Pop Dance Party",
     "date": "2026-12-11",
     "time": "21:00",
     "venueId": "holocene",
-    "ticketUrl": "https://www.etix.com/ticket/p/78551275/candi-pop-christmas-party-a-girly-pop-dance-party-21-portland-holocene?partner_id=100",
+    "ticketUrl": "https://www.holocene.org/events/2026-12-11-candi-pop-christmas-party-a-girly-pop-dance-party",
     "source": "holocene"
   },
   {
@@ -1169,12 +1073,12 @@
     "source": "mississippi-studios"
   },
   {
-    "id": "auto-bd11f2c717fe16e6ea92d847",
-    "artist": "An Evening with Peter Sagal - Host of Wait Wait Don't Tell me",
+    "id": "auto-8528010297676a8f915133cf",
+    "artist": "RESCHEDULED TO 4/11/27: An Evening with Peter Sagal - Host of Wait Wait Don't Tell me",
     "date": "2026-12-21",
     "time": "20:00",
     "venueId": "revolution-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/58804940/an-evening-with-peter-sagal-host-of-wait-wait-dont-tell-me-portland-revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/80850909/rescheduled-to-41127an-evening-with-peter-sagal-host-of-wait-wait-dont-tell-me-portland-revolution-hall",
     "source": "revolution-hall"
   },
   {
@@ -1224,7 +1128,7 @@
     "ticketUrl": "https://www.synthlibraryportland.org/events/memberdrop-inhours-december-17-5sf63",
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
-    "summary": "Drop-in hours for members of any tier to drop by the library every Thursday 4-8:30pm, no RSVP needed!"
+    "summary": "~ Yes it’s Christmas Eve, but we’re still holding Drop-In Hours. Share some holiday cheer with us! ~"
   },
   {
     "id": "auto-c031edbf430a39d4548e023f",
@@ -1350,6 +1254,15 @@
     "summary": "Drop-in hours for members of any tier to drop by the library every Thursday 4-8:30pm, no RSVP needed!"
   },
   {
+    "id": "auto-371868976f0cee93e96278c0",
+    "artist": "Dirt Twins + The Fur Coats + Sad Horse + RLLRBLL",
+    "date": "2026-12-31",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/dirt-twins-the-fur-coats-sad-horse-rllrbll-december-31-2026-817030",
+    "source": "turn-turn-turn"
+  },
+  {
     "id": "auto-433a4eafdfe98c544560c326",
     "artist": "Emo Nite at Holocene presented by Emo Nite LA",
     "date": "2027-01-01",
@@ -1405,7 +1318,7 @@
   },
   {
     "id": "auto-d58677059d85f2f07a48a56b",
-    "artist": "Wild Strawberries (1957), Sweden 35mm",
+    "artist": "Wild Strawberries (1957), Sweden",
     "date": "2027-01-02",
     "time": "14:00",
     "venueId": "portland-art-museum",
@@ -1424,12 +1337,12 @@
     "source": "revolution-hall"
   },
   {
-    "id": "auto-e37a6305cd4d3ba3b8b1fc8f",
+    "id": "auto-eb55a9cb9bc1579af53db292",
     "artist": "New Volunteer Orientation",
     "date": "2027-01-02",
-    "time": "13:30",
+    "time": "16:00",
     "venueId": "synth-library-portland",
-    "ticketUrl": "https://www.synthlibraryportland.org/events/new-volunteer-orientation-december25",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/new-volunteer-orientation-jan2-2027",
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, Oregon, 97232, United States",
     "summary": "Have you wanted to get more involved with the library but didn’t know where to start? This in-person onboarding seminar will get you up to speed about the many types of work that helps run and grow our organization.…"
@@ -1706,10 +1619,19 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-b06987c8a2059dfdd90b1d66",
+    "artist": "SORRY FOR PARTY ROCKING: (2010-2015 Pop & EDM All Night Long!)",
+    "date": "2027-01-15",
+    "time": "21:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/83674290/sorry-for-party-rocking-2010-2015-pop-edm-all-night-long-21-portland-holocene?partner_id=100",
+    "source": "holocene"
+  },
+  {
     "id": "auto-ef91edfc8eec89fe747df84c",
     "artist": "The Builders and the Butchers - 20th Anniversary of Debut Album",
     "date": "2027-01-15",
-    "time": "",
+    "time": "20:00",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/32301403/the-builders-and-the-butchers-20th-anniversary-of-debut-album-portland-mississippi-studios",
     "source": "mississippi-studios"
@@ -1728,7 +1650,7 @@
     "id": "auto-b25a6259a7e4dcbf0be10348",
     "artist": "Immersion",
     "date": "2027-01-16",
-    "time": "",
+    "time": "21:00",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/43710339/immersion-portland-mississippi-studios",
     "source": "mississippi-studios"
@@ -2303,6 +2225,17 @@
     "location": "Portland Art Museum"
   },
   {
+    "id": "auto-24e41c0577c6d477d201d196",
+    "artist": "Right in the Eye",
+    "date": "2027-02-05",
+    "time": "18:30",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/right-in-the-eye/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
     "id": "auto-727480602822544af596d18b",
     "artist": "Michael Shannon & Jason Narducy and Friends play R.E.M.’s Document",
     "date": "2027-02-05",
@@ -2366,6 +2299,17 @@
     "source": "pam-exhibitions",
     "endDate": "2027-07-11",
     "kind": "Exhibition"
+  },
+  {
+    "id": "auto-efac76cd15cd0956f349107e",
+    "artist": "Right in the Eye",
+    "date": "2027-02-06",
+    "time": "18:30",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/right-in-the-eye-2/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
   },
   {
     "id": "auto-f9f132bf5870cb871c12dd82",
@@ -2582,6 +2526,15 @@
     "venueId": "doug-fir",
     "ticketUrl": "https://dougfirlounge.com/event/horse-feathers/doug-fir/portland-oregon/",
     "source": "doug-fir"
+  },
+  {
+    "id": "auto-5596796acf2419c44c2ca64b",
+    "artist": "Riria",
+    "date": "2027-02-18",
+    "time": "20:00",
+    "venueId": "holocene",
+    "ticketUrl": "https://www.etix.com/ticket/p/57716529/riria-w-chixy-guap-aloso-21-portland-holocene?partner_id=100",
+    "source": "holocene"
   },
   {
     "id": "auto-b34d6f4962842dcd18584367",
@@ -4141,6 +4094,15 @@
     "source": "holocene"
   },
   {
+    "id": "auto-1e15e15dc211153f0c4fc7e3",
+    "artist": "An Evening with Peter Sagal - Host of Wait Wait Don't Tell me",
+    "date": "2027-04-11",
+    "time": "20:00",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/58804940/an-evening-with-peter-sagal-host-of-wait-wait-dont-tell-me-portland-revolution-hall",
+    "source": "revolution-hall"
+  },
+  {
     "id": "auto-eed2e6c72ac2cd8e34fa4108",
     "artist": "Yasuaki Shimizu",
     "date": "2027-04-12",
@@ -4633,15 +4595,6 @@
     "source": "crystal-ballroom"
   },
   {
-    "id": "auto-08da2fef7c133952c8089b8b",
-    "artist": "Dustin Kensrue - The American Fable Tour",
-    "date": "2027-05-16",
-    "time": "",
-    "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/32774655/dustin-kensrue-the-american-fable-tour-portland-mississippi-studios",
-    "source": "mississippi-studios"
-  },
-  {
     "id": "auto-9217d8ce0a678bad9b22d615",
     "artist": "Jealousy To Collaboration",
     "date": "2027-05-17",
@@ -4730,6 +4683,15 @@
     "venueId": "doug-fir",
     "ticketUrl": "https://dougfirlounge.com/event/jerrys-middle-finger-2/doug-fir/portland-oregon/",
     "source": "doug-fir"
+  },
+  {
+    "id": "auto-fc2328ec0b0b9a4f30cef0ca",
+    "artist": "zouz",
+    "date": "2027-05-22",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/98799535/zouz-portland-mississippi-studios",
+    "source": "mississippi-studios"
   },
   {
     "id": "auto-e2fa3376f9d70d150eda32a3",
@@ -4851,6 +4813,24 @@
     "venueId": "wonder-ballroom",
     "ticketUrl": "https://wonderballroom.com/event/nsqk-presents-mosca/wonder-ballroom/portland-oregon/",
     "source": "wonder-ballroom"
+  },
+  {
+    "id": "auto-600b8d7810c226100d78b8aa",
+    "artist": "AN EVENING WITH YO LA TENGO",
+    "date": "2027-06-12",
+    "time": "20:00",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/61365603/an-evening-with-yo-la-tengo-portland-revolution-hall",
+    "source": "revolution-hall"
+  },
+  {
+    "id": "auto-7faf732a5d8c8be4f88191d1",
+    "artist": "AN EVENING WITH YO LA TENGO",
+    "date": "2027-06-13",
+    "time": "20:00",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/88011014/an-evening-with-yo-la-tengo-portland-revolution-hall",
+    "source": "revolution-hall"
   },
   {
     "id": "auto-10ada169b93efb7d76a9a1ab",
