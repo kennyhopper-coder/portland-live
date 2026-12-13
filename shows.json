@@ -385,15 +385,6 @@
     "kind": "Exhibition"
   },
   {
-    "id": "auto-79ebe6a9b03224c93983fe1b",
-    "artist": "Angine De Poitrine",
-    "date": "2026-12-11",
-    "time": "20:00",
-    "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/276842-angine-de-poitrine/",
-    "source": "crystal-ballroom"
-  },
-  {
     "id": "auto-2ab807d49b0a2013d562345c",
     "artist": "Candi Pop Christmas Party: A Girly Pop Dance Party",
     "date": "2026-12-11",
@@ -401,15 +392,6 @@
     "venueId": "holocene",
     "ticketUrl": "https://www.holocene.org/events/2026-12-11-candi-pop-christmas-party-a-girly-pop-dance-party",
     "source": "holocene"
-  },
-  {
-    "id": "auto-e2e5c9b7ee4363f3f74a965a",
-    "artist": "SOLD OUT: Willi Carlisle - The Universal Bubba Tour",
-    "date": "2026-12-11",
-    "time": "21:00",
-    "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/93180478/sold-outwilli-carlisle-the-universal-bubba-tour-portland-mississippi-studios",
-    "source": "mississippi-studios"
   },
   {
     "id": "auto-97c46f9369da91a5a5082f02",
@@ -421,44 +403,6 @@
     "source": "newmark-theatre",
     "endDate": "2026-12-13",
     "kind": "Performance"
-  },
-  {
-    "id": "auto-67ed36f0370987306e763cfd",
-    "artist": "Mason Jennings",
-    "date": "2026-12-11",
-    "time": "20:00",
-    "venueId": "polaris-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/97950899",
-    "source": "polaris-hall"
-  },
-  {
-    "id": "auto-c401d5f695fb7c655c564138",
-    "artist": "Rough Crowd w/ Mary Houlihan",
-    "date": "2026-12-11",
-    "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/rough-crowd-w-mary-houlihan/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
-    "id": "auto-c0ce42ab14539ecd993a0c72",
-    "artist": "DESI BANKS: YOUR FAVORITE COUSIN",
-    "date": "2026-12-11",
-    "time": "19:30",
-    "venueId": "revolution-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/69921224/desi-banksyour-favorite-cousin-portland-revolution-hall",
-    "source": "revolution-hall"
-  },
-  {
-    "id": "auto-964ba4e062e79c5f2f77db3c",
-    "artist": "Quickly Quickly + Swinging + Slipper Elm",
-    "date": "2026-12-11",
-    "time": "20:00",
-    "venueId": "turn-turn-turn",
-    "ticketUrl": "https://app.opendate.io/e/quickly-quickly-swinging-slipper-elm-december-11-2026-805027",
-    "source": "turn-turn-turn"
   },
   {
     "id": "auto-aa7c5de72ecad80f60b2b44d",
@@ -1717,10 +1661,19 @@
     "id": "auto-3d330c21815ca7f3fbfd33d5",
     "artist": "Carmen Christopher",
     "date": "2027-01-20",
-    "time": "",
+    "time": "20:00",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/89316186/carmen-christopher-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-7f4ac1cc65d7ea27748915ee",
+    "artist": "Swinging + Floating Room + j0wls",
+    "date": "2027-01-20",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/swinging-floating-room-j0wls-january-20-2027-815605",
+    "source": "turn-turn-turn"
   },
   {
     "id": "auto-510087040846c419f4f4121a",
