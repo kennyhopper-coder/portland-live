@@ -414,84 +414,6 @@
     "source": "holocene"
   },
   {
-    "id": "auto-2e69f1cc8fa3c2927182196f",
-    "artist": "SOLD OUT: OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
-    "date": "2026-12-12",
-    "time": "21:00",
-    "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/32694648/sold-outok-not-ok-radiohead-tributeplays-the-bends-live-portland-mississippi-studios",
-    "source": "mississippi-studios"
-  },
-  {
-    "id": "auto-ffe757ff6d9a8b7e733c2562",
-    "artist": "Robber Robber",
-    "date": "2026-12-12",
-    "time": "20:00",
-    "venueId": "polaris-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/71876197",
-    "source": "polaris-hall"
-  },
-  {
-    "id": "auto-7529cab39c555b01ce53dd7d",
-    "artist": "Once Upon a Time in Harlem (2026)",
-    "date": "2026-12-12",
-    "time": "14:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/once-upon-a-time-in-harlem-2026/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "Portland Art Museum"
-  },
-  {
-    "id": "auto-8994e816d28a777e7bbe3997",
-    "artist": "Home Alone: CineWhimsy // Presented by Gosh Darn Delightful, LLC",
-    "date": "2026-12-12",
-    "time": "18:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/home-alone-cinewhimsy-presented-by-gosh-darn-delightful-llc/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
-    "id": "auto-a833165b599c5860aa358f19",
-    "artist": "The Pineapple Thief",
-    "date": "2026-12-12",
-    "time": "20:00",
-    "venueId": "revolution-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/49936209/the-pineapple-thief-portland-revolution-hall",
-    "source": "revolution-hall"
-  },
-  {
-    "id": "auto-2a376e97e4737def2e53501e",
-    "artist": "Intro to Ableton Live",
-    "date": "2026-12-12",
-    "time": "13:30",
-    "venueId": "synth-library-portland",
-    "ticketUrl": "https://www.synthlibraryportland.org/events/intro-to-ableton-live-december-12",
-    "source": "synth-library-portland",
-    "location": "123 Northeast 3rd Avenue, Portland, Oregon, 97232, United States",
-    "summary": "New to Ableton Live? This workshop covers the basics so you can start making music on your own."
-  },
-  {
-    "id": "auto-8edf8deca5098c3a5a2c54df",
-    "artist": "She Ate: A Food Drive for Esther's Pantry",
-    "date": "2026-12-12",
-    "time": "16:30",
-    "venueId": "turn-turn-turn",
-    "ticketUrl": "https://app.opendate.io/e/she-ate-a-food-drive-for-esther-s-pantry-december-12-2026-788550",
-    "source": "turn-turn-turn"
-  },
-  {
-    "id": "auto-ad2a6c3f7054c3e256773e9d",
-    "artist": "Sea Holly + Gravure + Brotherhusbands + Quinn Gatsby",
-    "date": "2026-12-12",
-    "time": "20:00",
-    "venueId": "turn-turn-turn",
-    "ticketUrl": "https://app.opendate.io/e/sea-holly-gravure-brotherhusbands-quinn-gatsby-december-12-2026-805017",
-    "source": "turn-turn-turn"
-  },
-  {
     "id": "auto-362f355ce422983d508466bc",
     "artist": "Young the Giant",
     "date": "2026-12-13",
@@ -1026,12 +948,12 @@
     "source": "revolution-hall"
   },
   {
-    "id": "auto-e8a9ca59317fa913e15aec60",
-    "artist": "The Windshields (Wipers) w/ Karaoke",
+    "id": "auto-10b26ae3ec03663494af9e8b",
+    "artist": "The Windshields (Wipers) w/ Karaoke After",
     "date": "2026-12-21",
     "time": "20:00",
     "venueId": "turn-turn-turn",
-    "ticketUrl": "https://app.opendate.io/e/the-windshields-wipers-w-karaoke-december-21-2026-814228",
+    "ticketUrl": "https://app.opendate.io/e/the-windshields-wipers-w-karaoke-after-december-21-2026-814228",
     "source": "turn-turn-turn"
   },
   {
@@ -1697,7 +1619,7 @@
     "id": "auto-c69fd3a7d948d679f2ee0d12",
     "artist": "Satsang",
     "date": "2027-01-21",
-    "time": "",
+    "time": "20:00",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/45761095/satsang-portland-mississippi-studios",
     "source": "mississippi-studios"
