@@ -385,6 +385,17 @@
     "kind": "Exhibition"
   },
   {
+    "id": "auto-05b5b2c243d0df0c4da27ce3",
+    "artist": "Sanford Biggers: Cheshire",
+    "date": "2026-11-22",
+    "time": "",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/sanford-biggers-cheshire/",
+    "source": "pam-exhibitions",
+    "endDate": "2027-08-22",
+    "kind": "Exhibition"
+  },
+  {
     "id": "auto-2ab807d49b0a2013d562345c",
     "artist": "Candi Pop Christmas Party: A Girly Pop Dance Party",
     "date": "2026-12-11",
@@ -392,17 +403,6 @@
     "venueId": "holocene",
     "ticketUrl": "https://www.holocene.org/events/2026-12-11-candi-pop-christmas-party-a-girly-pop-dance-party",
     "source": "holocene"
-  },
-  {
-    "id": "auto-97c46f9369da91a5a5082f02",
-    "artist": "Cool Yule",
-    "date": "2026-12-11",
-    "time": "",
-    "venueId": "newmark-theatre",
-    "ticketUrl": "https://www.portland5.com/event/cool-yule",
-    "source": "newmark-theatre",
-    "endDate": "2026-12-13",
-    "kind": "Performance"
   },
   {
     "id": "auto-aa7c5de72ecad80f60b2b44d",
@@ -414,15 +414,6 @@
     "source": "holocene"
   },
   {
-    "id": "auto-362f355ce422983d508466bc",
-    "artist": "Young the Giant",
-    "date": "2026-12-13",
-    "time": "20:00",
-    "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/279128-young-the-giant/",
-    "source": "crystal-ballroom"
-  },
-  {
     "id": "auto-1a7cadcd0af6ae1e175c6fcb",
     "artist": "Josie Edwards",
     "date": "2026-12-13",
@@ -432,75 +423,6 @@
     "source": "holocene"
   },
   {
-    "id": "auto-94c90772d9f2a9a9a01c6830",
-    "artist": "ML Johnson (Release Show)",
-    "date": "2026-12-13",
-    "time": "20:00",
-    "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/48776452/ml-johnson-release-show-portland-mississippi-studios",
-    "source": "mississippi-studios"
-  },
-  {
-    "id": "auto-6901036fdf48f3bb1f2865ea",
-    "artist": "Ruby Haunt",
-    "date": "2026-12-13",
-    "time": "20:00",
-    "venueId": "polaris-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/42616781",
-    "source": "polaris-hall"
-  },
-  {
-    "id": "auto-dc8b77ac3e9b787eae1c04aa",
-    "artist": "Little Women (1994) x Woonwinkel",
-    "date": "2026-12-13",
-    "time": "14:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/little-women-1994-x-woonwinkel/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "Portland Art Museum"
-  },
-  {
-    "id": "auto-dfe63e2d6872c556b59ab4ca",
-    "artist": "Pee-wee’s Playhouse Christmas Special",
-    "date": "2026-12-13",
-    "time": "14:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/pee-wees-playhouse-christmas-special/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
-    "id": "auto-76693abd8eba177a3c703b6d",
-    "artist": "Emergent Patching: Utilizing Ecological Principles in Generative Composition",
-    "date": "2026-12-13",
-    "time": "15:00",
-    "venueId": "synth-library-portland",
-    "ticketUrl": "https://www.synthlibraryportland.org/events/emergent-patching-generative-composition-december13",
-    "source": "synth-library-portland",
-    "location": "123 Northeast 3rd Avenue, Portland, Oregon, 97232, United States",
-    "summary": "In this hands-on workshop, we demonstrate generative composition techniques and breaks down evolving modular patches."
-  },
-  {
-    "id": "auto-9ff1db2b821e7d7a92817f44",
-    "artist": "Love Hiss (duo) + AC Sapphire + Elizabeth Venable (Fronjentress)",
-    "date": "2026-12-13",
-    "time": "16:00",
-    "venueId": "turn-turn-turn",
-    "ticketUrl": "https://app.opendate.io/e/love-hiss-duo-ac-sapphire-elizabeth-venable-fronjentress-december-13-2026-805028",
-    "source": "turn-turn-turn"
-  },
-  {
-    "id": "auto-10c5bc8624620b08c7ba009f",
-    "artist": "An Orange Vanilla Christmas: An Original Musical w/ Tradie",
-    "date": "2026-12-13",
-    "time": "19:30",
-    "venueId": "turn-turn-turn",
-    "ticketUrl": "https://app.opendate.io/e/an-orange-vanilla-christmas-an-original-musical-w-tradie-december-13-2026-794075",
-    "source": "turn-turn-turn"
-  },
-  {
     "id": "auto-b2a5b7d1d036ceff59cbcd40",
     "artist": "The Moth StorySLAM: ANYTHING GOES",
     "date": "2026-12-14",
@@ -508,24 +430,6 @@
     "venueId": "holocene",
     "ticketUrl": "https://www.etix.com/ticket/p/57391778/the-moth-storyslam-anything-goes-21-portland-holocene?partner_id=100",
     "source": "holocene"
-  },
-  {
-    "id": "auto-010ecba1c113731c0aff20fc",
-    "artist": "Graham Hunt / 9Million",
-    "date": "2026-12-14",
-    "time": "20:00",
-    "venueId": "polaris-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/44720856",
-    "source": "polaris-hall"
-  },
-  {
-    "id": "auto-e8f3a40fabd555cdb3c26313",
-    "artist": "Cruise Control + Nighttime (LA) + Strange Pilgrim + DJ Jeffrey Silverstein",
-    "date": "2026-12-14",
-    "time": "20:00",
-    "venueId": "turn-turn-turn",
-    "ticketUrl": "https://app.opendate.io/e/cruise-control-nighttime-la-strange-pilgrim-dj-jeffrey-silverstein-december-14-2026-799010",
-    "source": "turn-turn-turn"
   },
   {
     "id": "auto-489f78a28ca2a2ebd976bbbb",
@@ -822,11 +726,11 @@
   },
   {
     "id": "auto-f274aa35dff0c5c670aeca2e",
-    "artist": "Snow Bar Chorale",
+    "artist": "SOLD OUT: Snow Bar Chorale",
     "date": "2026-12-19",
     "time": "19:30",
     "venueId": "revolution-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/57263739/snow-bar-chorale-portland-revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/57263739/sold-outsnow-bar-chorale-portland-revolution-hall",
     "source": "revolution-hall"
   },
   {
@@ -1288,6 +1192,16 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-34dc13cd07173061e6905e46",
+    "artist": "Northwest Academy Winter Dance Concert",
+    "date": "2027-01-07",
+    "time": "19:00",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/northwest-academy-winter-dance-concert",
+    "source": "newmark-theatre",
+    "kind": "Performance"
+  },
+  {
     "id": "auto-8daa545063a476ed2eb8906b",
     "artist": "Battle of the McMenamins Bands",
     "date": "2027-01-08",
@@ -1665,7 +1579,7 @@
     "id": "auto-41974067a30e60f24e44c8d8",
     "artist": "Taper's Choice",
     "date": "2027-01-22",
-    "time": "",
+    "time": "21:00",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/71666833/tapers-choice-portland-mississippi-studios",
     "source": "mississippi-studios"
@@ -3176,6 +3090,15 @@
     "source": "wonder-ballroom"
   },
   {
+    "id": "auto-433b3ca50a92603e22fd4d80",
+    "artist": "COMBAT",
+    "date": "2027-03-13",
+    "time": "20:00",
+    "venueId": "polaris-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/99014938",
+    "source": "polaris-hall"
+  },
+  {
     "id": "auto-8a91ace4cacbd83087092744",
     "artist": "Titus Kaphar: Ascension",
     "date": "2027-03-13",
@@ -3320,6 +3243,15 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/280097-noga-erez/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-09aa6b356a20694e15a57b25",
+    "artist": "Natalie Jinju – The Make Me Blush Tour",
+    "date": "2027-03-19",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/natalie-jinju-the-make-me-blush-tour/doug-fir/portland-oregon/",
+    "source": "doug-fir"
   },
   {
     "id": "auto-39972c14db7b1c4c8eb783f6",
@@ -4670,6 +4602,15 @@
     "source": "newmark-theatre",
     "endDate": "2027-06-10",
     "kind": "Performance"
+  },
+  {
+    "id": "auto-69b0eef0e32b803f85d5a09b",
+    "artist": "Mary Chapin Carpenter",
+    "date": "2027-06-10",
+    "time": "20:00",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/87316414/mary-chapin-carpenter-portland-revolution-hall",
+    "source": "revolution-hall"
   },
   {
     "id": "auto-30a7429ea8caccd279105e12",
