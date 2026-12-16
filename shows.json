@@ -1098,6 +1098,28 @@
     "location": "Portland Art Museum"
   },
   {
+    "id": "auto-374248aee9300d50a47bd202",
+    "artist": "Teen Wolf",
+    "date": "2027-01-02",
+    "time": "16:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/teen-wolf/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
+    "id": "auto-78c270518f88279c464384b9",
+    "artist": "An American Werewolf in London",
+    "date": "2027-01-02",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/an-american-werewolf-in-london/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
     "id": "auto-125a95f441d7fecd197cfc8b",
     "artist": "The Disco Biscuits",
     "date": "2027-01-02",
@@ -1145,6 +1167,28 @@
     "source": "pam-events",
     "kind": "Screening or experience",
     "location": "Portland Art Museum"
+  },
+  {
+    "id": "auto-ad70d39c7a06064391745213",
+    "artist": "Princess Mononoke",
+    "date": "2027-01-03",
+    "time": "15:30",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/princess-mononoke/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
+    "id": "auto-d9cf3f1b2787b0fb94128cdc",
+    "artist": "Ginger Snaps",
+    "date": "2027-01-03",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/ginger-snaps/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
   },
   {
     "id": "auto-878fd5a527d70676cb423441",
@@ -1427,6 +1471,15 @@
     "kind": "Performance"
   },
   {
+    "id": "auto-a72122943000384922caea01",
+    "artist": "Decadent 80s Dance Party",
+    "date": "2027-01-16",
+    "time": "20:00",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/281002-decadent-80s-dance-party/",
+    "source": "crystal-ballroom"
+  },
+  {
     "id": "auto-b25a6259a7e4dcbf0be10348",
     "artist": "Immersion",
     "date": "2027-01-16",
@@ -1624,7 +1677,7 @@
     "id": "auto-d07d19f086e924502763cfd3",
     "artist": "Youth Fountain",
     "date": "2027-01-23",
-    "time": "",
+    "time": "21:00",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/89518340/youth-fountain-portland-mississippi-studios",
     "source": "mississippi-studios"
@@ -2128,6 +2181,39 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-ab062d82c801f188ac849692",
+    "artist": "Nosferatu (1922)",
+    "date": "2027-02-07",
+    "time": "11:30",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/nosferatu-1922/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
+    "id": "auto-df1d81aef06e8ab71d97aa5f",
+    "artist": "Nosferatu (1979)",
+    "date": "2027-02-07",
+    "time": "13:30",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/nosferatu-1979/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
+    "id": "auto-31339a316203680e2491f4a8",
+    "artist": "Nosferatu (2024)",
+    "date": "2027-02-07",
+    "time": "16:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/nosferatu-2024/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
     "id": "auto-ecbccaea3ec5371c9f7d54ef",
     "artist": "Broken Compass",
     "date": "2027-02-09",
@@ -2191,6 +2277,15 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-145df895b5645880fea8c6ad",
+    "artist": "Forty Feet Tall",
+    "date": "2027-02-12",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/forty-feet-tall/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
     "id": "auto-0636e88801cc6e0b3b286e07",
     "artist": "Aaron Chen",
     "date": "2027-02-12",
@@ -2236,6 +2331,17 @@
     "source": "polaris-hall"
   },
   {
+    "id": "auto-a1a6fae998b64b3a07fdb713",
+    "artist": "A Girl Walks Home Alone at Night (2014)",
+    "date": "2027-02-13",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/a-girl-walks-home-alone-at-night-2014/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
     "id": "auto-35dde52479e233c73bfd8152",
     "artist": "Frankie Quiñones - Good Vibes Only Tour",
     "date": "2027-02-13",
@@ -2252,6 +2358,17 @@
     "venueId": "holocene",
     "ticketUrl": "https://www.etix.com/ticket/p/63418349/city-pop-valentine-s-japanese-boogie-j-jazz-new-wave-night-w-seaside-fm-joe-ball-21-portland-holocene?partner_id=100",
     "source": "holocene"
+  },
+  {
+    "id": "auto-e80760695a4d128f70bdf3f7",
+    "artist": "M (1931)",
+    "date": "2027-02-14",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/m-1931/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
   },
   {
     "id": "auto-09f3946c326f99f0dce6328a",
@@ -2418,6 +2535,17 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-cf238ae39642be51861921bb",
+    "artist": "The Lighthouse (2019)",
+    "date": "2027-02-20",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/the-lighthouse-2019/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
     "id": "auto-9cb797757e7bdf8bf35e3523",
     "artist": "CHARLIE BERENS: THE LOST AND FOUND TOUR (EARLY SHOW)",
     "date": "2027-02-20",
@@ -2491,6 +2619,17 @@
     "source": "polaris-hall"
   },
   {
+    "id": "auto-50dd6f5673b207a842cdd077",
+    "artist": "The Cabinet of Dr. Caligari (1920)",
+    "date": "2027-02-21",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/the-cabinet-of-dr-caligari-1920/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
     "id": "auto-f1b1ac067cbbfc1a95916840",
     "artist": "Sylvan Esso",
     "date": "2027-02-22",
@@ -2516,6 +2655,15 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/277206-sylvan-esso/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-95f8ba157e38f7d60d4384e7",
+    "artist": "Sylvan Esso (DJ Set)",
+    "date": "2027-02-23",
+    "time": "22:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/sylvan-esso-dj-set-2/doug-fir/portland-oregon/",
+    "source": "doug-fir"
   },
   {
     "id": "auto-e0758e4fac64e19fcbbcbce2",
@@ -3090,6 +3238,15 @@
     "source": "wonder-ballroom"
   },
   {
+    "id": "auto-5b5ed940c46b3733f69ca75c",
+    "artist": "Bungalow Collect Presents Disco Rap: Disco Never Died Tour",
+    "date": "2027-03-13",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/68579493/bungalow-collect-presents-disco-rapdisco-never-died-tour-portland-mississippi-studios",
+    "source": "mississippi-studios"
+  },
+  {
     "id": "auto-433b3ca50a92603e22fd4d80",
     "artist": "COMBAT",
     "date": "2027-03-13",
@@ -3218,6 +3375,15 @@
     "source": "holocene"
   },
   {
+    "id": "auto-2bbd29b903c0da83584b0fe2",
+    "artist": "S. Carey",
+    "date": "2027-03-18",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/35075352/scarey-portland-mississippi-studios",
+    "source": "mississippi-studios"
+  },
+  {
     "id": "auto-662dd14169b0fd48fd3750c2",
     "artist": "Helen",
     "date": "2027-03-18",
@@ -3272,15 +3438,6 @@
     "source": "newmark-theatre",
     "endDate": "2027-03-20",
     "kind": "Performance"
-  },
-  {
-    "id": "auto-9a3ed93ad0ddd8856df86e1f",
-    "artist": "Rhododendron",
-    "date": "2027-03-19",
-    "time": "20:00",
-    "venueId": "polaris-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/90650549",
-    "source": "polaris-hall"
   },
   {
     "id": "auto-51fcd190a53786d8b2b83530",
@@ -3863,6 +4020,15 @@
     "source": "wonder-ballroom"
   },
   {
+    "id": "auto-86ea2d5e06b7f1b4fec72ff4",
+    "artist": "Matthew Logan Vasquez",
+    "date": "2027-04-09",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/89139963/matthew-logan-vasquez-portland-mississippi-studios",
+    "source": "mississippi-studios"
+  },
+  {
     "id": "auto-00344c5e19a2060ccac58466",
     "artist": "moe.",
     "date": "2027-04-09",
@@ -4292,6 +4458,15 @@
     "source": "wonder-ballroom"
   },
   {
+    "id": "auto-60401fcd82159d539fc4113a",
+    "artist": "Rehash",
+    "date": "2027-05-11",
+    "time": "20:00",
+    "venueId": "doug-fir",
+    "ticketUrl": "https://dougfirlounge.com/event/rehash/doug-fir/portland-oregon/",
+    "source": "doug-fir"
+  },
+  {
     "id": "auto-14eafdc7e622772a0c17cdbc",
     "artist": "Hotel Mira",
     "date": "2027-05-11",
@@ -4439,11 +4614,11 @@
   },
   {
     "id": "auto-b114636c174f9323168df47c",
-    "artist": "Madra Salach",
+    "artist": "SOLD OUT: Madra Salach",
     "date": "2027-05-19",
     "time": "",
     "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/56194896/madra-salach-portland-mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/56194896/sold-outmadra-salach-portland-mississippi-studios",
     "source": "mississippi-studios"
   },
   {
