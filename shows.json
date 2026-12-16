@@ -432,44 +432,6 @@
     "source": "holocene"
   },
   {
-    "id": "auto-489f78a28ca2a2ebd976bbbb",
-    "artist": "SOLD OUT: Swervedriver raise at 35",
-    "date": "2026-12-15",
-    "time": "20:00",
-    "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/74993592/sold-outswervedriver-raise-at-35-portland-mississippi-studios",
-    "source": "mississippi-studios"
-  },
-  {
-    "id": "auto-258911ce142d198b7e2eccfa",
-    "artist": "Criminal Presents: Don't Worry with Phoebe Judge",
-    "date": "2026-12-15",
-    "time": "20:00",
-    "venueId": "revolution-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/30185800/criminalpresentsdont-worry-with-phoebe-judge-portland-revolution-hall",
-    "source": "revolution-hall"
-  },
-  {
-    "id": "auto-2bd440364a65b6e37e237c03",
-    "artist": "Big Challenges: Synth Library Portland Keyboard Ensemble",
-    "date": "2026-12-15",
-    "time": "18:00",
-    "venueId": "synth-library-portland",
-    "ticketUrl": "https://www.synthlibraryportland.org/events/big-challenges-synth-library-portland-keyboard-ensemble-dec15",
-    "source": "synth-library-portland",
-    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
-    "summary": "Big Challenges is a new keyboard ensemble for members of Synth Library Portland"
-  },
-  {
-    "id": "auto-8c67b9b4fd2a187d5c476e64",
-    "artist": "Tracey Nelson + Joe Glass",
-    "date": "2026-12-15",
-    "time": "20:00",
-    "venueId": "turn-turn-turn",
-    "ticketUrl": "https://app.opendate.io/e/tracey-nelson-joe-glass-december-15-2026-779468",
-    "source": "turn-turn-turn"
-  },
-  {
     "id": "auto-b67a1db7ed6d136755fc02b6",
     "artist": "almost monday",
     "date": "2026-12-16",
@@ -663,6 +625,15 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
     "summary": "In this brief in-person gathering you can learn about our organization, how to begin checking out gear from our lending program, and how to access all our member resources including weekly drop-in hours, studio…"
+  },
+  {
+    "id": "auto-a1b75080594f85b5f868044d",
+    "artist": "Icecaps + Afraid Of Women + All This At Hometown Prices + Billy Cracraft",
+    "date": "2026-12-18",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/icecaps-afraid-of-women-all-this-at-hometown-prices-billy-cracraft-december-18-2026-820218",
+    "source": "turn-turn-turn"
   },
   {
     "id": "auto-a907a24fc9e9aeffe3d4b215",
@@ -959,6 +930,24 @@
     "location": "Portland Art Museum"
   },
   {
+    "id": "auto-afde47ac30e5d458f6568d73",
+    "artist": "Kaleb's Karaoke",
+    "date": "2026-12-28",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/kaleb-s-karaoke-december-28-2026-820195",
+    "source": "turn-turn-turn"
+  },
+  {
+    "id": "auto-e4c66660a4a95711ac3761d8",
+    "artist": "Xmas Recital Featuring Jerry Xmas + Black Santa + Holly Jolly + The Little Drummer Boy + Sibster Winter",
+    "date": "2026-12-29",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/xmas-recital-featuring-jerry-xmas-black-santa-holly-jolly-the-little-drummer-boy-sibster-winter-december-29-2026-820190",
+    "source": "turn-turn-turn"
+  },
+  {
     "id": "auto-afc77e44d1011c655e850988",
     "artist": "Crystal Ballroom History & Art Tour",
     "date": "2026-12-31",
@@ -1246,6 +1235,17 @@
     "kind": "Performance"
   },
   {
+    "id": "auto-de6e3a899b9ae69449078213",
+    "artist": "The Weight Of Inheritance: A Conversation with Gregory Gourdet // CARTE BLANCHE",
+    "date": "2027-01-07",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/the-weight-of-inheritance-a-conversation-with-gregory-gourdet-carte-blanche/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
     "id": "auto-8daa545063a476ed2eb8906b",
     "artist": "Battle of the McMenamins Bands",
     "date": "2027-01-08",
@@ -1271,6 +1271,17 @@
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/65563353/family-worship-center-white-lightning-coalbum-release-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-072dcea07eeb21b68d1e72be",
+    "artist": "The Cook, the Thief, His Wife & Her Lover",
+    "date": "2027-01-08",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/the-cook-the-thief-his-wife-her-lover-2/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
   },
   {
     "id": "auto-c94a19286b7635aaf5d602c0",
@@ -1311,12 +1322,34 @@
     "location": "Portland Art Museum"
   },
   {
+    "id": "auto-2f827f956e650e79c27bc28b",
+    "artist": "Kiki’s Delivery Service",
+    "date": "2027-01-09",
+    "time": "16:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/kikis-delivery-service-3/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
     "id": "auto-eda842b31c57294011992643",
     "artist": "Kiki’s Delivery Service",
     "date": "2027-01-09",
     "time": "16:00",
     "venueId": "portland-art-museum",
     "ticketUrl": "https://portlandartmuseum.org/event/kikis-delivery-service-2/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
+    "id": "auto-f242d5686c30990c85419b5f",
+    "artist": "Filipiñana",
+    "date": "2027-01-09",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/filipinana/",
     "source": "pam-events",
     "kind": "Screening or experience",
     "location": "PAM CUT’s Tomorrow Theater"
@@ -1340,6 +1373,15 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, Oregon, 97232, United States",
     "summary": "Do you struggle to put chords together, or find melodies that fit comfortably over them? Have you ever backed out of joining in on a jam or improv session because you don’t know your way around a keyboard? Have you…"
+  },
+  {
+    "id": "auto-93d60db1ba313d0f5d093597",
+    "artist": "Grrrizzly (Oly) + Whisper Hiss + Piggy Bank + Splanx",
+    "date": "2027-01-09",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/grrrizzly-oly-whisper-hiss-piggy-bank-splanx-january-09-2027-820184",
+    "source": "turn-turn-turn"
   },
   {
     "id": "auto-0a37e6f0eb53771804d2fd3d",
@@ -1369,6 +1411,28 @@
     "source": "pam-events",
     "kind": "Screening or experience",
     "location": "Portland Art Museum"
+  },
+  {
+    "id": "auto-d52f872e247489e2de2d9e46",
+    "artist": "The Wrong Girls",
+    "date": "2027-01-10",
+    "time": "16:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/the-wrong-girls/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
+    "id": "auto-6b95d7d19fcbcbede3f9ff8a",
+    "artist": "Stop! That! Train!",
+    "date": "2027-01-10",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/stop-that-train/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
   },
   {
     "id": "auto-9bcc12fe1398a908bc3bc307",
@@ -1434,6 +1498,17 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-84c7091980c864423b88a836",
+    "artist": "Your Attention Please x Oregon Humanities",
+    "date": "2027-01-14",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/your-attention-please-x-oregon-humanities/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
     "id": "auto-e4ac8ca8b4362ece46547218",
     "artist": "DJ Meredith Marks",
     "date": "2027-01-15",
@@ -1471,6 +1546,17 @@
     "kind": "Performance"
   },
   {
+    "id": "auto-e1dd091783dd9c5d1ce40aba",
+    "artist": "Jenny Yang Stand Up",
+    "date": "2027-01-15",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/jenny-yang-stand-up/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
     "id": "auto-a72122943000384922caea01",
     "artist": "Decadent 80s Dance Party",
     "date": "2027-01-16",
@@ -1500,6 +1586,28 @@
     "location": "Portland Art Museum"
   },
   {
+    "id": "auto-c5ed9a7c1450fe4315384d97",
+    "artist": "Who Moves America w/ Q&A",
+    "date": "2027-01-16",
+    "time": "16:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/who-moves-america-w-qa/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
+    "id": "auto-bfb116f48446e49540cdf69a",
+    "artist": "Fatherland x MUBI",
+    "date": "2027-01-16",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/fatherland-x-mubi/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
     "id": "auto-9b5ccb1045a23a1ae820bdd8",
     "artist": "Garcia Birthday Band",
     "date": "2027-01-16",
@@ -1527,6 +1635,17 @@
     "source": "pam-events",
     "kind": "Screening or experience",
     "location": "Portland Art Museum"
+  },
+  {
+    "id": "auto-d9106744cfaf473026077eb3",
+    "artist": "The Grand Budapest Hotel Crafternoon x Ritual Dyes",
+    "date": "2027-01-17",
+    "time": "16:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/the-grand-budapest-hotel-crafternoon-x-ritual-dyes/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
   },
   {
     "id": "auto-eb4db984e7690d95c18b1743",
@@ -1704,6 +1823,28 @@
     "location": "Portland Art Museum"
   },
   {
+    "id": "auto-fa97f0b710311b7248280c32",
+    "artist": "The History of Concrete",
+    "date": "2027-01-23",
+    "time": "16:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/the-history-of-concrete/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
+    "id": "auto-e6fd0cddcc0eaa76aaec4283",
+    "artist": "You Can See Everything",
+    "date": "2027-01-23",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/you-can-see-everything/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
     "id": "auto-8841b36a95da4560e3b7904f",
     "artist": "Pigs on the Wing: Beyond Pompeii",
     "date": "2027-01-23",
@@ -1742,10 +1883,21 @@
     "location": "Portland Art Museum"
   },
   {
+    "id": "auto-16d2981857c414aba0c76b8c",
+    "artist": "La Bola Negra",
+    "date": "2027-01-24",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/la-bola-negra/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
     "id": "auto-9897d6afb7fc36701bbbde48",
     "artist": "Sam Burton",
     "date": "2027-01-26",
-    "time": "",
+    "time": "20:00",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/39215187/sam-burton-portland-mississippi-studios",
     "source": "mississippi-studios"
@@ -1842,6 +1994,17 @@
     "source": "polaris-hall"
   },
   {
+    "id": "auto-cf42c8f3dd4137ed417d9fd6",
+    "artist": "A Life in Waves x Portland Synth Library",
+    "date": "2027-01-29",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/a-life-in-waves-x-portland-synth-library/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
     "id": "auto-0ff2c058a9be753d67a5ffa5",
     "artist": "Portland’s Folk Festival",
     "date": "2027-01-30",
@@ -1919,6 +2082,28 @@
     "location": "Portland Art Museum"
   },
   {
+    "id": "auto-350232ee6bde5d2c073f5a44",
+    "artist": "Wizards x Brain Dead",
+    "date": "2027-01-30",
+    "time": "16:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/wizards-x-brain-dead/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
+    "id": "auto-bd3b5cdc0c3dbb451a22eadb",
+    "artist": "Cameron Winter at Carnegie Hall",
+    "date": "2027-01-30",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/cameron-winter-at-carnegie-hall/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
     "id": "auto-8cfbe750d88c001dd3b6a884",
     "artist": "Bad Suns - Disappear Here: A Ten Year Celebration",
     "date": "2027-01-30",
@@ -1955,6 +2140,28 @@
     "source": "pam-events",
     "kind": "Screening or experience",
     "location": "Portland Art Museum"
+  },
+  {
+    "id": "auto-2362a76aec237e49630cf55b",
+    "artist": "Being Heumann",
+    "date": "2027-01-31",
+    "time": "15:30",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/being-heumann/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
+    "id": "auto-4c088e2920d394ff3d83e1e4",
+    "artist": "NAZA",
+    "date": "2027-01-31",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/naza/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
   },
   {
     "id": "auto-9a5f97e05a67a6b4c2c8b1f8",
@@ -2479,6 +2686,15 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-5486330a6edeee116af5f3df",
+    "artist": "Kami Kehoe - Love Is A Weapon Tour 2027",
+    "date": "2027-02-19",
+    "time": "20:00",
+    "venueId": "polaris-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/89187849",
+    "source": "polaris-hall"
+  },
+  {
     "id": "auto-9fe049865b79c19050f4979d",
     "artist": "Black Mystery Month",
     "date": "2027-02-19",
@@ -2506,6 +2722,15 @@
     "venueId": "wonder-ballroom",
     "ticketUrl": "https://wonderballroom.com/event/the-movement-tour-winter-2027/wonder-ballroom/portland-oregon/",
     "source": "wonder-ballroom"
+  },
+  {
+    "id": "auto-04a5be2fddc6a8813f99e63e",
+    "artist": "Hits and Sh*ts of the 20th Century",
+    "date": "2027-02-20",
+    "time": "20:00",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/281008-hits-and-shts-of-the-20th-century/",
+    "source": "crystal-ballroom"
   },
   {
     "id": "auto-3aebc03d13374423f52d91d5",
@@ -3876,6 +4101,15 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-15061de07aa0b3ed776065d7",
+    "artist": "Brennan Wedl",
+    "date": "2027-04-03",
+    "time": "21:00",
+    "venueId": "polaris-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/51102104",
+    "source": "polaris-hall"
+  },
+  {
     "id": "auto-033068b131fba0e1217a2218",
     "artist": "Michelle Wolf: Best Job in the World",
     "date": "2027-04-03",
@@ -4456,6 +4690,15 @@
     "venueId": "wonder-ballroom",
     "ticketUrl": "https://wonderballroom.com/event/racing-mount-pleasant/wonder-ballroom/portland-oregon/",
     "source": "wonder-ballroom"
+  },
+  {
+    "id": "auto-4c3d785e7977c49ed68e7d7b",
+    "artist": "Hot Chip",
+    "date": "2027-05-11",
+    "time": "20:30",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/281006-hot-chip/",
+    "source": "crystal-ballroom"
   },
   {
     "id": "auto-60401fcd82159d539fc4113a",
