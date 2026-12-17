@@ -432,55 +432,6 @@
     "source": "holocene"
   },
   {
-    "id": "auto-b67a1db7ed6d136755fc02b6",
-    "artist": "almost monday",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/279129-almost-monday/",
-    "source": "crystal-ballroom"
-  },
-  {
-    "id": "auto-d144b8a58db803f6c83b2a3c",
-    "artist": "45th Parallel Holiday Variety Show II",
-    "date": "2026-12-16",
-    "time": "19:00",
-    "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/66697949/45th-parallel-holiday-variety-show-ii-portland-mississippi-studios",
-    "source": "mississippi-studios"
-  },
-  {
-    "id": "auto-e800c2a1cbf6f67a083c2c0a",
-    "artist": "Nobody Broke Your Heart: An Elliott Smith Benefit Concert",
-    "date": "2026-12-16",
-    "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/nobody-broke-your-heart-an-elliott-smith-benefit-concert/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
-    "id": "auto-1db3f14895cf4aaac514ba08",
-    "artist": "Synth DIY Meetup",
-    "date": "2026-12-16",
-    "time": "17:30",
-    "venueId": "synth-library-portland",
-    "ticketUrl": "https://www.synthlibraryportland.org/events/sdiymeetupdecember16",
-    "source": "synth-library-portland",
-    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
-    "summary": "Come join us at Synth Library Portland for a Synth DIY Meetup every two weeks.A place for SDIY folks to discuss their current projects, build, debug, and grow community together.While this isn't a place to drop off…"
-  },
-  {
-    "id": "auto-d7d5efbcac452401d9be1f61",
-    "artist": "Hazel Ra + Sister Species (MPLS) + Marty Badov & Bailey Diemer",
-    "date": "2026-12-16",
-    "time": "19:00",
-    "venueId": "turn-turn-turn",
-    "ticketUrl": "https://app.opendate.io/e/hazel-ra-sister-species-mpls-marty-badov-bailey-diemer-december-16-2026-802071",
-    "source": "turn-turn-turn"
-  },
-  {
     "id": "auto-ee4be93203088df14c724998",
     "artist": "Crystal Ballroom History & Art Tour",
     "date": "2026-12-17",
@@ -930,6 +881,15 @@
     "location": "Portland Art Museum"
   },
   {
+    "id": "auto-dd0b1fa8b28436f2f2e97c68",
+    "artist": "The Grand Style Orchestra",
+    "date": "2026-12-27",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/the-grand-style-orchestra-december-27-2026-820278",
+    "source": "turn-turn-turn"
+  },
+  {
     "id": "auto-afde47ac30e5d458f6568d73",
     "artist": "Kaleb's Karaoke",
     "date": "2026-12-28",
@@ -1311,6 +1271,15 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-dbd37ff6d40ff984a048f256",
+    "artist": "Stomptown",
+    "date": "2027-01-09",
+    "time": "19:00",
+    "venueId": "polaris-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/92800626",
+    "source": "polaris-hall"
+  },
+  {
     "id": "auto-8bf2d090f54cfb7458a2757f",
     "artist": "News from Home (1977, Belgium)",
     "date": "2027-01-09",
@@ -1320,17 +1289,6 @@
     "source": "pam-events",
     "kind": "Screening or experience",
     "location": "Portland Art Museum"
-  },
-  {
-    "id": "auto-2f827f956e650e79c27bc28b",
-    "artist": "Kiki’s Delivery Service",
-    "date": "2027-01-09",
-    "time": "16:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/kikis-delivery-service-3/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
   },
   {
     "id": "auto-eda842b31c57294011992643",
@@ -1648,6 +1606,17 @@
     "location": "PAM CUT’s Tomorrow Theater"
   },
   {
+    "id": "auto-faec28f6429994129ec7603e",
+    "artist": "The Only Living Pickpocket in New York",
+    "date": "2027-01-17",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/the-only-living-pickpocket-in-new-york/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
     "id": "auto-eb4db984e7690d95c18b1743",
     "artist": "The Magic Of 7",
     "date": "2027-01-19",
@@ -1730,6 +1699,17 @@
     "source": "polaris-hall"
   },
   {
+    "id": "auto-117ef52193611cd7da9f72dd",
+    "artist": "Getting to Know You[Tube]",
+    "date": "2027-01-21",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/getting-to-know-youtube/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
     "id": "auto-44bca7da6c956fb60c0eb316",
     "artist": "Lea Bertucci // Marcus Fischer",
     "date": "2027-01-22",
@@ -1764,6 +1744,17 @@
     "venueId": "polaris-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/79070971",
     "source": "polaris-hall"
+  },
+  {
+    "id": "auto-445485ef30e9cecbb7962c68",
+    "artist": "La Bamba presented by Chicanos on the Rise",
+    "date": "2027-01-22",
+    "time": "19:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/la-bamba-presented-by-chicanos-on-the-rise/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "PAM CUT’s Tomorrow Theater"
   },
   {
     "id": "auto-fadee3faeedb42b41082d890",
@@ -2379,6 +2370,15 @@
     "source": "wonder-ballroom"
   },
   {
+    "id": "auto-eca0aadaf06d15512dcb8840",
+    "artist": "Crystal Blocks’ 113th Birthday Bash",
+    "date": "2027-02-07",
+    "time": "11:00",
+    "venueId": "crystal-ballroom",
+    "ticketUrl": "https://www.crystalballroompdx.com/events/281017-crystal-blocks-113th-birthday-bash/",
+    "source": "crystal-ballroom"
+  },
+  {
     "id": "auto-aa7144ba43ca6fb469974fdd",
     "artist": "Jeremiah Coughlan’s Super Cool Sunday Live Special Taping",
     "date": "2027-02-07",
@@ -2621,6 +2621,15 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/87407069/andrea-gibsons-love-letter-from-the-afterlife-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-d402678ba10823f98b561fde",
+    "artist": "Local Love Letter #33: Queen Rodeo",
+    "date": "2027-02-17",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/66081032/local-love-letter-33queen-rodeo-portland-mississippi-studios",
+    "source": "mississippi-studios"
   },
   {
     "id": "auto-c659c2496568849f0b2346ac",
@@ -3283,6 +3292,15 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-b0feeca63c356a4aa39a32b1",
+    "artist": "Surgery Season + Temple Grandin + Years of Sun",
+    "date": "2027-03-06",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/surgery-season-temple-grandin-years-of-sun-march-06-2027-820364",
+    "source": "turn-turn-turn"
+  },
+  {
     "id": "auto-15d1d321e0ca4a8532078c06",
     "artist": "strongboi headline tour 2027",
     "date": "2027-03-06",
@@ -3856,6 +3874,15 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-15c0d8818f0a0a480b0c39e4",
+    "artist": "Sister Psycho",
+    "date": "2027-03-26",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/sister-psycho-march-26-2027-820423",
+    "source": "turn-turn-turn"
+  },
+  {
     "id": "auto-a708b895f27a08ee7b971f8a",
     "artist": "Garcia Birthday Band",
     "date": "2027-03-27",
@@ -4237,11 +4264,11 @@
   },
   {
     "id": "auto-21bc81ea2d23d8bd63c24c30",
-    "artist": "PISS",
+    "artist": "SOLD OUT: PISS",
     "date": "2027-04-08",
     "time": "20:00",
     "venueId": "revolution-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/81377468/piss-portland-revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/81377468/sold-outpiss-portland-revolution-hall",
     "source": "revolution-hall"
   },
   {
