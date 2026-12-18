@@ -432,76 +432,6 @@
     "source": "holocene"
   },
   {
-    "id": "auto-3631a5b797834272d2b981ee",
-    "artist": "Hundreds of Beavers",
-    "date": "2026-12-17",
-    "time": "19:00",
-    "venueId": "clinton-street-theater",
-    "ticketUrl": "https://cstpdx.com/event/hundreds-of-beavers-9/",
-    "source": "clinton-street-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-ee4be93203088df14c724998",
-    "artist": "Crystal Ballroom History & Art Tour",
-    "date": "2026-12-17",
-    "time": "10:00",
-    "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/279668-crystal-ballroom-history-art-tour/",
-    "source": "crystal-ballroom"
-  },
-  {
-    "id": "auto-e566163e0adb2c6bb6309215",
-    "artist": "DUNE: PART 3 in 70mm",
-    "date": "2026-12-17",
-    "time": "14:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://dopdx.com/events/2026/12/17/dune-part-3-in-70mm-click-for-showtimes-tickets",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-b9fb5e4f549f544b5c0d8fe6",
-    "artist": "DUNE: PART 3 in 70mm",
-    "date": "2026-12-17",
-    "time": "18:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://dopdx.com/events/2026/12/17/dune-part-3-in-70mm-click-for-showtimes-tickets",
-    "source": "hollywood-theatre",
-    "kind": "Film",
-    "summary": "Sold out"
-  },
-  {
-    "id": "auto-ad835d86dc7ec2bcf9a8ec0e",
-    "artist": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-17",
-    "time": "19:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-92c9a0042ad73f8bd93aeb39",
-    "artist": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-17",
-    "time": "20:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-fbd870cc206fa0ca271fc8f6",
-    "artist": "DUNE: PART 3 in 70mm",
-    "date": "2026-12-17",
-    "time": "21:40",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://dopdx.com/events/2026/12/17/dune-part-3-in-70mm-click-for-showtimes-tickets",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
     "id": "auto-d193b26c795e1e31993b4405",
     "artist": "FINGER HEART: THE K-POP NIGHT feat. DJ Emoji Heap & performance by Nikki NiHao",
     "date": "2026-12-17",
@@ -509,165 +439,6 @@
     "venueId": "holocene",
     "ticketUrl": "https://www.etix.com/ticket/p/62355048/finger-heart-the-k-pop-night-feat-dj-emoji-heap-performance-by-nikki-nihao-21-portland-holocene?partner_id=100",
     "source": "holocene"
-  },
-  {
-    "id": "auto-871505b950a8276d98918763",
-    "artist": "Dune: Part Three",
-    "date": "2026-12-17",
-    "time": "15:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046941000020",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-5034f0029735ab2d125afc23",
-    "artist": "The Further Mis-Adventures Of Cliff Booth",
-    "date": "2026-12-17",
-    "time": "15:30",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046939000019",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-e6250a97828e777a6531fc4d",
-    "artist": "Elsinore",
-    "date": "2026-12-17",
-    "time": "15:45",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046937000018",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-e16e70abf2dac2fd54b6ae47",
-    "artist": "Behemoth!",
-    "date": "2026-12-17",
-    "time": "16:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046943000021",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-eabbac9c2c7175d5339c97df",
-    "artist": "Dune: Part Three",
-    "date": "2026-12-17",
-    "time": "18:15",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046942000020",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-d9207412a6791a0bddd899a7",
-    "artist": "Wildwood",
-    "date": "2026-12-17",
-    "time": "18:30",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046938000018",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-abbbe7a5c8b839ea7e7206fc",
-    "artist": "The Further Mis-Adventures Of Cliff Booth",
-    "date": "2026-12-17",
-    "time": "18:45",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046940000019",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-2a2a969118162befbaa7a42d",
-    "artist": "Behemoth!",
-    "date": "2026-12-17",
-    "time": "19:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046944000021",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-c7e019ed3b2ac3469379f932",
-    "artist": "Portland Songwriters Guild: Holiday Hits Vol. 5",
-    "date": "2026-12-17",
-    "time": "20:00",
-    "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/41737560/portland-songwriters-guildholiday-hits-vol5-portland-mississippi-studios",
-    "source": "mississippi-studios"
-  },
-  {
-    "id": "auto-d9a8754eba9533edf28edf53",
-    "artist": "Dusty Slay: The Neighborhood Guy",
-    "date": "2026-12-17",
-    "time": "19:00",
-    "venueId": "newmark-theatre",
-    "ticketUrl": "https://www.portland5.com/event/dusty-slay-neighborhood-guy",
-    "source": "newmark-theatre",
-    "kind": "Performance"
-  },
-  {
-    "id": "auto-9c3786271f87d72719b36a81",
-    "artist": "Home For The Holidays",
-    "date": "2026-12-17",
-    "time": "19:00",
-    "venueId": "polaris-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/87684712",
-    "source": "polaris-hall"
-  },
-  {
-    "id": "auto-f092fd2d7f6a24f46f809560",
-    "artist": "Pop-Up Performance: In Mulieribus",
-    "date": "2026-12-17",
-    "time": "16:30",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/pop-up-performance-in-mulieribus/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "Portland Art Museum"
-  },
-  {
-    "id": "auto-a743ea7c1532af565ea9cd04",
-    "artist": "Pee-wee’s Playhouse Christmas Special: A Queer Celebration w/ Drag Show! VIOLET HEX PRESENTS",
-    "date": "2026-12-17",
-    "time": "19:30",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/pee-wees-playhouse-christmas-special-a-queer-celebration-w-drag-show-violet-hex-presents-2/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
-    "id": "auto-7957d1ab7e0bc6269b3ee117",
-    "artist": "YOB",
-    "date": "2026-12-17",
-    "time": "20:00",
-    "venueId": "revolution-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/50454498/yob-portland-revolution-hall",
-    "source": "revolution-hall"
-  },
-  {
-    "id": "auto-a516bed354eb5bc61817005e",
-    "artist": "Member Drop-In Hours",
-    "date": "2026-12-17",
-    "time": "16:00",
-    "venueId": "synth-library-portland",
-    "ticketUrl": "https://www.synthlibraryportland.org/events/memberdrop-inhours-december-17",
-    "source": "synth-library-portland",
-    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
-    "summary": "Drop-in hours for members of any tier to drop by the library every Thursday 4-8:30pm, no RSVP needed!"
-  },
-  {
-    "id": "auto-6e450a060ffc08fc594209bb",
-    "artist": "Water Shrews + V. Vecker (Fla) + Tom Scully (Sea) + PatrickMcCauley",
-    "date": "2026-12-17",
-    "time": "20:00",
-    "venueId": "turn-turn-turn",
-    "ticketUrl": "https://app.opendate.io/e/water-shrews-v-vecker-fla-tom-scully-sea-patrickmccauley-december-17-2026-806010",
-    "source": "turn-turn-turn"
   },
   {
     "id": "auto-8cc2f4d07b3d8520d67efe5e",
@@ -2803,6 +2574,16 @@
     "kind": "Film"
   },
   {
+    "id": "auto-294a9c7e314fd722907fc3b9",
+    "artist": "The Debut",
+    "date": "2026-12-27",
+    "time": "14:30",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
     "id": "auto-21650fd0d5721b686796eaeb",
     "artist": "WERWULF in 35mm",
     "date": "2026-12-27",
@@ -2812,6 +2593,16 @@
     "source": "hollywood-theatre",
     "kind": "Film",
     "summary": "Sold out"
+  },
+  {
+    "id": "auto-567a6f6597c531bbf653861c",
+    "artist": "The Debut",
+    "date": "2026-12-27",
+    "time": "17:00",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
+    "source": "hollywood-theatre",
+    "kind": "Film"
   },
   {
     "id": "auto-a3bfca8bdaf56a5cdc3576e7",
@@ -2833,6 +2624,16 @@
     "source": "hollywood-theatre",
     "kind": "Film",
     "summary": "Sold out"
+  },
+  {
+    "id": "auto-e5106e39f352cf4842a39290",
+    "artist": "The Debut",
+    "date": "2026-12-27",
+    "time": "19:30",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
+    "source": "hollywood-theatre",
+    "kind": "Film"
   },
   {
     "id": "auto-81a81e4fe3d4f3184b013e91",
@@ -4761,6 +4562,15 @@
     "kind": "Performance"
   },
   {
+    "id": "auto-f42a8541ae6a574b56b25082",
+    "artist": "80s New Wave Video Dance Attack: ALL REQUESTS!",
+    "date": "2027-01-23",
+    "time": "20:00",
+    "venueId": "polaris-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/44805600",
+    "source": "polaris-hall"
+  },
+  {
     "id": "auto-97420fa76fa53bc9824a755d",
     "artist": "I Am Not a Witch (2017, Zambia)",
     "date": "2027-01-23",
@@ -4884,7 +4694,7 @@
     "id": "auto-cbd946639b5f658aeb63d44e",
     "artist": "Pocket",
     "date": "2027-01-27",
-    "time": "",
+    "time": "20:00",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/93703921/pocket-portland-mississippi-studios",
     "source": "mississippi-studios"
@@ -5571,6 +5381,15 @@
     "source": "doug-fir"
   },
   {
+    "id": "auto-d3b2a156c32ff8e5b3d8e4f4",
+    "artist": "Ages and Ages",
+    "date": "2027-02-12",
+    "time": "21:00",
+    "venueId": "polaris-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/59294158",
+    "source": "polaris-hall"
+  },
+  {
     "id": "auto-0636e88801cc6e0b3b286e07",
     "artist": "Aaron Chen",
     "date": "2027-02-12",
@@ -5821,15 +5640,6 @@
     "source": "pam-events",
     "kind": "Screening or experience",
     "location": "Portland Art Museum, Mark Building"
-  },
-  {
-    "id": "auto-1a9946dcab2d83c829b8fc3b",
-    "artist": "THE BOUNCING SOULS 'Born To Be Tour' with The Suicide Machines",
-    "date": "2027-02-19",
-    "time": "19:00",
-    "venueId": "revolution-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/65714859/the-bouncing-souls-born-to-be-tourwith-the-suicide-machines-portland-revolution-hall",
-    "source": "revolution-hall"
   },
   {
     "id": "auto-99e24408359849e58a4ffa9c",
@@ -6089,6 +5899,15 @@
     "venueId": "holocene",
     "ticketUrl": "https://www.etix.com/ticket/p/57626257/amira-elfeky-it-was-only-a-dream-tour-w-my-upside-down-meghan-curtin-all-ages-portland-holocene?partner_id=100",
     "source": "holocene"
+  },
+  {
+    "id": "auto-5136544c8bb4ebe9f97270de",
+    "artist": "Leroy From the North",
+    "date": "2027-02-25",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/73485614/leroy-from-the-north-portland-mississippi-studios",
+    "source": "mississippi-studios"
   },
   {
     "id": "auto-03e9e3c5b44e9bb8bdb96e2a",
@@ -7108,6 +6927,16 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-e181a69191f41715bc277e57",
+    "artist": "Carmen Suite & Scheherazade",
+    "date": "2027-03-27",
+    "time": "19:00",
+    "venueId": "newmark-theatre",
+    "ticketUrl": "https://www.portland5.com/event/carmen-suite-scheherazade",
+    "source": "newmark-theatre",
+    "kind": "Performance"
+  },
+  {
     "id": "auto-c662bfc83e940f42841322a7",
     "artist": "Daniel Donato’s Cosmic Country",
     "date": "2027-03-27",
@@ -7571,6 +7400,15 @@
     "venueId": "polaris-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/58446890",
     "source": "polaris-hall"
+  },
+  {
+    "id": "auto-ef8cdfb115d1d486857c215a",
+    "artist": "SOULFLY & NAILBOMB + INCITE",
+    "date": "2027-04-15",
+    "time": "19:00",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/66271675/soulfly-nailbomb-incite-portland-revolution-hall",
+    "source": "revolution-hall"
   },
   {
     "id": "auto-77787969efa14107cf4d7ae4",
