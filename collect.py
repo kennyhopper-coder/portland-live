@@ -3,6 +3,7 @@ import hashlib
 import json
 import re
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 from html import unescape
 from pathlib import Path
@@ -27,6 +28,9 @@ SITES = {
     "age-of-reflections": "https://ageofreflections.com/Calendar",
     "holocene": "https://www.holocene.org/calendar",
     "doug-fir": "https://dougfirlounge.com/events/",
+    "hollywood-theatre": "https://dopdx.com/venues/hollywood-theatre",
+    "laurelhurst-theater": "https://laurelhursttheater.com/",
+    "clinton-street-theater": "https://cstpdx.com/wp-json/tribe/events/v1/events?per_page=50",
     "wonder-ballroom": "https://wonderballroom.com/events/",
 }
 
@@ -179,8 +183,146 @@ def newmark_rows(url):
         url = urljoin(url, next_page[0]) if next_page else None
 
 
+
+CINEMA_VENUES = ("hollywood-theatre", "laurelhurst-theater", "clinton-street-theater")
+HOLLYWOOD_SHOWTIMES = "https://hollywoodtheatre.org/showtimes/"
+
+
+def laurelhurst_rows(url):
+    raw = fetch(url)
+    match = re.search(r"\bvar\s+gbl_movies\s*=\s*", raw)
+    if not match:
+        raise ValueError("Missing Laurelhurst film schedule")
+    movies, _ = json.JSONDecoder().raw_decode(raw[match.end():])
+    for movie in movies.values():
+        for day, screenings in movie["schedule"].items():
+            for screening in screenings:
+                start = datetime.strptime(screening["dateTimeCMP"], "%Y%m%d%H%M")
+                if start.strftime("%Y%m%d") != day:
+                    raise ValueError("Inconsistent Laurelhurst screening date")
+                sale = screening.get("onlineSale") == "1"
+                sold_out = screening.get("soldOutFlag") == "1"
+                ticket = urljoin(url, "/tickets?&rtsPerformanceID=" + screening["rtsPerformanceID"]) if sale and not sold_out else url
+                yield (unescape(movie["title"]), start.date(), start.strftime("%H:%M"),
+                       ticket, "", "Sold out" if sold_out else "", start.date(), "Film")
+
+
+def clinton_rows(url, today):
+    url += "&start_date=" + today.isoformat()
+    visited = set()
+    while url:
+        if url in visited or urlsplit(url).hostname != "cstpdx.com":
+            raise ValueError("Unexpected Clinton Street pagination")
+        visited.add(url)
+        page = json.loads(fetch(url))
+        for event in page["events"]:
+            start = parse(event["start_date"])
+            categories = {c["name"].casefold() for c in event.get("categories", [])}
+            kind = "Film" if "film" in categories or "rocky horror picture show" in event["title"].casefold() else "Event"
+            yield (unescape(event["title"]), start.date(),
+                   "" if event.get("all_day") else start.strftime("%H:%M"),
+                   event["url"], "", "", start.date(), kind)
+        url = page.get("next_rest_url")
+
+
+def hollywood_event(card, url):
+    link = card.xpath('.//a[.//h3]')[0]
+    event_url = urljoin(url, link.get("href"))
+    stamp = re.search(r"/events/(\d{4})/(\d{1,2})/(\d{1,2})/", event_url)
+    if not stamp or value(card, './/p[normalize-space()="Hollywood Theatre"]') != "Hollywood Theatre":
+        raise ValueError("Unrecognized Hollywood event")
+    date = datetime(*map(int, stamp.groups())).date()
+    title = value(link, ".//h3")
+    label = value(card, './/p[contains(@class,"date")]')
+    first_time = show_time(label.split("|")[-1].strip())
+    if "(click for showtimes)" not in title.casefold():
+        if not first_time:
+            raise ValueError("Missing Hollywood screening time")
+        return [(title, date, first_time, event_url, "", "", date, "Film")]
+
+    detail = html.fromstring(fetch(event_url))
+    description = detail.xpath('//*[@data-event-description]')
+    if not description:
+        raise ValueError("Missing Hollywood event details")
+    first_line = description[0].text_content().splitlines()[0]
+    times = re.search(r"Showtimes?\s*:\s*(.*)", first_line, re.I)
+    if not times:
+        raise ValueError("Missing Hollywood showtimes")
+    title = re.sub(r"\s*\(click for showtimes\)", "", title, flags=re.I)
+    rows = []
+    for match in re.finditer(r"(\d{1,2}(?::\d{2})?\s*[ap]m)(\s*[-–]\s*sold out)?", times[1], re.I):
+        rows.append((title, date, show_time(match[1]), event_url, "",
+                     "Sold out" if match[2] else "", date, "Film"))
+    if not rows:
+        raise ValueError("Unrecognized Hollywood showtime list")
+    return rows
+
+
+def cinema_clock_rows():
+    # CinemaClock supplies regular screenings missing from Hollywood's DoPDX calendar.
+    url = "https://www.cinemaclock.com/portland-or/movie-theaters/hollywood-theatre-portland"
+    doc = html.fromstring(fetch(url))
+    cards = doc.find_class("showtimeblock")
+    if not cards:
+        raise ValueError("Unrecognized CinemaClock schedule")
+    for card in cards:
+        title = value(card, ".//h3")
+        for screenings in card.xpath('.//*[@data-earliest-date][.//h4[contains(.,"Hollywood Theatre Portland")]]'):
+            anchor = datetime.strptime(screenings.get("data-earliest-date"), "%Y%m%d")
+            for label in screenings.find_class("timesdate"):
+                start = parse(label.text_content(), default=anchor)
+                if start < anchor:
+                    start = start.replace(year=anchor.year + 1)
+                for stamp in label.getparent().getnext().xpath(".//@data-time"):
+                    time = datetime.strptime(stamp.zfill(4), "%H%M").strftime("%H:%M")
+                    yield (title, start.date(), time, HOLLYWOOD_SHOWTIMES, "",
+                           "", start.date(), "Film")
+
+
+def film_key(title):
+    title = re.sub(r"\s+in\s+\d+mm\b|\s*\(digital\)", "", title.casefold())
+    title = re.sub(r"\bthree\b", "3", title)
+    return re.sub(r"[^a-z0-9]", "", title)
+
+
+def hollywood_rows(url):
+    # The theater blocks automated access to its own schedule. Its public DoPDX
+    # calendar links to the official film pages and includes special screenings.
+    visited = set()
+    events = []
+    while url:
+        if url in visited or urlsplit(url).hostname != "dopdx.com":
+            raise ValueError("Unexpected Hollywood calendar pagination")
+        visited.add(url)
+        doc = html.fromstring(fetch(url))
+        cards = doc.xpath('//*[@data-card-kind="event"]')
+        if not cards:
+            raise ValueError("Unrecognized Hollywood calendar")
+        for card in cards:
+            events.append((card, url))
+        next_page = doc.xpath('//nav[@aria-label="Venue event pagination"]/a[normalize-space()="Next"]/@href')
+        url = urljoin(url, next_page[0]) if next_page else None
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        batches = list(pool.map(lambda item: hollywood_event(*item), events))
+    primary = [row for batch in batches for row in batch]
+    covered = {(film_key(row[0]), row[1]) for row in primary}
+    yield from primary
+    for row in cinema_clock_rows():
+        if (film_key(row[0]), row[1]) not in covered:
+            yield row
+
+
 def rows(venue, today):
     url = SITES[venue]
+    if venue == "hollywood-theatre":
+        yield from hollywood_rows(url)
+        return
+    if venue == "laurelhurst-theater":
+        yield from laurelhurst_rows(url)
+        return
+    if venue == "clinton-street-theater":
+        yield from clinton_rows(url, today)
+        return
     if venue == "pam-exhibitions":
         yield from museum_exhibitions(url)
         yield from museum_exhibitions(urljoin(url, "/upcoming-exhibitions/"))
@@ -316,6 +458,8 @@ def collect(venue, today):
         key = etix[1] if etix else urlsplit(url).path.rstrip("/")
         if venue in ("pam-events", "newmark-theatre", "turn-turn-turn"):
             key += "|" + time
+        if venue in CINEMA_VENUES:
+            key = film_key(artist) + "|" + time
         uid = "auto-" + hashlib.sha256(f"{venue}|{key}|{date}".encode()).hexdigest()[:24]
         if uid not in result or time:
             result[uid] = dict(id=uid, artist=artist,date=date.isoformat(),time=time,venueId="portland-art-museum" if venue.startswith("pam-") else venue,ticketUrl=url,source=venue)
