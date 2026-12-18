@@ -4018,7 +4018,7 @@
   },
   {
     "id": "auto-318cb45426affbdc5060d855",
-    "artist": "Music Theory and Keyboard Skills for Electronic Musicians (Copy)",
+    "artist": "Music Theory and Keyboard Skills for Electronic Musicians",
     "date": "2027-01-09",
     "time": "13:30",
     "venueId": "synth-library-portland",
@@ -5628,7 +5628,7 @@
   },
   {
     "id": "auto-7aad59af35fa27088ed1e4c1",
-    "artist": "Generación Suicida",
+    "artist": "Generacion Suicida",
     "date": "2027-02-13",
     "time": "21:00",
     "venueId": "polaris-hall",
@@ -7489,15 +7489,6 @@
     "source": "wonder-ballroom"
   },
   {
-    "id": "auto-86ea2d5e06b7f1b4fec72ff4",
-    "artist": "Matthew Logan Vasquez",
-    "date": "2027-04-09",
-    "time": "",
-    "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/89139963/matthew-logan-vasquez-portland-mississippi-studios",
-    "source": "mississippi-studios"
-  },
-  {
     "id": "auto-00344c5e19a2060ccac58466",
     "artist": "moe.",
     "date": "2027-04-09",
@@ -7663,6 +7654,15 @@
     "time": "13:00",
     "venueId": "polaris-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/71453109",
+    "source": "polaris-hall"
+  },
+  {
+    "id": "auto-b57f51765a0c3ed99d867e8c",
+    "artist": "WAAX",
+    "date": "2027-04-17",
+    "time": "20:00",
+    "venueId": "polaris-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/32363175",
     "source": "polaris-hall"
   },
   {
