@@ -82,3 +82,16 @@
 
 button,input,select,textarea{border-radius:0}
 @supports (color:color(display-p3 0.48 0 0.95)){:root{--accent:color(display-p3 0.48 0 0.95)}}
+
+/* Calendar navigation */
+.headerline nav { align-items: center; gap: 8px; }
+.headerline nav a { padding: 9px 11px; line-height: 1.3; }
+.headerline nav a[data-calendar] { border: 1px solid transparent; font-weight: 800; color: var(--control); }
+.headerline nav a[data-calendar]:hover { border-color: var(--control); }
+.headerline nav a[aria-current="page"] { background: var(--control); color: var(--control-text); }
+.headerline nav a[aria-current="page"]:hover { background: var(--control-hover); color: var(--control-text); }
+@media (max-width: 720px) {
+  .headerline { flex-wrap: wrap; gap: 10px; padding-block: 12px; }
+  .headerline nav { gap: 4px; width: 100%; }
+  .headerline nav a { padding: 9px 10px; }
+}

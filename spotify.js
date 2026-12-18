@@ -33,7 +33,7 @@
     const today = portlandToday(), end = new Date(today);
     end.setDate(end.getDate()+89);
     const first = isoDate(today), last = isoDate(end);
-    const matches = linked ? shows.filter(s => s.date>=first && s.date<=last && matchTitle(s.artist,names))
+    const matches = linked ? shows.filter(s => !isMovieListing(s) && s.date>=first && s.date<=last && matchTitle(s.artist,names))
       .sort((a,b)=>a.date.localeCompare(b.date)||a.time.localeCompare(b.time)) : [];
     const summary = linked
       ? (matches.length ? 'Next 90 days · Portland' : 'No matches in the next 90 days at the venues on this calendar.')
