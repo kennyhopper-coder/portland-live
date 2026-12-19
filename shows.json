@@ -441,77 +441,6 @@
     "source": "holocene"
   },
   {
-    "id": "auto-8cc2f4d07b3d8520d67efe5e",
-    "artist": "THAT’S CAMP! The Holiday Disrespectacular",
-    "date": "2026-12-18",
-    "time": "19:00",
-    "venueId": "clinton-street-theater",
-    "ticketUrl": "https://cstpdx.com/event/thats-camp-the-holiday-disrespectacular/",
-    "source": "clinton-street-theater",
-    "kind": "Event"
-  },
-  {
-    "id": "auto-9f151ebb51d3d2c79ccc37dd",
-    "artist": "DUNE: PART 3 in 70mm",
-    "date": "2026-12-18",
-    "time": "14:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://dopdx.com/events/2026/12/18/dune-part-3-in-70mm-click-for-showtimes-tickets",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-8cbd9c6b4e3ad99ce5861ee8",
-    "artist": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-18",
-    "time": "15:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-aff991a2e2465a20f664f11a",
-    "artist": "DUNE: PART 3 in 70mm",
-    "date": "2026-12-18",
-    "time": "18:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://dopdx.com/events/2026/12/18/dune-part-3-in-70mm-click-for-showtimes-tickets",
-    "source": "hollywood-theatre",
-    "kind": "Film",
-    "summary": "Sold out"
-  },
-  {
-    "id": "auto-4fe723924387b61d7ae1ee78",
-    "artist": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-18",
-    "time": "19:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-44c3c0c279951b5b2d051d3a",
-    "artist": "Hell Night",
-    "date": "2026-12-18",
-    "time": "19:30",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-081916c71657223f09f82d97",
-    "artist": "DUNE: PART 3 in 70mm",
-    "date": "2026-12-18",
-    "time": "21:40",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://dopdx.com/events/2026/12/18/dune-part-3-in-70mm-click-for-showtimes-tickets",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
     "id": "auto-0306e4212f3a9959f6631717",
     "artist": "SATISFACTION (EDM Throwbacks Party)",
     "date": "2026-12-18",
@@ -519,175 +448,6 @@
     "venueId": "holocene",
     "ticketUrl": "https://www.etix.com/ticket/p/45205401/satisfaction-edm-throwbacks-party-21-portland-holocene?partner_id=100",
     "source": "holocene"
-  },
-  {
-    "id": "auto-cc27eb118ef4ea2d621e99e0",
-    "artist": "Dune: Part Three",
-    "date": "2026-12-18",
-    "time": "15:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046949000020",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-37f625faf8168086c5be398a",
-    "artist": "Wildwood",
-    "date": "2026-12-18",
-    "time": "15:15",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047091000018",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-0170a46d45d42a19217ce3c2",
-    "artist": "The Further Mis-Adventures Of Cliff Booth",
-    "date": "2026-12-18",
-    "time": "15:30",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046947000019",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-c5070146263664e53f44d0e5",
-    "artist": "Behemoth!",
-    "date": "2026-12-18",
-    "time": "15:45",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047088000021",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-475959de559b3a70a0618c7c",
-    "artist": "Wildwood",
-    "date": "2026-12-18",
-    "time": "18:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047092000018",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-a3ed3e5f6ebbb8db84f508b1",
-    "artist": "Dune: Part Three",
-    "date": "2026-12-18",
-    "time": "18:15",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046950000020",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-4e843d6aa6501908a9d65f23",
-    "artist": "The Further Mis-Adventures Of Cliff Booth",
-    "date": "2026-12-18",
-    "time": "18:45",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046948000019",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-b62de6d7bac5478d71cc0875",
-    "artist": "Elsinore",
-    "date": "2026-12-18",
-    "time": "19:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047089000021",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-b5535cc2f0cee4e138451d41",
-    "artist": "The Further Mis-Adventures Of Cliff Booth",
-    "date": "2026-12-18",
-    "time": "21:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047093000018",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-c2c23e95f24085f793be064d",
-    "artist": "Dune: Part Three",
-    "date": "2026-12-18",
-    "time": "21:25",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046954000020",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-9121908a642a2f799110488f",
-    "artist": "Behemoth!",
-    "date": "2026-12-18",
-    "time": "21:35",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047090000021",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-8b7556185b92d6661c5be761",
-    "artist": "Elsinore",
-    "date": "2026-12-18",
-    "time": "21:45",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047087000019",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-50caaee7ec68b835a3a88a93",
-    "artist": "Nasalrod (7-Inch Release)",
-    "date": "2026-12-18",
-    "time": "20:00",
-    "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/82138674/nasalrod-7inch-release-portland-mississippi-studios",
-    "source": "mississippi-studios"
-  },
-  {
-    "id": "auto-e4a4c675cb421ce5ce418701",
-    "artist": "Pee-wee’s Playhouse Christmas Special: A Queer Celebration w/ Drag Show! VIOLET HEX PRESENTS",
-    "date": "2026-12-18",
-    "time": "19:30",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/pee-wees-playhouse-christmas-special-a-queer-celebration-w-drag-show-violet-hex-presents-3/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
-    "id": "auto-56abb6ee4a0582a9ddb9b1ee",
-    "artist": "Mohanad Elshieky: Green Books",
-    "date": "2026-12-18",
-    "time": "20:00",
-    "venueId": "revolution-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/57958333/mohanad-elshiekygreen-books-portland-revolution-hall",
-    "source": "revolution-hall"
-  },
-  {
-    "id": "auto-73030d6e3c0a73e22812c095",
-    "artist": "New Member Orientation",
-    "date": "2026-12-18",
-    "time": "18:00",
-    "venueId": "synth-library-portland",
-    "ticketUrl": "https://www.synthlibraryportland.org/events/new-member-orientation-november20-6ls3g",
-    "source": "synth-library-portland",
-    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
-    "summary": "In this brief in-person gathering you can learn about our organization, how to begin checking out gear from our lending program, and how to access all our member resources including weekly drop-in hours, studio…"
-  },
-  {
-    "id": "auto-a1b75080594f85b5f868044d",
-    "artist": "Icecaps + Afraid Of Women + All This At Hometown Prices + Billy Cracraft",
-    "date": "2026-12-18",
-    "time": "20:00",
-    "venueId": "turn-turn-turn",
-    "ticketUrl": "https://app.opendate.io/e/icecaps-afraid-of-women-all-this-at-hometown-prices-billy-cracraft-december-18-2026-820218",
-    "source": "turn-turn-turn"
   },
   {
     "id": "auto-06de1616a93bebdb32422c94",
@@ -2756,6 +2516,16 @@
     "kind": "Film"
   },
   {
+    "id": "auto-727b8716bd6148e7b83ee38c",
+    "artist": "The Debut",
+    "date": "2026-12-28",
+    "time": "17:00",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
     "id": "auto-206b1347c64437b03834dcbf",
     "artist": "DUNE: PART 3 in 70mm",
     "date": "2026-12-28",
@@ -2772,6 +2542,16 @@
     "time": "19:00",
     "venueId": "hollywood-theatre",
     "ticketUrl": "https://dopdx.com/events/2026/12/28/werwulf-in-35mm-click-for-showtimes-tickets",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-2a28503bee0f4837d4a8de40",
+    "artist": "The Debut",
+    "date": "2026-12-28",
+    "time": "19:30",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
     "source": "hollywood-theatre",
     "kind": "Film"
   },
@@ -4023,6 +3803,15 @@
     "location": "PAM CUT’s Tomorrow Theater"
   },
   {
+    "id": "auto-a1688e13a38f5b30fe600891",
+    "artist": "Soft Cheese + Frog Lake + Harrison Rapp",
+    "date": "2027-01-14",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/soft-cheese-frog-lake-harrison-rapp-january-14-2027-821608",
+    "source": "turn-turn-turn"
+  },
+  {
     "id": "auto-2add5d70b3182d42e3af09a6",
     "artist": "40 Years of Fuckin’ Up",
     "date": "2027-01-15",
@@ -4750,7 +4539,7 @@
     "id": "auto-a98f7c4ec96838231160c3cd",
     "artist": "Death Valley Girls",
     "date": "2027-01-28",
-    "time": "",
+    "time": "20:00",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/75518166/death-valley-girls-portland-mississippi-studios",
     "source": "mississippi-studios"
@@ -4812,6 +4601,15 @@
     "source": "pam-events",
     "kind": "Screening or experience",
     "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
+    "id": "auto-8f6b07a023b04b769eb5059b",
+    "artist": "Willamette Week's Funniest Five",
+    "date": "2027-01-29",
+    "time": "19:00",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/68958539/willamette-weeks-funniest-five-portland-revolution-hall",
+    "source": "revolution-hall"
   },
   {
     "id": "auto-facb24d002c970a873ca5b12",
@@ -5642,6 +5440,15 @@
     "location": "Portland Art Museum, Mark Building"
   },
   {
+    "id": "auto-1a9946dcab2d83c829b8fc3b",
+    "artist": "THE BOUNCING SOULS 'Born To Be Tour' with The Suicide Machines",
+    "date": "2027-02-19",
+    "time": "19:00",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/65714859/the-bouncing-souls-born-to-be-tourwith-the-suicide-machines-portland-revolution-hall",
+    "source": "revolution-hall"
+  },
+  {
     "id": "auto-99e24408359849e58a4ffa9c",
     "artist": "THE MOVEMENT TOUR: WINTER 2027",
     "date": "2027-02-19",
@@ -5955,6 +5762,24 @@
     "source": "polaris-hall"
   },
   {
+    "id": "auto-674a490a6f8180658572a970",
+    "artist": "2027 HUMP! Film Festival – Spring Season",
+    "date": "2027-02-26",
+    "time": "18:30",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/68907406/2027-humpfilm-festival-spring-season-portland-revolution-hall",
+    "source": "revolution-hall"
+  },
+  {
+    "id": "auto-b8e1b19545e69b47eb6918ee",
+    "artist": "2027 HUMP! Film Festival – Spring Season",
+    "date": "2027-02-26",
+    "time": "21:00",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/53236695/2027-humpfilm-festival-spring-season-portland-revolution-hall",
+    "source": "revolution-hall"
+  },
+  {
     "id": "auto-85e43da583157a67dc7116a7",
     "artist": "The Rocky Horror Picture Show with Thom Hilton",
     "date": "2027-02-27",
@@ -6008,6 +5833,24 @@
     "venueId": "polaris-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/72747116",
     "source": "polaris-hall"
+  },
+  {
+    "id": "auto-dd4c6515facf92daa1d36c82",
+    "artist": "2027 HUMP! Film Festival – Spring Season",
+    "date": "2027-02-27",
+    "time": "18:30",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/47947362/2027-humpfilm-festival-spring-season-portland-revolution-hall",
+    "source": "revolution-hall"
+  },
+  {
+    "id": "auto-bd38fd9f38b5a90e7b3678c2",
+    "artist": "2027 HUMP! Film Festival – Spring Season",
+    "date": "2027-02-27",
+    "time": "21:00",
+    "venueId": "revolution-hall",
+    "ticketUrl": "https://www.etix.com/ticket/p/78894440/2027-humpfilm-festival-spring-season-portland-revolution-hall",
+    "source": "revolution-hall"
   },
   {
     "id": "auto-c0af0f1bcb9adcede9588a9c",
