@@ -450,126 +450,6 @@
     "source": "holocene"
   },
   {
-    "id": "auto-06de1616a93bebdb32422c94",
-    "artist": "Psychotronic After School Christmas Special",
-    "date": "2026-12-19",
-    "time": "13:00",
-    "venueId": "clinton-street-theater",
-    "ticketUrl": "https://cstpdx.com/event/psychotronic-after-school-christmas-special-3/",
-    "source": "clinton-street-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-a2551b2827729ce7cdd3de5c",
-    "artist": "Sean Jordan: Holiday Variety Show",
-    "date": "2026-12-19",
-    "time": "19:00",
-    "venueId": "clinton-street-theater",
-    "ticketUrl": "https://cstpdx.com/event/sean-jordan-holiday-variety-show/",
-    "source": "clinton-street-theater",
-    "kind": "Event"
-  },
-  {
-    "id": "auto-2d4a80ef10523230999a8737",
-    "artist": "The Rocky Horror Picture Show with the Clinton Street Cabaret",
-    "date": "2026-12-19",
-    "time": "22:30",
-    "venueId": "clinton-street-theater",
-    "ticketUrl": "https://cstpdx.com/event/the-rocky-horror-picture-show-with-the-clinton-street-cabaret-107/",
-    "source": "clinton-street-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-83d2bf663b6d4a707b2c6894",
-    "artist": "DUNE: PART 3 in 70mm",
-    "date": "2026-12-19",
-    "time": "14:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://dopdx.com/events/2026/12/19/dune-part-3-in-70mm-click-for-showtimes-tickets",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-332e9ca1c3f9c6adc6ce7204",
-    "artist": "First Blood",
-    "date": "2026-12-19",
-    "time": "14:45",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-d010d48e7e5ed1cdcbf8c02c",
-    "artist": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-19",
-    "time": "15:15",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-a745d548f986030affb9d19f",
-    "artist": "First Blood",
-    "date": "2026-12-19",
-    "time": "17:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-b6885bd8a3d5d463af7e345e",
-    "artist": "DUNE: PART 3 in 70mm",
-    "date": "2026-12-19",
-    "time": "18:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://dopdx.com/events/2026/12/19/dune-part-3-in-70mm-click-for-showtimes-tickets",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-af9f4f08af41ef81f36dd840",
-    "artist": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-19",
-    "time": "18:30",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-b30c3e6c39c575966fd3b4a6",
-    "artist": "First Blood",
-    "date": "2026-12-19",
-    "time": "19:30",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-5246b8ed86a1dd6c3f625659",
-    "artist": "Intruder",
-    "date": "2026-12-19",
-    "time": "21:30",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-5032d287e79f215f14c1f92a",
-    "artist": "DUNE: PART 3 in 70mm",
-    "date": "2026-12-19",
-    "time": "21:40",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://dopdx.com/events/2026/12/19/dune-part-3-in-70mm-click-for-showtimes-tickets",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
     "id": "auto-a907a24fc9e9aeffe3d4b215",
     "artist": "Laffy Taffy: Nice and Naughty Edition",
     "date": "2026-12-19",
@@ -577,184 +457,6 @@
     "venueId": "holocene",
     "ticketUrl": "https://www.etix.com/ticket/p/86956224/laffy-taffy-nice-and-naughty-edition-21-portland-holocene?partner_id=100",
     "source": "holocene"
-  },
-  {
-    "id": "auto-c2b94f858fe3cdc6ef9c49ad",
-    "artist": "Dune: Part Three",
-    "date": "2026-12-19",
-    "time": "11:45",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046967000020",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-b775561e3d9cfe1928f6f8d2",
-    "artist": "Wildwood",
-    "date": "2026-12-19",
-    "time": "12:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047136000018",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-69f72cb95d1c7560bcb98bab",
-    "artist": "The Further Mis-Adventures Of Cliff Booth",
-    "date": "2026-12-19",
-    "time": "12:15",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046968000019",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-4a293f451befb9e0f44b8b33",
-    "artist": "Elsinore",
-    "date": "2026-12-19",
-    "time": "12:30",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047137000021",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-24bce59e0116a02231d5d1c1",
-    "artist": "Dune: Part Three",
-    "date": "2026-12-19",
-    "time": "15:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046957000020",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-9309ae9afb112f038205c4dc",
-    "artist": "Wildwood",
-    "date": "2026-12-19",
-    "time": "15:15",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047098000018",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-34649ac807ba3258228a15e5",
-    "artist": "The Further Mis-Adventures Of Cliff Booth",
-    "date": "2026-12-19",
-    "time": "15:30",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046955000019",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-85997129021d6b57b3ad39c9",
-    "artist": "Behemoth!",
-    "date": "2026-12-19",
-    "time": "15:45",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047094000021",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-69da700ba55f64aff61d2f99",
-    "artist": "Wildwood",
-    "date": "2026-12-19",
-    "time": "18:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047099000018",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-4abd2fd2c52626fce7aab552",
-    "artist": "Dune: Part Three",
-    "date": "2026-12-19",
-    "time": "18:15",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046958000020",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-50701442a00a53ede7e91c6c",
-    "artist": "The Further Mis-Adventures Of Cliff Booth",
-    "date": "2026-12-19",
-    "time": "18:45",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046956000019",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-3344db5d99547a3410d0ab76",
-    "artist": "Elsinore",
-    "date": "2026-12-19",
-    "time": "19:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047095000021",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-630f5bbfc293958cd2c9da5f",
-    "artist": "The Further Mis-Adventures Of Cliff Booth",
-    "date": "2026-12-19",
-    "time": "21:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047100000018",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-eebb6867f645deeac57718e6",
-    "artist": "Dune: Part Three",
-    "date": "2026-12-19",
-    "time": "21:25",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046960000020",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-f0f396b0e62aca26a8c0a77c",
-    "artist": "Behemoth!",
-    "date": "2026-12-19",
-    "time": "21:35",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047097000021",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-d3ea077fa5acbcf40f6d9f04",
-    "artist": "Elsinore",
-    "date": "2026-12-19",
-    "time": "21:45",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047096000019",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-787e36af19ee66c678aa16c2",
-    "artist": "A Holiday Spectacular with Mitch & His Merry Melody Makers",
-    "date": "2026-12-19",
-    "time": "20:30",
-    "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/59949944/a-holiday-spectacular-with-mitch-his-merry-melody-makers-portland-mississippi-studios",
-    "source": "mississippi-studios"
-  },
-  {
-    "id": "auto-bbc16d29820249ba6c422580",
-    "artist": "Grass with Class featuring Band of Comerados",
-    "date": "2026-12-19",
-    "time": "20:00",
-    "venueId": "polaris-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/49320816",
-    "source": "polaris-hall"
   },
   {
     "id": "auto-4771ad699950dce644a49212",
@@ -766,57 +468,6 @@
     "source": "pam-exhibitions",
     "endDate": "2027-06-20",
     "kind": "Exhibition"
-  },
-  {
-    "id": "auto-c517e3b802365737b95603d6",
-    "artist": "Son of the White Mare (1981) x Perfume for the Eyes",
-    "date": "2026-12-19",
-    "time": "14:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/son-of-the-white-mare-1981-x-perfume-for-the-eyes/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "Portland Art Museum"
-  },
-  {
-    "id": "auto-359ddbec5e5e2567cad79d4b",
-    "artist": "Home Alone: CineWhimsy // Presented by Gosh Darn Delightful, LLC",
-    "date": "2026-12-19",
-    "time": "18:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/home-alone-cinewhimsy-presented-by-gosh-darn-delightful-llc-2/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
-    "id": "auto-f274aa35dff0c5c670aeca2e",
-    "artist": "SOLD OUT: Snow Bar Chorale",
-    "date": "2026-12-19",
-    "time": "19:30",
-    "venueId": "revolution-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/57263739/sold-outsnow-bar-chorale-portland-revolution-hall",
-    "source": "revolution-hall"
-  },
-  {
-    "id": "auto-db28510d8c3dfeb5b59bd87c",
-    "artist": "Build a MOD2 Reprogrammable Sample/Drum Module",
-    "date": "2026-12-19",
-    "time": "13:30",
-    "venueId": "synth-library-portland",
-    "ticketUrl": "https://www.synthlibraryportland.org/events/build-a-mod2-reprogrammable-sample-drum-module",
-    "source": "synth-library-portland",
-    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
-    "summary": "Join us to build HAGIWO's MOD2, a flexible reprogrammable DIY Eurorack Module. This compact 8hp open-source module is able to flexibly swap between several premade firmwares including a sample player, individual…"
-  },
-  {
-    "id": "auto-9fae433424955302d35c4079",
-    "artist": "Buddy Wynkoop + The Neon Prairie Dogs + Black Shelton",
-    "date": "2026-12-19",
-    "time": "20:00",
-    "venueId": "turn-turn-turn",
-    "ticketUrl": "https://app.opendate.io/e/buddy-wynkoop-the-neon-prairie-dogs-black-shelton-december-19-2026-814224",
-    "source": "turn-turn-turn"
   },
   {
     "id": "auto-db81853d96af9d34720f3343",
@@ -2665,6 +2316,16 @@
     "kind": "Film"
   },
   {
+    "id": "auto-57fda08a5a55c63eeb0932ef",
+    "artist": "The Debut",
+    "date": "2026-12-29",
+    "time": "17:00",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
     "id": "auto-566fd6f65f1807ee289b2e73",
     "artist": "DUNE: PART 3 in 70mm",
     "date": "2026-12-29",
@@ -2681,6 +2342,16 @@
     "time": "19:00",
     "venueId": "hollywood-theatre",
     "ticketUrl": "https://dopdx.com/events/2026/12/29/werwulf-in-35mm-click-for-showtimes-tickets",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-33c746d42c9add47234023b4",
+    "artist": "The Debut",
+    "date": "2026-12-29",
+    "time": "19:30",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
     "source": "hollywood-theatre",
     "kind": "Film"
   },
@@ -4567,7 +4238,7 @@
     "id": "auto-3f25de29370318543a3ef695",
     "artist": "Port Velvet",
     "date": "2027-01-29",
-    "time": "",
+    "time": "20:00",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/59021946/port-velvet-portland-mississippi-studios",
     "source": "mississippi-studios"
@@ -8144,5 +7815,15 @@
     "venueId": "crystal-ballroom",
     "ticketUrl": "https://www.crystalballroompdx.com/events/280351-the-27th-annual-portland-erotic-ball/",
     "source": "crystal-ballroom"
+  },
+  {
+    "id": "auto-803ae644b31f2b2617ebce9f",
+    "artist": "Rex: A Dinosaur’s Story",
+    "date": "2027-12-21",
+    "time": "19:00",
+    "venueId": "clinton-street-theater",
+    "ticketUrl": "https://cstpdx.com/event/rex-a-dinosaurs-story-2/",
+    "source": "clinton-street-theater",
+    "kind": "Film"
   }
 ]
