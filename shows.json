@@ -470,105 +470,6 @@
     "kind": "Exhibition"
   },
   {
-    "id": "auto-db81853d96af9d34720f3343",
-    "artist": "Rex: A Dinosaur’s Story",
-    "date": "2026-12-20",
-    "time": "15:00",
-    "venueId": "clinton-street-theater",
-    "ticketUrl": "https://cstpdx.com/event/rex-a-dinosaurs-story/",
-    "source": "clinton-street-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-d677ce78f71361ba29795671",
-    "artist": "The Big Lebowski",
-    "date": "2026-12-20",
-    "time": "19:00",
-    "venueId": "clinton-street-theater",
-    "ticketUrl": "https://cstpdx.com/event/the-big-lebowski-30/",
-    "source": "clinton-street-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-3abf888e4d272d64fc96672e",
-    "artist": "Crystal Ballroom History & Art Tour",
-    "date": "2026-12-20",
-    "time": "10:00",
-    "venueId": "crystal-ballroom",
-    "ticketUrl": "https://www.crystalballroompdx.com/events/280857-crystal-ballroom-history-art-tour/",
-    "source": "crystal-ballroom"
-  },
-  {
-    "id": "auto-6fe72e10ffa820000f4de125",
-    "artist": "DUNE: PART 3 in 70mm",
-    "date": "2026-12-20",
-    "time": "14:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://dopdx.com/events/2026/12/20/dune-part-3-in-70mm-click-for-showtimes-tickets",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-8f515c801fbf65a2aba2a864",
-    "artist": "It's a Wonderful Life",
-    "date": "2026-12-20",
-    "time": "15:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-cff0a07b9679125ffaefc9de",
-    "artist": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-20",
-    "time": "15:30",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-3a8c56d9f1ab80dfd4263c49",
-    "artist": "DUNE: PART 3 in 70mm",
-    "date": "2026-12-20",
-    "time": "18:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://dopdx.com/events/2026/12/20/dune-part-3-in-70mm-click-for-showtimes-tickets",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-c66c4aee7d77d461330b4e38",
-    "artist": "It's a Wonderful Life",
-    "date": "2026-12-20",
-    "time": "18:30",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-f8d3d837c89cfb20ee97b2be",
-    "artist": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-20",
-    "time": "19:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-fc5a7118e96951bcaf385062",
-    "artist": "Intruder",
-    "date": "2026-12-20",
-    "time": "21:30",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
     "id": "auto-c140453387a03040bec5d989",
     "artist": "Gothmas: Constant Debauchery (Depeche Mode), Kiss Me Kiss Me Kiss Me (The Cure), Precious Machinery (Siouxsie and the Banshees)",
     "date": "2026-12-20",
@@ -576,188 +477,6 @@
     "venueId": "holocene",
     "ticketUrl": "https://www.etix.com/ticket/p/45458927/gothmas-constant-debauchery-depeche-mode-kiss-me-kiss-me-kiss-me-the-cure-precious-machinery-siouxsie-and-the-banshees-portland-holocene?partner_id=100",
     "source": "holocene"
-  },
-  {
-    "id": "auto-c3ddcb3c0bf4725174df3781",
-    "artist": "Dune: Part Three",
-    "date": "2026-12-20",
-    "time": "11:45",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046971000020",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-16a987db8908b4d7d21978df",
-    "artist": "Wildwood",
-    "date": "2026-12-20",
-    "time": "12:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047139000018",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-9db2aad81842b382f92829b9",
-    "artist": "The Further Mis-Adventures Of Cliff Booth",
-    "date": "2026-12-20",
-    "time": "12:15",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046972000019",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-6a318186bee502594684bf12",
-    "artist": "Elsinore",
-    "date": "2026-12-20",
-    "time": "12:30",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047138000021",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-cc3fdbaff7e309e99b310b6b",
-    "artist": "Dune: Part Three",
-    "date": "2026-12-20",
-    "time": "15:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046963000020",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-be0035b508f28d732b22e427",
-    "artist": "Wildwood",
-    "date": "2026-12-20",
-    "time": "15:15",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047105000018",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-586681fecf241ffcb6d9f1f6",
-    "artist": "The Further Mis-Adventures Of Cliff Booth",
-    "date": "2026-12-20",
-    "time": "15:30",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046961000019",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-62bac5bd61963fe7be6bad73",
-    "artist": "Behemoth!",
-    "date": "2026-12-20",
-    "time": "15:45",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047101000021",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-8c68599c6e0be7555729153a",
-    "artist": "Wildwood",
-    "date": "2026-12-20",
-    "time": "18:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047106000018",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-5e36d26cdb1c183d4709768e",
-    "artist": "Dune: Part Three",
-    "date": "2026-12-20",
-    "time": "18:15",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046964000020",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-0c25dd12ff566a3658276a86",
-    "artist": "The Further Mis-Adventures Of Cliff Booth",
-    "date": "2026-12-20",
-    "time": "18:45",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046962000019",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-bf9bc66938a80e8ec917cd27",
-    "artist": "Elsinore",
-    "date": "2026-12-20",
-    "time": "19:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047102000021",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-8f87e85f2440b38b627029ca",
-    "artist": "The Shivas",
-    "date": "2026-12-20",
-    "time": "20:00",
-    "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/91055154/the-shivas-portland-mississippi-studios",
-    "source": "mississippi-studios"
-  },
-  {
-    "id": "auto-96cd5e594361019bdd33f653",
-    "artist": "White Christmas Sing-A-Long (1954) x ScreenPLAY!",
-    "date": "2026-12-20",
-    "time": "14:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/white-christmas-sing-a-long-1954/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "Portland Art Museum"
-  },
-  {
-    "id": "auto-d6b59e341f652d95a9befd73",
-    "artist": "Little Women (2019) Crafternoon x Ritual Dyes",
-    "date": "2026-12-20",
-    "time": "15:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/little-women-2019-crafternoon-x-ritual-dyes/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
-    "id": "auto-c121adc9a917cce5cec4ebdb",
-    "artist": "The Haunted Season – A Multimedia Remix of Ghostly Holiday Traditions",
-    "date": "2026-12-20",
-    "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/the-haunted-season-a-multimedia-remix-of-ghostly-holiday-traditions/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
-    "id": "auto-b4aec8b7b78e75a1134200e3",
-    "artist": "Intro to Synthesis",
-    "date": "2026-12-20",
-    "time": "13:30",
-    "venueId": "synth-library-portland",
-    "ticketUrl": "https://www.synthlibraryportland.org/events/intro-to-modular-synthesis-december20th",
-    "source": "synth-library-portland",
-    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
-    "summary": "Learn the fundamentals of synthesis (focusing on hardware modular) in this beginner workshop, with no prior knowledge necessary. Hands-on instruction puts concepts into practice. Open to all. Great for total…"
-  },
-  {
-    "id": "auto-d0cc83da7320a09780c54307",
-    "artist": "Junkface + Happy Sad Face (LA) + Sweet Treats",
-    "date": "2026-12-20",
-    "time": "20:00",
-    "venueId": "turn-turn-turn",
-    "ticketUrl": "https://app.opendate.io/e/junkface-happy-sad-face-la-sweet-treats-december-20-2026-816331",
-    "source": "turn-turn-turn"
   },
   {
     "id": "auto-79289408562a27ddd4d78a30",
@@ -2465,6 +2184,16 @@
     "kind": "Film"
   },
   {
+    "id": "auto-e22fb61d16f10d9acb1f1be7",
+    "artist": "The Debut",
+    "date": "2026-12-30",
+    "time": "17:00",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
     "id": "auto-06781ec2b945c35831429152",
     "artist": "DUNE: PART 3 in 70mm",
     "date": "2026-12-30",
@@ -2481,6 +2210,16 @@
     "time": "19:00",
     "venueId": "hollywood-theatre",
     "ticketUrl": "https://dopdx.com/events/2026/12/30/werwulf-in-35mm-click-for-showtimes-tickets",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-733c002a69359a13da0f4395",
+    "artist": "The Debut",
+    "date": "2026-12-30",
+    "time": "19:30",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
     "source": "hollywood-theatre",
     "kind": "Film"
   },
@@ -2956,6 +2695,17 @@
     "summary": "Have you wanted to get more involved with the library but didn’t know where to start? This in-person onboarding seminar will get you up to speed about the many types of work that helps run and grow our organization.…"
   },
   {
+    "id": "auto-bc4896cc85eb62ddf879b5dc",
+    "artist": "Electronic Music Meetup for People in Recovery",
+    "date": "2027-01-02",
+    "time": "18:00",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/electronicmusicmeetupforpeopleinrecovery-jan2-27",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, Oregon, 97232, United States",
+    "summary": "All people in recovery are welcome to join us at Synth Library Portland for a monthly event series designed to foster connection, creativity, collaboration, and community among local artists."
+  },
+  {
     "id": "auto-c500f88f74af630e28b5b47c",
     "artist": "Crystal Ballroom History & Art Tour",
     "date": "2027-01-03",
@@ -3066,6 +2816,17 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-f4363e4d3d4151815db76949",
+    "artist": "Big Challenges: Synth Library Portland Keyboard Ensemble",
+    "date": "2027-01-05",
+    "time": "18:00",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/big-challenges-synth-library-portland-keyboard-ensemble-dec15-x38z2",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
+    "summary": "Big Challenges is a new keyboard ensemble for members of Synth Library Portland"
+  },
+  {
     "id": "auto-e82410c937e201de31bc2f4d",
     "artist": "Join or Die: A Screening and Conversation About Democratic Participation",
     "date": "2027-01-06",
@@ -3131,6 +2892,17 @@
     "source": "pam-events",
     "kind": "Screening or experience",
     "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
+    "id": "auto-fc857f7aeb77e8a5fac4ad38",
+    "artist": "Member Drop-In Hours",
+    "date": "2027-01-07",
+    "time": "16:00",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/memberdrop-inhours-jan7-27",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
+    "summary": "Drop-in hours for members of any tier to drop by the library every Thursday 4-8:30pm, no RSVP needed!"
   },
   {
     "id": "auto-8daa545063a476ed2eb8906b",
@@ -3210,11 +2982,11 @@
   },
   {
     "id": "auto-7df1b92f86e58db284fcd0c0",
-    "artist": "Lil' Lilith Fair",
+    "artist": "SOLD OUT: Lil' Lilith Fair",
     "date": "2027-01-09",
     "time": "20:00",
     "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/69296420/lillilith-fair-portland-mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/69296420/sold-outlillilith-fair-portland-mississippi-studios",
     "source": "mississippi-studios"
   },
   {
@@ -3360,6 +3132,17 @@
     "location": "PAM CUT’s Tomorrow Theater"
   },
   {
+    "id": "auto-d58d54c5a5d33fc5ba99d6c5",
+    "artist": "Portland Synth Improvisers Collective (PSiC) Meetup & Jam",
+    "date": "2027-01-10",
+    "time": "15:00",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/portland-synth-improvisers-collective-psic-meetup-jam-sept-13-n3ads-fwgy2",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
+    "summary": "A Wonderful group jam! Bring your own instruments and play electronic music with fellow community members."
+  },
+  {
     "id": "auto-9d9391347a3b2577313346fe",
     "artist": "Darkness (1993)",
     "date": "2027-01-11",
@@ -3414,6 +3197,17 @@
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/79948629/local-love-letter-32unspeakable-carnage-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-0a09c461e744f683868168ef",
+    "artist": "Synth DIY Meetup",
+    "date": "2027-01-13",
+    "time": "17:30",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/sdiymeetup-jan13-27",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
+    "summary": "Come join us at Synth Library Portland for a Synth DIY Meetup every two weeks.A place for SDIY folks to discuss their current projects, build, debug, and grow community together.While this isn't a place to drop off…"
   },
   {
     "id": "auto-909063d98befee9cc5863f44",
@@ -3472,6 +3266,17 @@
     "source": "pam-events",
     "kind": "Screening or experience",
     "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
+    "id": "auto-8312e5f62cc0909aa006f118",
+    "artist": "Member Drop-In Hours",
+    "date": "2027-01-14",
+    "time": "16:00",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/memberdrop-inhours-jan14-27",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
+    "summary": "Drop-in hours for members of any tier to drop by the library every Thursday 4-8:30pm, no RSVP needed!"
   },
   {
     "id": "auto-a1688e13a38f5b30fe600891",
@@ -3539,6 +3344,17 @@
     "source": "pam-events",
     "kind": "Screening or experience",
     "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
+    "id": "auto-a1ef78b41a5a731384ef0969",
+    "artist": "New Member Orientation",
+    "date": "2027-01-15",
+    "time": "18:00",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/new-member-orientation-jan15-27",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
+    "summary": "In this brief in-person gathering you can learn about our organization, how to begin checking out gear from our lending program, and how to access all our member resources including weekly drop-in hours, studio…"
   },
   {
     "id": "auto-10a432aff48e1c0af44cea44",
@@ -3693,6 +3509,17 @@
     "location": "PAM CUT’s Tomorrow Theater"
   },
   {
+    "id": "auto-34242d16fdba3959e5ebc5ec",
+    "artist": "Intro to Synthesis for Women, Femmes, and Non-Binary Folks",
+    "date": "2027-01-17",
+    "time": "13:30",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/introforwomenfemmenb-jan17-27",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
+    "summary": "Welcome all Women, Femmes, and Non-Binary folks! This introductory workshop teaches the fundamentals of modular synthesis. If you are new to synths don't worry! Neither a traditional background in music nor a…"
+  },
+  {
     "id": "auto-5efcfe3a4133de0364e2248a",
     "artist": "13th",
     "date": "2027-01-18",
@@ -3803,6 +3630,17 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-be9ad83104d4a04d39fad51f",
+    "artist": "Women and Non-Binary Electronic Music Meetup",
+    "date": "2027-01-20",
+    "time": "17:30",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/women-and-nonbinary-electronic-music-meetup-jan20-27",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
+    "summary": "All women and non-binary folks are welcome to join us for a monthly event series that encourages learning together, jam together, and connect with other artists in the area. We want to create a welcoming environment…"
+  },
+  {
     "id": "auto-7f4ac1cc65d7ea27748915ee",
     "artist": "Swinging + Floating Room + j0wls",
     "date": "2027-01-20",
@@ -3889,6 +3727,17 @@
     "location": "PAM CUT’s Tomorrow Theater"
   },
   {
+    "id": "auto-4879d486530a7c01445d4341",
+    "artist": "Member Drop-In Hours",
+    "date": "2027-01-21",
+    "time": "16:00",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/memberdrop-inhours-jan21-27",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
+    "summary": "Drop-in hours for members of any tier to drop by the library every Thursday 4-8:30pm, no RSVP needed!"
+  },
+  {
     "id": "auto-495b29f38e28c79e96336c08",
     "artist": "AI Could Never",
     "date": "2027-01-22",
@@ -3944,6 +3793,17 @@
     "source": "pam-events",
     "kind": "Screening or experience",
     "location": "PAM CUT’s Tomorrow Theater"
+  },
+  {
+    "id": "auto-45ea712d2e889b54ab12897c",
+    "artist": "New Volunteer Orientation",
+    "date": "2027-01-22",
+    "time": "17:30",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/new-volunteer-orientation-jan22-27",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, Oregon, 97232, United States",
+    "summary": "Have you wanted to get more involved with the library but didn’t know where to start? This in-person onboarding seminar will get you up to speed about the many types of work that helps run and grow our organization.…"
   },
   {
     "id": "auto-9d00603b604ac889d866ea21",
@@ -4123,6 +3983,17 @@
     "location": "PAM CUT’s Tomorrow Theater"
   },
   {
+    "id": "auto-2d596d75c6de11511f21a120",
+    "artist": "Intermediate Synthesis: Patching Beyond Subtractive",
+    "date": "2027-01-24",
+    "time": "13:30",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/intermediatesynthesis-jan24th-27",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
+    "summary": "Looking to take the next step in your synthesis journey? This intermediate workshop teaches synthesis concepts beyond the standard subtractive patch we teach in our intro class. Familiarity with the basics of modular…"
+  },
+  {
     "id": "auto-6b3358efcb480cd88138d754",
     "artist": "Linda Linda Linda",
     "date": "2027-01-26",
@@ -4158,6 +4029,17 @@
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/93703921/pocket-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-2d13478ac43e8876cd1b3a7f",
+    "artist": "Synth DIY Meetup",
+    "date": "2027-01-27",
+    "time": "17:30",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/sdiymeetup-jan27-27-nntbd",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
+    "summary": "Come join us at Synth Library Portland for a Synth DIY Meetup every two weeks.A place for SDIY folks to discuss their current projects, build, debug, and grow community together.While this isn't a place to drop off…"
   },
   {
     "id": "auto-5ed8761f689adaafb8f23806",
@@ -4214,6 +4096,17 @@
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/75518166/death-valley-girls-portland-mississippi-studios",
     "source": "mississippi-studios"
+  },
+  {
+    "id": "auto-7e67dd510c5714fdb5070d4b",
+    "artist": "Member Drop-In Hours",
+    "date": "2027-01-28",
+    "time": "16:00",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/memberdrop-inhours-jan28-27",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
+    "summary": "Drop-in hours for members of any tier to drop by the library every Thursday 4-8:30pm, no RSVP needed!"
   },
   {
     "id": "auto-8c3507aac9e94494f5162ac2",
@@ -4333,7 +4226,7 @@
     "id": "auto-4d3d0816ad7962c4611bad78",
     "artist": "Cytrus",
     "date": "2027-01-30",
-    "time": "",
+    "time": "20:00",
     "venueId": "mississippi-studios",
     "ticketUrl": "https://www.etix.com/ticket/p/34248095/cytrus-portland-mississippi-studios",
     "source": "mississippi-studios"
@@ -4409,6 +4302,17 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/33087462/bad-suns-disappear-herea-ten-year-celebration-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-24bdd776a9f86a8fb7dfbb55",
+    "artist": "Intro to Synthesis",
+    "date": "2027-01-30",
+    "time": "13:30",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/intro-to-synthesis-jan30-27",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
+    "summary": "Learn the fundamentals of synthesis (focusing on hardware modular) in this beginner workshop, with no prior knowledge necessary. Hands-on instruction puts concepts into practice. Open to all. Great for total…"
   },
   {
     "id": "auto-2760a62e088f4182c961b27a",
@@ -4560,6 +4464,17 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/88534334/brandy-clarktake-flight-world-tour-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-f9d9e07e8a7e5244edc3c357",
+    "artist": "Member Drop-In Hours",
+    "date": "2027-02-04",
+    "time": "16:00",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/memberdrop-inhours-feb4-27",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
+    "summary": "Drop-in hours for members of any tier to drop by the library every Thursday 4-8:30pm, no RSVP needed!"
   },
   {
     "id": "auto-8e5748b4841db5c16a8a25fc",
@@ -4813,6 +4728,15 @@
     "source": "holocene"
   },
   {
+    "id": "auto-b9c27693a92d69df436c77ff",
+    "artist": "Death Parade (Album Release)",
+    "date": "2027-02-11",
+    "time": "",
+    "venueId": "mississippi-studios",
+    "ticketUrl": "https://www.etix.com/ticket/p/68302471/death-parade-album-release-portland-mississippi-studios",
+    "source": "mississippi-studios"
+  },
+  {
     "id": "auto-b2a84c1a517d5eb36a408d8e",
     "artist": "Robbie Fulks, Rhett Miller & Tift Merritt: \"True Songs and Tall Tales\" Tour",
     "date": "2027-02-11",
@@ -4820,6 +4744,17 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/36147491/robbie-fulksrhett-miller-tift-merritttrue-songs-and-tall-talestour-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-74f449e765cd10805f82693f",
+    "artist": "Member Drop-In Hours",
+    "date": "2027-02-11",
+    "time": "16:00",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/memberdrop-inhours-feb11-27",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
+    "summary": "Drop-in hours for members of any tier to drop by the library every Thursday 4-8:30pm, no RSVP needed!"
   },
   {
     "id": "auto-325db355d7992e6f4d780711",
@@ -4866,6 +4801,17 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/63983917/aaron-chen-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-70619e83bec1c3e488ad0952",
+    "artist": "New Member Orientation",
+    "date": "2027-02-12",
+    "time": "18:00",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/new-member-orientation-feb12-27",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
+    "summary": "In this brief in-person gathering you can learn about our organization, how to begin checking out gear from our lending program, and how to access all our member resources including weekly drop-in hours, studio…"
   },
   {
     "id": "auto-26e322a0d884c732ad0c0a67",
@@ -5064,6 +5010,17 @@
     "source": "mississippi-studios"
   },
   {
+    "id": "auto-f6739814de6dab96e11d976e",
+    "artist": "Member Drop-In Hours",
+    "date": "2027-02-18",
+    "time": "16:00",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/memberdrop-inhours-feb18-27",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
+    "summary": "Drop-in hours for members of any tier to drop by the library every Thursday 4-8:30pm, no RSVP needed!"
+  },
+  {
     "id": "auto-01732670a759892b7ef9a02a",
     "artist": "Trampled by Turtles",
     "date": "2027-02-19",
@@ -5118,6 +5075,17 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/65714859/the-bouncing-souls-born-to-be-tourwith-the-suicide-machines-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-fc721cbd1ad41a4bac49e416",
+    "artist": "New Volunteer Orientation",
+    "date": "2027-02-19",
+    "time": "17:30",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/new-volunteer-orientation-feb19-27",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, Oregon, 97232, United States",
+    "summary": "Have you wanted to get more involved with the library but didn’t know where to start? This in-person onboarding seminar will get you up to speed about the many types of work that helps run and grow our organization.…"
   },
   {
     "id": "auto-99e24408359849e58a4ffa9c",
@@ -5395,6 +5363,17 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/95327385/the-mavericks-friends-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-4e00272ea621f82d7a368048",
+    "artist": "Member Drop-In Hours",
+    "date": "2027-02-25",
+    "time": "16:00",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/memberdrop-inhours-feb25-27",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
+    "summary": "Drop-in hours for members of any tier to drop by the library every Thursday 4-8:30pm, no RSVP needed!"
   },
   {
     "id": "auto-1d0a7c5576ce14b306d17e13",
@@ -5963,6 +5942,17 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-cebedae298107811ef71bc4d",
+    "artist": "New Member Orientation",
+    "date": "2027-03-12",
+    "time": "18:00",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/new-member-orientation-feb12-27-xrb4s",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
+    "summary": "In this brief in-person gathering you can learn about our organization, how to begin checking out gear from our lending program, and how to access all our member resources including weekly drop-in hours, studio…"
+  },
+  {
     "id": "auto-69a86ffdbb22c602a704b332",
     "artist": "Noah Rinker",
     "date": "2027-03-12",
@@ -6131,7 +6121,7 @@
     "id": "auto-662dd14169b0fd48fd3750c2",
     "artist": "Helen",
     "date": "2027-03-18",
-    "time": "20:00",
+    "time": "19:30",
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/38078941/helen-portland-revolution-hall",
     "source": "revolution-hall"
@@ -6191,6 +6181,17 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/47807179/berthagrateful-drag-the-worlds-first-alldrag-grateful-dead-tribute-band-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-3c9a27f10c6278bc3600872f",
+    "artist": "New Volunteer Orientation",
+    "date": "2027-03-19",
+    "time": "17:30",
+    "venueId": "synth-library-portland",
+    "ticketUrl": "https://www.synthlibraryportland.org/events/new-volunteer-orientation-mar19-27",
+    "source": "synth-library-portland",
+    "location": "123 Northeast 3rd Avenue, Portland, Oregon, 97232, United States",
+    "summary": "Have you wanted to get more involved with the library but didn’t know where to start? This in-person onboarding seminar will get you up to speed about the many types of work that helps run and grow our organization.…"
   },
   {
     "id": "auto-bb4494c8a6224dd689eddb5d",
@@ -6602,6 +6603,15 @@
     "venueId": "polaris-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/69780875",
     "source": "polaris-hall"
+  },
+  {
+    "id": "auto-df5e6b40b493a1761274002d",
+    "artist": "Fireballs of Freedom + The Leather Uppers (Mtl) + M.O.T.O.",
+    "date": "2027-04-01",
+    "time": "20:00",
+    "venueId": "turn-turn-turn",
+    "ticketUrl": "https://app.opendate.io/e/fireballs-of-freedom-the-leather-uppers-mtl-m-o-t-o-april-01-2027-821801",
+    "source": "turn-turn-turn"
   },
   {
     "id": "auto-fbb97d3207089f4805a62658",
