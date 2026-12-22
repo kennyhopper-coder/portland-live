@@ -479,213 +479,6 @@
     "source": "holocene"
   },
   {
-    "id": "auto-79289408562a27ddd4d78a30",
-    "artist": "The Big Lebowski",
-    "date": "2026-12-21",
-    "time": "19:00",
-    "venueId": "clinton-street-theater",
-    "ticketUrl": "https://cstpdx.com/event/the-big-lebowski-31/",
-    "source": "clinton-street-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-e99bd2e7ae5cf126163f3e97",
-    "artist": "DUNE: PART 3 in 70mm",
-    "date": "2026-12-21",
-    "time": "14:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://dopdx.com/events/2026/12/21/dune-part-3-in-70mm-click-for-showtimes-tickets",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-dda9dee36c3943d90a74b86e",
-    "artist": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-21",
-    "time": "15:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-9e6e59a46e6a106c3483eee1",
-    "artist": "DUNE: PART 3 in 70mm",
-    "date": "2026-12-21",
-    "time": "18:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://dopdx.com/events/2026/12/21/dune-part-3-in-70mm-click-for-showtimes-tickets",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-e35d0abad16e9235abdd0668",
-    "artist": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-21",
-    "time": "19:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-f6bccb4f67a5122da92ada36",
-    "artist": "It's a Wonderful Life",
-    "date": "2026-12-21",
-    "time": "19:30",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-3024855e58bab6bb1e824c2d",
-    "artist": "Dune: Part Three",
-    "date": "2026-12-21",
-    "time": "11:45",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046977000020",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-e0541e4023a76ca296b7714f",
-    "artist": "Wildwood",
-    "date": "2026-12-21",
-    "time": "12:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047140000018",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-6d0f3a827d75dfcd3bd44dc1",
-    "artist": "The Further Mis-Adventures Of Cliff Booth",
-    "date": "2026-12-21",
-    "time": "12:15",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046978000019",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-6964c7705369087743767709",
-    "artist": "Elsinore",
-    "date": "2026-12-21",
-    "time": "12:30",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047141000021",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-85b52a02c2c3a319d0254156",
-    "artist": "Dune: Part Three",
-    "date": "2026-12-21",
-    "time": "15:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046975000020",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-abdb37a5d85f6fd26c96a343",
-    "artist": "Wildwood",
-    "date": "2026-12-21",
-    "time": "15:15",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047113000018",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-62964483877bc15215bd2706",
-    "artist": "The Further Mis-Adventures Of Cliff Booth",
-    "date": "2026-12-21",
-    "time": "15:30",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046973000019",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-e238441640eea86ba3d1dc42",
-    "artist": "Behemoth!",
-    "date": "2026-12-21",
-    "time": "15:45",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047109000021",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-a76a374592319adea0cf95fe",
-    "artist": "Wildwood",
-    "date": "2026-12-21",
-    "time": "18:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047114000018",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-689603f468c4531ba2ee0d11",
-    "artist": "Dune: Part Three",
-    "date": "2026-12-21",
-    "time": "18:15",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046976000020",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-3467be295cf3f86688f95c0e",
-    "artist": "The Further Mis-Adventures Of Cliff Booth",
-    "date": "2026-12-21",
-    "time": "18:45",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046974000019",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-a43b344a7f70003f5398d017",
-    "artist": "Elsinore",
-    "date": "2026-12-21",
-    "time": "19:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047110000021",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-5dbf91bf1759325455935360",
-    "artist": "MAE.SUN 6th Annual Winter Solstice Party",
-    "date": "2026-12-21",
-    "time": "20:00",
-    "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/78436853/maesun-6th-annual-winter-solstice-party-portland-mississippi-studios",
-    "source": "mississippi-studios"
-  },
-  {
-    "id": "auto-8528010297676a8f915133cf",
-    "artist": "RESCHEDULED TO 4/11/27: An Evening with Peter Sagal - Host of Wait Wait Don't Tell me",
-    "date": "2026-12-21",
-    "time": "20:00",
-    "venueId": "revolution-hall",
-    "ticketUrl": "https://www.etix.com/ticket/p/80850909/rescheduled-to-41127an-evening-with-peter-sagal-host-of-wait-wait-dont-tell-me-portland-revolution-hall",
-    "source": "revolution-hall"
-  },
-  {
-    "id": "auto-10b26ae3ec03663494af9e8b",
-    "artist": "The Windshields (Wipers) w/ Karaoke After",
-    "date": "2026-12-21",
-    "time": "20:00",
-    "venueId": "turn-turn-turn",
-    "ticketUrl": "https://app.opendate.io/e/the-windshields-wipers-w-karaoke-after-december-21-2026-814228",
-    "source": "turn-turn-turn"
-  },
-  {
     "id": "auto-5b23bc27ea7f3597f3a9c571",
     "artist": "The Big Lebowski",
     "date": "2026-12-22",
@@ -1306,6 +1099,16 @@
     "kind": "Film"
   },
   {
+    "id": "auto-63c20350e92d16a8e4a72bbc",
+    "artist": "Wildwood",
+    "date": "2026-12-25",
+    "time": "12:00",
+    "venueId": "laurelhurst-theater",
+    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047154000021",
+    "source": "laurelhurst-theater",
+    "kind": "Film"
+  },
+  {
     "id": "auto-c0f5b6113e9b84eda43c540b",
     "artist": "Werwulf",
     "date": "2026-12-25",
@@ -1332,6 +1135,16 @@
     "time": "15:00",
     "venueId": "laurelhurst-theater",
     "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047012000020",
+    "source": "laurelhurst-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-45bc816d6ef94832aaea75c6",
+    "artist": "The Debut",
+    "date": "2026-12-25",
+    "time": "15:20",
+    "venueId": "laurelhurst-theater",
+    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047155000021",
     "source": "laurelhurst-theater",
     "kind": "Film"
   },
@@ -1386,6 +1199,16 @@
     "kind": "Film"
   },
   {
+    "id": "auto-b37c82151189cb3ee72b0c31",
+    "artist": "Werwulf",
+    "date": "2026-12-25",
+    "time": "19:00",
+    "venueId": "laurelhurst-theater",
+    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047156000021",
+    "source": "laurelhurst-theater",
+    "kind": "Film"
+  },
+  {
     "id": "auto-9d19ce7c33b84c2b6611fe0f",
     "artist": "The Debut",
     "date": "2026-12-25",
@@ -1412,6 +1235,16 @@
     "time": "21:25",
     "venueId": "laurelhurst-theater",
     "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047017000020",
+    "source": "laurelhurst-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-f6abb2ba6c8cd4d0fb27a9bb",
+    "artist": "Wildwood",
+    "date": "2026-12-25",
+    "time": "21:40",
+    "venueId": "laurelhurst-theater",
+    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047157000021",
     "source": "laurelhurst-theater",
     "kind": "Film"
   },
@@ -1525,6 +1358,16 @@
     "kind": "Film"
   },
   {
+    "id": "auto-2e4e87bbd9ae10042f2cf99d",
+    "artist": "Wildwood",
+    "date": "2026-12-26",
+    "time": "12:00",
+    "venueId": "laurelhurst-theater",
+    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047158000021",
+    "source": "laurelhurst-theater",
+    "kind": "Film"
+  },
+  {
     "id": "auto-ed0507cec5f85599bee33784",
     "artist": "Werwulf",
     "date": "2026-12-26",
@@ -1551,6 +1394,16 @@
     "time": "15:00",
     "venueId": "laurelhurst-theater",
     "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047024000020",
+    "source": "laurelhurst-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-f8c7a6913c8b614a2b27dfd7",
+    "artist": "The Debut",
+    "date": "2026-12-26",
+    "time": "15:20",
+    "venueId": "laurelhurst-theater",
+    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047160000021",
     "source": "laurelhurst-theater",
     "kind": "Film"
   },
@@ -1605,6 +1458,16 @@
     "kind": "Film"
   },
   {
+    "id": "auto-e8224ae54d75bbb41437e965",
+    "artist": "Werwulf",
+    "date": "2026-12-26",
+    "time": "19:00",
+    "venueId": "laurelhurst-theater",
+    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047161000021",
+    "source": "laurelhurst-theater",
+    "kind": "Film"
+  },
+  {
     "id": "auto-4b7acc0c300ac7a7e01e83bf",
     "artist": "The Debut",
     "date": "2026-12-26",
@@ -1631,6 +1494,16 @@
     "time": "21:25",
     "venueId": "laurelhurst-theater",
     "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047029000020",
+    "source": "laurelhurst-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-9c1dee6c7b21a148afd1ae59",
+    "artist": "Wildwood",
+    "date": "2026-12-26",
+    "time": "21:40",
+    "venueId": "laurelhurst-theater",
+    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047159000021",
     "source": "laurelhurst-theater",
     "kind": "Film"
   },
@@ -1776,6 +1649,16 @@
     "kind": "Film"
   },
   {
+    "id": "auto-c5e5208491d523d59f73febe",
+    "artist": "Wildwood",
+    "date": "2026-12-27",
+    "time": "12:00",
+    "venueId": "laurelhurst-theater",
+    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047162000021",
+    "source": "laurelhurst-theater",
+    "kind": "Film"
+  },
+  {
     "id": "auto-2b048115020055a0ba206384",
     "artist": "Werwulf",
     "date": "2026-12-27",
@@ -1802,6 +1685,16 @@
     "time": "15:00",
     "venueId": "laurelhurst-theater",
     "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047036000020",
+    "source": "laurelhurst-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-b40e856f6cfc7b130449aee3",
+    "artist": "The Debut",
+    "date": "2026-12-27",
+    "time": "15:20",
+    "venueId": "laurelhurst-theater",
+    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047163000021",
     "source": "laurelhurst-theater",
     "kind": "Film"
   },
@@ -1852,6 +1745,16 @@
     "time": "18:45",
     "venueId": "laurelhurst-theater",
     "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047030000019",
+    "source": "laurelhurst-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-1e47a3c9409a991287d35475",
+    "artist": "Werwulf",
+    "date": "2026-12-27",
+    "time": "19:00",
+    "venueId": "laurelhurst-theater",
+    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047164000021",
     "source": "laurelhurst-theater",
     "kind": "Film"
   },
@@ -1936,6 +1839,16 @@
     "kind": "Film"
   },
   {
+    "id": "auto-88eda738701e3d0041049f45",
+    "artist": "Wildwood",
+    "date": "2026-12-28",
+    "time": "12:00",
+    "venueId": "laurelhurst-theater",
+    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047166000021",
+    "source": "laurelhurst-theater",
+    "kind": "Film"
+  },
+  {
     "id": "auto-0faae98ed69eaa2bc78d7d6c",
     "artist": "Werwulf",
     "date": "2026-12-28",
@@ -1962,6 +1875,16 @@
     "time": "15:00",
     "venueId": "laurelhurst-theater",
     "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047048000020",
+    "source": "laurelhurst-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-2c7182d17fefafcbc484d2a8",
+    "artist": "The Debut",
+    "date": "2026-12-28",
+    "time": "15:20",
+    "venueId": "laurelhurst-theater",
+    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047167000021",
     "source": "laurelhurst-theater",
     "kind": "Film"
   },
@@ -2012,6 +1935,16 @@
     "time": "18:45",
     "venueId": "laurelhurst-theater",
     "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047042000019",
+    "source": "laurelhurst-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-39d4df38c9292fc852112488",
+    "artist": "Werwulf",
+    "date": "2026-12-28",
+    "time": "19:00",
+    "venueId": "laurelhurst-theater",
+    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047165000021",
     "source": "laurelhurst-theater",
     "kind": "Film"
   },
@@ -2085,6 +2018,16 @@
     "kind": "Film"
   },
   {
+    "id": "auto-9e1d465e5a149e7306bc4a43",
+    "artist": "Wildwood",
+    "date": "2026-12-29",
+    "time": "12:00",
+    "venueId": "laurelhurst-theater",
+    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047169000021",
+    "source": "laurelhurst-theater",
+    "kind": "Film"
+  },
+  {
     "id": "auto-521b154db43c9b3e36d1a17c",
     "artist": "Werwulf",
     "date": "2026-12-29",
@@ -2111,6 +2054,16 @@
     "time": "15:00",
     "venueId": "laurelhurst-theater",
     "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047057000020",
+    "source": "laurelhurst-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-cf78c4c7a99c597adbd82632",
+    "artist": "The Debut",
+    "date": "2026-12-29",
+    "time": "15:20",
+    "venueId": "laurelhurst-theater",
+    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047168000021",
     "source": "laurelhurst-theater",
     "kind": "Film"
   },
@@ -2161,6 +2114,16 @@
     "time": "18:45",
     "venueId": "laurelhurst-theater",
     "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047051000019",
+    "source": "laurelhurst-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-e4e2fd7a1f20eccf69b0999d",
+    "artist": "Werwulf",
+    "date": "2026-12-29",
+    "time": "19:00",
+    "venueId": "laurelhurst-theater",
+    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047170000021",
     "source": "laurelhurst-theater",
     "kind": "Film"
   },
@@ -2234,6 +2197,16 @@
     "kind": "Film"
   },
   {
+    "id": "auto-288c90bea3ca4bea20e2686c",
+    "artist": "Wildwood (open caption)",
+    "date": "2026-12-30",
+    "time": "12:00",
+    "venueId": "laurelhurst-theater",
+    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047171000021",
+    "source": "laurelhurst-theater",
+    "kind": "Film"
+  },
+  {
     "id": "auto-1f45a72c01356c20cb8bfafe",
     "artist": "Werwulf (open caption)",
     "date": "2026-12-30",
@@ -2260,6 +2233,16 @@
     "time": "15:00",
     "venueId": "laurelhurst-theater",
     "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047085000020",
+    "source": "laurelhurst-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-1905f5da78510eeb02214dfa",
+    "artist": "The Debut (open caption)",
+    "date": "2026-12-30",
+    "time": "15:20",
+    "venueId": "laurelhurst-theater",
+    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047172000021",
     "source": "laurelhurst-theater",
     "kind": "Film"
   },
@@ -2314,6 +2297,16 @@
     "kind": "Film"
   },
   {
+    "id": "auto-3758daf7f4ab517b4da5c325",
+    "artist": "Werwulf (open caption)",
+    "date": "2026-12-30",
+    "time": "19:00",
+    "venueId": "laurelhurst-theater",
+    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047173000021",
+    "source": "laurelhurst-theater",
+    "kind": "Film"
+  },
+  {
     "id": "auto-afc77e44d1011c655e850988",
     "artist": "Crystal Ballroom History & Art Tour",
     "date": "2026-12-31",
@@ -2342,6 +2335,16 @@
     "kind": "Film"
   },
   {
+    "id": "auto-bdeb510108ddca4e8e4b83e4",
+    "artist": "The Debut",
+    "date": "2026-12-31",
+    "time": "17:00",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
     "id": "auto-01f9bae10e80aa42b2349861",
     "artist": "DUNE: PART 3 in 70mm",
     "date": "2026-12-31",
@@ -2362,6 +2365,16 @@
     "kind": "Film"
   },
   {
+    "id": "auto-f5db79af43b794c05c6f4679",
+    "artist": "The Debut",
+    "date": "2026-12-31",
+    "time": "19:30",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
     "id": "auto-918b26142110461f32e84d5b",
     "artist": "NEW YEAR, NEW DIVA: NYE DISCO SPA",
     "date": "2026-12-31",
@@ -2377,6 +2390,16 @@
     "time": "11:45",
     "venueId": "laurelhurst-theater",
     "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047074000020",
+    "source": "laurelhurst-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-c2e6407b92b44bf12dc55ee1",
+    "artist": "Wildwood",
+    "date": "2026-12-31",
+    "time": "12:00",
+    "venueId": "laurelhurst-theater",
+    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047174000021",
     "source": "laurelhurst-theater",
     "kind": "Film"
   },
@@ -2407,6 +2430,16 @@
     "time": "15:00",
     "venueId": "laurelhurst-theater",
     "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047075000020",
+    "source": "laurelhurst-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-5f0f65fbf9cbdc9d589ca507",
+    "artist": "The Debut",
+    "date": "2026-12-31",
+    "time": "15:20",
+    "venueId": "laurelhurst-theater",
+    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047175000021",
     "source": "laurelhurst-theater",
     "kind": "Film"
   },
@@ -2457,6 +2490,16 @@
     "time": "18:45",
     "venueId": "laurelhurst-theater",
     "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047069000019",
+    "source": "laurelhurst-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-057b996fe0b88220a6fe6dc8",
+    "artist": "Werwulf",
+    "date": "2026-12-31",
+    "time": "19:00",
+    "venueId": "laurelhurst-theater",
+    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047176000021",
     "source": "laurelhurst-theater",
     "kind": "Film"
   },
@@ -5485,6 +5528,17 @@
     "source": "polaris-hall"
   },
   {
+    "id": "auto-0d8c47f98c3b014c598851bc",
+    "artist": "If Beale Street Could Talk (2018)",
+    "date": "2027-02-27",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/if-beale-street-could-talk-2018/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
     "id": "auto-dd4c6515facf92daa1d36c82",
     "artist": "2027 HUMP! Film Festival – Spring Season",
     "date": "2027-02-27",
@@ -5529,6 +5583,17 @@
     "ticketUrl": "https://www.portland5.com/event/people-people-bizet-marquez",
     "source": "newmark-theatre",
     "kind": "Performance"
+  },
+  {
+    "id": "auto-5f5753d9844516030ca9e73b",
+    "artist": "The Wiz (1978) x ScreenPLAY!",
+    "date": "2027-02-28",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/the-wiz-1978-x-screenplay/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
   },
   {
     "id": "auto-ccfebd94ba8e3553f2c75537",
@@ -5859,15 +5924,6 @@
     "venueId": "holocene",
     "ticketUrl": "https://www.etix.com/ticket/p/71842893/the-free-label-21-portland-holocene?partner_id=100",
     "source": "holocene"
-  },
-  {
-    "id": "auto-414c9bd6a29aae9b44bf2a73",
-    "artist": "Holy Fawn",
-    "date": "2027-03-10",
-    "time": "",
-    "venueId": "mississippi-studios",
-    "ticketUrl": "https://www.etix.com/ticket/p/67958557/holy-fawn-portland-mississippi-studios",
-    "source": "mississippi-studios"
   },
   {
     "id": "auto-042a5b71f3be751bb19a473a",
@@ -6479,6 +6535,17 @@
     "source": "polaris-hall"
   },
   {
+    "id": "auto-1064cbcc4e4324790a773ac3",
+    "artist": "The Adventures of Prince Achmed (1926) x ScreenPLAY!",
+    "date": "2027-03-28",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/the-adventures-of-prince-achmed-1926-x-screenplay/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
     "id": "auto-bf94b79bdd421096350826af",
     "artist": "Dan and Peggy Reeder",
     "date": "2027-03-28",
@@ -7037,6 +7104,17 @@
     "source": "crystal-ballroom"
   },
   {
+    "id": "auto-b3d89d2493527f3891cd9e48",
+    "artist": "Secrets of a Soul (1926)",
+    "date": "2027-04-18",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/secrets-of-a-soul-1926/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
+  },
+  {
     "id": "auto-69ddbc7d0d2e810c3aaa09fd",
     "artist": "ROYAL BLOOD: North America 2027",
     "date": "2027-04-18",
@@ -7257,6 +7335,17 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/53874988/the-longest-johns-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-9afbd956df6f8f9c53b2e7e2",
+    "artist": "Last Laugh (1924)",
+    "date": "2027-05-01",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/last-laugh-1924/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
   },
   {
     "id": "auto-1cbb35dec7c195ab3b24d06c",
@@ -7657,6 +7746,17 @@
     "venueId": "doug-fir",
     "ticketUrl": "https://dougfirlounge.com/event/blitzen-trapper-2/doug-fir/portland-oregon/",
     "source": "doug-fir"
+  },
+  {
+    "id": "auto-3ca3b0e72bf95d5ede7e2d76",
+    "artist": "Dr. Mabuse, the Gambler (1922)",
+    "date": "2027-06-05",
+    "time": "14:00",
+    "venueId": "portland-art-museum",
+    "ticketUrl": "https://portlandartmuseum.org/event/dr-mabuse-the-gambler-1922/",
+    "source": "pam-events",
+    "kind": "Screening or experience",
+    "location": "Portland Art Museum"
   },
   {
     "id": "auto-ca5d159b954fee9c09a7e732",
