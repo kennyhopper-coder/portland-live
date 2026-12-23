@@ -12,11 +12,12 @@ const VENUES=[
  {id:'holocene',name:'Holocene',address:'1001 SE Morrison St, Portland, OR',website:'https://www.holocene.org/',description:'Live music, DJ nights, and dance parties in Southeast Portland.'},
  {id:'doug-fir',name:'Doug Fir Lounge',address:'Portland, OR',website:'https://dougfirlounge.com/',description:'Live music in Portland’s Central Eastside.'},
  {id:'wonder-ballroom',name:'Wonder Ballroom',address:'128 NE Russell St, Portland, OR 97212',website:'https://wonderballroom.com/',description:'A concert hall in Portland’s Eliot neighborhood.'},
+ {id:'tomorrow-theater',name:'PAM CUT’s Tomorrow Theater',address:'3530 SE Division St, Portland, OR 97202',website:'https://tomorrowtheater.org/',description:'Repertory films, new releases, filmmaker conversations and live performances on SE Division Street.'},
  {id:'hollywood-theatre',name:'Hollywood Theatre',address:'4122 NE Sandy Blvd, Portland, OR 97212',website:'https://hollywoodtheatre.org/',description:'Independent films, repertory cinema and special screenings.'},
  {id:'laurelhurst-theater',name:'Laurelhurst Theater',address:'2735 E Burnside St, Portland, OR 97214',website:'https://laurelhursttheater.com/',description:'Neighborhood movie theater featuring current releases and special screenings.'},
  {id:'clinton-street-theater',name:'Clinton Street Theater',address:'2522 SE Clinton St, Portland, OR 97202',website:'https://cstpdx.com/',description:'Independent cinema, cult films and live events.'}
 ];
-const CINEMAS = new Set(['hollywood-theatre', 'laurelhurst-theater', 'clinton-street-theater']);
+const CINEMAS = new Set(['tomorrow-theater', 'hollywood-theatre', 'laurelhurst-theater', 'clinton-street-theater']);
 const KEY='portland-live-edits-v1';let baseShows=[],shows=[],selectedWeek=startWeek(portlandToday()),selectedVenue='all',selectedCalendar='shows',editingId=null;
 const app=document.getElementById('app');
 function esc(v){return String(v??'').replace(/[&<>"']/g,s=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[s]))}
@@ -54,6 +55,7 @@ function weekEnd(d){let e=new Date(d);e.setDate(e.getDate()+6);return e}
 function fmtWeek(d){const e=weekEnd(d),opt={month:'short',day:'numeric'};return `${d.toLocaleDateString('en-US',opt)} – ${e.toLocaleDateString('en-US',{...opt,year:'numeric'})}`}
 function venueFor(id){return VENUES.find(v=>v.id===id)}
 function isMovieListing(show) {
+  if (show.venueId === 'tomorrow-theater' && show.kind === 'Live event') return false;
   return CINEMAS.has(show.venueId) || /^(film|screening(?: or experience)?)$/i.test(show.kind || '');
 }
 function inCalendar(show) {
