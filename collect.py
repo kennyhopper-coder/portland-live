@@ -17,6 +17,7 @@ from lxml import html
 PORTLAND = ZoneInfo("America/Los_Angeles")
 SITES = {
     "pam-exhibitions": "https://portlandartmuseum.org/exhibitions/",
+    "tomorrow-theater": "https://tomorrowtheater.org/coming-soon/",
     "pam-events": "https://portlandartmuseum.org/calendar/",
     "turn-turn-turn": "https://app.opendate.io/v/turn-turn-turn-3116?layout=iframe",
     "newmark-theatre": "https://www.portland5.com/events?venue%5B146%5D=146",
@@ -184,7 +185,7 @@ def newmark_rows(url):
 
 
 
-CINEMA_VENUES = ("hollywood-theatre", "laurelhurst-theater", "clinton-street-theater")
+CINEMA_VENUES = ("tomorrow-theater", "hollywood-theatre", "laurelhurst-theater", "clinton-street-theater")
 HOLLYWOOD_SHOWTIMES = "https://hollywoodtheatre.org/showtimes/"
 
 
@@ -312,8 +313,52 @@ def hollywood_rows(url):
             yield row
 
 
+def tomorrow_rows(url):
+    doc = html.fromstring(fetch(url))
+    # The theater publishes films and live programs as ScreeningEvent objects.
+    graph = []
+    for script in doc.xpath('//script[@type="application/ld+json"]/text()'):
+        data = json.loads(script)
+        if isinstance(data, dict):
+            graph.extend(data.get("@graph", []))
+    titles = {node["@id"]: unescape(node["name"]) for node in graph if node.get("@type") == "Movie"}
+    for event in graph:
+        if event.get("@type") != "ScreeningEvent" or event.get("eventStatus", "").endswith("EventCancelled"):
+            continue
+        title = titles[event["workPresented"]["@id"]]
+        start = datetime.fromisoformat(event["startDate"])
+        if start.tzinfo:
+            start = start.astimezone(PORTLAND)
+        live = re.search(r"\ba conversation with\b|\bstand[ -]up\b|\btinder live\b|\bimprov\b", title, re.I)
+        yield (title, start.date(), start.strftime("%H:%M"), event["url"],
+               "", "", start.date(), "Live event" if live else "Film")
+
+
+def merge_tomorrow(records, old):
+    # Match museum listings to the single auditorium's showtimes, retaining bookmark IDs.
+    screenings = {(r["date"], r["time"]): r for r in records if r.get("source") == "tomorrow-theater"}
+    for previous in old:
+        if previous.get("source") == "tomorrow-theater":
+            match = screenings.get((previous["date"], previous["time"]))
+            if match and film_key(match["artist"]) == film_key(previous["artist"]):
+                match["id"] = previous["id"]
+    for item in records:
+        if item.get("source") == "pam-events" and "tomorrow theater" in item.get("location", "").casefold():
+            match = screenings.get((item["date"], item["time"]))
+            if match:
+                if film_key(match["artist"]) == film_key(item["artist"]):
+                    match["id"] = item["id"]
+                continue
+            item["venueId"] = "tomorrow-theater"
+            item.pop("location")
+        yield item
+
+
 def rows(venue, today):
     url = SITES[venue]
+    if venue == "tomorrow-theater":
+        yield from tomorrow_rows(url)
+        return
     if venue == "hollywood-theatre":
         yield from hollywood_rows(url)
         return
@@ -494,6 +539,7 @@ def main():
         for item in batch:
             if not any(m["id"]==item["id"] or (m["venueId"]==item["venueId"] and m["date"]==item["date"] and m.get("artist","").casefold()==item["artist"].casefold() and (not m.get("time") or m["time"]==item["time"])) for m in manual):
                 records.append(item)
+    records = list(merge_tomorrow(records, old))
     records.sort(key=lambda r:(r["date"],r["venueId"],r.get("time",""),r["id"]))
     temp = path.with_suffix(".tmp")
     temp.write_text(json.dumps(records,ensure_ascii=False,indent=2)+"\n")
