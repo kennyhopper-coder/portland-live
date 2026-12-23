@@ -2457,28 +2457,6 @@
     "location": "Portland Art Museum"
   },
   {
-    "id": "auto-374248aee9300d50a47bd202",
-    "artist": "Teen Wolf",
-    "date": "2027-01-02",
-    "time": "16:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/teen-wolf/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
-    "id": "auto-78c270518f88279c464384b9",
-    "artist": "An American Werewolf in London",
-    "date": "2027-01-02",
-    "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/an-american-werewolf-in-london/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
     "id": "auto-125a95f441d7fecd197cfc8b",
     "artist": "The Disco Biscuits",
     "date": "2027-01-02",
@@ -2508,6 +2486,26 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, Oregon, 97232, United States",
     "summary": "All people in recovery are welcome to join us at Synth Library Portland for a monthly event series designed to foster connection, creativity, collaboration, and community among local artists."
+  },
+  {
+    "id": "auto-374248aee9300d50a47bd202",
+    "artist": "Teen Wolf",
+    "date": "2027-01-02",
+    "time": "16:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/918207/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-78c270518f88279c464384b9",
+    "artist": "An American Werewolf in London",
+    "date": "2027-01-02",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/916614/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
   },
   {
     "id": "auto-c500f88f74af630e28b5b47c",
@@ -2573,22 +2571,20 @@
     "artist": "Princess Mononoke",
     "date": "2027-01-03",
     "time": "15:30",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/princess-mononoke/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/931452/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
   },
   {
     "id": "auto-d9cf3f1b2787b0fb94128cdc",
     "artist": "Ginger Snaps",
     "date": "2027-01-03",
     "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/ginger-snaps/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/924708/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
   },
   {
     "id": "auto-5426957170e6e2904da7ba75",
@@ -2698,17 +2694,6 @@
     "kind": "Performance"
   },
   {
-    "id": "auto-de6e3a899b9ae69449078213",
-    "artist": "The Weight Of Inheritance: A Conversation with Gregory Gourdet // CARTE BLANCHE",
-    "date": "2027-01-07",
-    "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/the-weight-of-inheritance-a-conversation-with-gregory-gourdet-carte-blanche/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
     "id": "auto-fc857f7aeb77e8a5fac4ad38",
     "artist": "Member Drop-In Hours",
     "date": "2027-01-07",
@@ -2718,6 +2703,16 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
     "summary": "Drop-in hours for members of any tier to drop by the library every Thursday 4-8:30pm, no RSVP needed!"
+  },
+  {
+    "id": "auto-de6e3a899b9ae69449078213",
+    "artist": "The Weight Of Inheritance: A Conversation with Gregory Gourdet // CARTE BLANCHE",
+    "date": "2027-01-07",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/965484/",
+    "source": "tomorrow-theater",
+    "kind": "Live event"
   },
   {
     "id": "auto-8daa545063a476ed2eb8906b",
@@ -2751,11 +2746,10 @@
     "artist": "The Cook, the Thief, His Wife & Her Lover",
     "date": "2027-01-08",
     "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/the-cook-the-thief-his-wife-her-lover-2/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/973753/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
   },
   {
     "id": "auto-073f6854600d4fc25362cf6d",
@@ -2825,28 +2819,6 @@
     "location": "Portland Art Museum"
   },
   {
-    "id": "auto-eda842b31c57294011992643",
-    "artist": "Kiki’s Delivery Service",
-    "date": "2027-01-09",
-    "time": "16:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/kikis-delivery-service-2/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
-    "id": "auto-f242d5686c30990c85419b5f",
-    "artist": "Filipiñana",
-    "date": "2027-01-09",
-    "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/filipinana/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
     "id": "auto-50c95984920984485c87cd52",
     "artist": "Dogs in a Pile",
     "date": "2027-01-09",
@@ -2865,6 +2837,26 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, Oregon, 97232, United States",
     "summary": "Do you struggle to put chords together, or find melodies that fit comfortably over them? Have you ever backed out of joining in on a jam or improv session because you don’t know your way around a keyboard? Have you…"
+  },
+  {
+    "id": "auto-eda842b31c57294011992643",
+    "artist": "Kiki's Delivery Service",
+    "date": "2027-01-09",
+    "time": "16:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/824195/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-f242d5686c30990c85419b5f",
+    "artist": "Filipiñana",
+    "date": "2027-01-09",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/932253/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
   },
   {
     "id": "auto-93d60db1ba313d0f5d093597",
@@ -2925,28 +2917,6 @@
     "location": "Portland Art Museum"
   },
   {
-    "id": "auto-d52f872e247489e2de2d9e46",
-    "artist": "The Wrong Girls",
-    "date": "2027-01-10",
-    "time": "16:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/the-wrong-girls/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
-    "id": "auto-6b95d7d19fcbcbede3f9ff8a",
-    "artist": "Stop! That! Train!",
-    "date": "2027-01-10",
-    "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/stop-that-train/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
     "id": "auto-d58d54c5a5d33fc5ba99d6c5",
     "artist": "Portland Synth Improvisers Collective (PSiC) Meetup & Jam",
     "date": "2027-01-10",
@@ -2956,6 +2926,26 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
     "summary": "A Wonderful group jam! Bring your own instruments and play electronic music with fellow community members."
+  },
+  {
+    "id": "auto-d52f872e247489e2de2d9e46",
+    "artist": "The Wrong Girls",
+    "date": "2027-01-10",
+    "time": "16:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/941096/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-6b95d7d19fcbcbede3f9ff8a",
+    "artist": "Stop! That! Train!",
+    "date": "2027-01-10",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/931457/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
   },
   {
     "id": "auto-9d9391347a3b2577313346fe",
@@ -3025,6 +3015,16 @@
     "summary": "Come join us at Synth Library Portland for a Synth DIY Meetup every two weeks.A place for SDIY folks to discuss their current projects, build, debug, and grow community together.While this isn't a place to drop off…"
   },
   {
+    "id": "auto-3db2c5d33f3cd9339e11991f",
+    "artist": "NT Live: Golden Boy // Presented by Third Rail Repertory Theatre",
+    "date": "2027-01-13",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://third-rail-rep.my.salesforce-sites.com/ticket/#/instances/a0FUv00000BHPOgMAP",
+    "source": "tomorrow-theater",
+    "kind": "Film"
+  },
+  {
     "id": "auto-909063d98befee9cc5863f44",
     "artist": "All That Heaven Allows",
     "date": "2027-01-14",
@@ -3072,17 +3072,6 @@
     "source": "mississippi-studios"
   },
   {
-    "id": "auto-84c7091980c864423b88a836",
-    "artist": "Your Attention Please x Oregon Humanities",
-    "date": "2027-01-14",
-    "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/your-attention-please-x-oregon-humanities/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
     "id": "auto-8312e5f62cc0909aa006f118",
     "artist": "Member Drop-In Hours",
     "date": "2027-01-14",
@@ -3092,6 +3081,16 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
     "summary": "Drop-in hours for members of any tier to drop by the library every Thursday 4-8:30pm, no RSVP needed!"
+  },
+  {
+    "id": "auto-84c7091980c864423b88a836",
+    "artist": "Your Attention Please x Oregon Humanities",
+    "date": "2027-01-14",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/927559/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
   },
   {
     "id": "auto-a1688e13a38f5b30fe600891",
@@ -3150,17 +3149,6 @@
     "kind": "Performance"
   },
   {
-    "id": "auto-e1dd091783dd9c5d1ce40aba",
-    "artist": "Jenny Yang Stand Up",
-    "date": "2027-01-15",
-    "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/jenny-yang-stand-up/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
     "id": "auto-a1ef78b41a5a731384ef0969",
     "artist": "New Member Orientation",
     "date": "2027-01-15",
@@ -3170,6 +3158,16 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
     "summary": "In this brief in-person gathering you can learn about our organization, how to begin checking out gear from our lending program, and how to access all our member resources including weekly drop-in hours, studio…"
+  },
+  {
+    "id": "auto-e1dd091783dd9c5d1ce40aba",
+    "artist": "Jenny Yang Stand Up",
+    "date": "2027-01-15",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/920316/",
+    "source": "tomorrow-theater",
+    "kind": "Live event"
   },
   {
     "id": "auto-10a432aff48e1c0af44cea44",
@@ -3231,28 +3229,6 @@
     "location": "Portland Art Museum"
   },
   {
-    "id": "auto-c5ed9a7c1450fe4315384d97",
-    "artist": "Who Moves America w/ Q&A",
-    "date": "2027-01-16",
-    "time": "16:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/who-moves-america-w-qa/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
-    "id": "auto-bfb116f48446e49540cdf69a",
-    "artist": "Fatherland x MUBI",
-    "date": "2027-01-16",
-    "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/fatherland-x-mubi/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
     "id": "auto-9b5ccb1045a23a1ae820bdd8",
     "artist": "Garcia Birthday Band",
     "date": "2027-01-16",
@@ -3260,6 +3236,26 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/69058105/garcia-birthday-band-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-c5ed9a7c1450fe4315384d97",
+    "artist": "Who Moves America w/ Q&A",
+    "date": "2027-01-16",
+    "time": "16:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/890120/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-bfb116f48446e49540cdf69a",
+    "artist": "Fatherland x MUBI",
+    "date": "2027-01-16",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/956422/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
   },
   {
     "id": "auto-ccc2ba164d551cc1ac9ff9ef",
@@ -3302,28 +3298,6 @@
     "location": "Portland Art Museum"
   },
   {
-    "id": "auto-d9106744cfaf473026077eb3",
-    "artist": "The Grand Budapest Hotel Crafternoon x Ritual Dyes",
-    "date": "2027-01-17",
-    "time": "16:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/the-grand-budapest-hotel-crafternoon-x-ritual-dyes/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
-    "id": "auto-faec28f6429994129ec7603e",
-    "artist": "The Only Living Pickpocket in New York",
-    "date": "2027-01-17",
-    "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/the-only-living-pickpocket-in-new-york/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
     "id": "auto-34242d16fdba3959e5ebc5ec",
     "artist": "Intro to Synthesis for Women, Femmes, and Non-Binary Folks",
     "date": "2027-01-17",
@@ -3333,6 +3307,26 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
     "summary": "Welcome all Women, Femmes, and Non-Binary folks! This introductory workshop teaches the fundamentals of modular synthesis. If you are new to synths don't worry! Neither a traditional background in music nor a…"
+  },
+  {
+    "id": "auto-d9106744cfaf473026077eb3",
+    "artist": "The Grand Budapest Hotel Crafternoon x Ritual Dyes",
+    "date": "2027-01-17",
+    "time": "16:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/967114/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-faec28f6429994129ec7603e",
+    "artist": "The Only Living Pickpocket in New York",
+    "date": "2027-01-17",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/967109/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
   },
   {
     "id": "auto-5efcfe3a4133de0364e2248a",
@@ -3542,17 +3536,6 @@
     "source": "polaris-hall"
   },
   {
-    "id": "auto-117ef52193611cd7da9f72dd",
-    "artist": "Getting to Know You[Tube]",
-    "date": "2027-01-21",
-    "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/getting-to-know-youtube/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
     "id": "auto-4879d486530a7c01445d4341",
     "artist": "Member Drop-In Hours",
     "date": "2027-01-21",
@@ -3562,6 +3545,16 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
     "summary": "Drop-in hours for members of any tier to drop by the library every Thursday 4-8:30pm, no RSVP needed!"
+  },
+  {
+    "id": "auto-117ef52193611cd7da9f72dd",
+    "artist": "Getting to Know You[Tube]",
+    "date": "2027-01-21",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/974932/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
   },
   {
     "id": "auto-495b29f38e28c79e96336c08",
@@ -3610,17 +3603,6 @@
     "source": "polaris-hall"
   },
   {
-    "id": "auto-445485ef30e9cecbb7962c68",
-    "artist": "La Bamba presented by Chicanos on the Rise",
-    "date": "2027-01-22",
-    "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/la-bamba-presented-by-chicanos-on-the-rise/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
     "id": "auto-45ea712d2e889b54ab12897c",
     "artist": "New Volunteer Orientation",
     "date": "2027-01-22",
@@ -3630,6 +3612,16 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, Oregon, 97232, United States",
     "summary": "Have you wanted to get more involved with the library but didn’t know where to start? This in-person onboarding seminar will get you up to speed about the many types of work that helps run and grow our organization.…"
+  },
+  {
+    "id": "auto-445485ef30e9cecbb7962c68",
+    "artist": "La Bamba presented by Chicanos on the Rise",
+    "date": "2027-01-22",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/962486/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
   },
   {
     "id": "auto-9d00603b604ac889d866ea21",
@@ -3728,28 +3720,6 @@
     "location": "Portland Art Museum"
   },
   {
-    "id": "auto-fa97f0b710311b7248280c32",
-    "artist": "The History of Concrete",
-    "date": "2027-01-23",
-    "time": "16:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/the-history-of-concrete/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
-    "id": "auto-e6fd0cddcc0eaa76aaec4283",
-    "artist": "You Can See Everything",
-    "date": "2027-01-23",
-    "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/you-can-see-everything/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
     "id": "auto-8841b36a95da4560e3b7904f",
     "artist": "Pigs on the Wing: Beyond Pompeii",
     "date": "2027-01-23",
@@ -3757,6 +3727,26 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/30492694/pigs-on-the-wingbeyond-pompeii-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-fa97f0b710311b7248280c32",
+    "artist": "The History of Concrete",
+    "date": "2027-01-23",
+    "time": "16:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/931464/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-e6fd0cddcc0eaa76aaec4283",
+    "artist": "You Can See Everything",
+    "date": "2027-01-23",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/931471/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
   },
   {
     "id": "auto-11e6d3637779fbed307eb213",
@@ -3798,17 +3788,6 @@
     "location": "Portland Art Museum"
   },
   {
-    "id": "auto-16d2981857c414aba0c76b8c",
-    "artist": "La Bola Negra",
-    "date": "2027-01-24",
-    "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/la-bola-negra/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
     "id": "auto-2d596d75c6de11511f21a120",
     "artist": "Intermediate Synthesis: Patching Beyond Subtractive",
     "date": "2027-01-24",
@@ -3818,6 +3797,26 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
     "summary": "Looking to take the next step in your synthesis journey? This intermediate workshop teaches synthesis concepts beyond the standard subtractive patch we teach in our intro class. Familiarity with the basics of modular…"
+  },
+  {
+    "id": "auto-bc060b0963de8cd9cd257f28",
+    "artist": "Four Rational People // Presented by Chamber Music Northwest",
+    "date": "2027-01-24",
+    "time": "15:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/926509/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-16d2981857c414aba0c76b8c",
+    "artist": "La Bola Negra",
+    "date": "2027-01-24",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/948612/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
   },
   {
     "id": "auto-6b3358efcb480cd88138d754",
@@ -3982,17 +3981,6 @@
     "source": "polaris-hall"
   },
   {
-    "id": "auto-cf42c8f3dd4137ed417d9fd6",
-    "artist": "A Life in Waves x Portland Synth Library",
-    "date": "2027-01-29",
-    "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/a-life-in-waves-x-portland-synth-library/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
     "id": "auto-8f6b07a023b04b769eb5059b",
     "artist": "Willamette Week's Funniest Five",
     "date": "2027-01-29",
@@ -4000,6 +3988,16 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/68958539/willamette-weeks-funniest-five-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-cf42c8f3dd4137ed417d9fd6",
+    "artist": "A Life in Waves x Portland Synth Library",
+    "date": "2027-01-29",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/967131/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
   },
   {
     "id": "auto-facb24d002c970a873ca5b12",
@@ -4099,28 +4097,6 @@
     "location": "Portland Art Museum"
   },
   {
-    "id": "auto-350232ee6bde5d2c073f5a44",
-    "artist": "Wizards x Brain Dead",
-    "date": "2027-01-30",
-    "time": "16:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/wizards-x-brain-dead/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
-    "id": "auto-bd3b5cdc0c3dbb451a22eadb",
-    "artist": "Cameron Winter at Carnegie Hall",
-    "date": "2027-01-30",
-    "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/cameron-winter-at-carnegie-hall/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
     "id": "auto-8cfbe750d88c001dd3b6a884",
     "artist": "Bad Suns - Disappear Here: A Ten Year Celebration",
     "date": "2027-01-30",
@@ -4139,6 +4115,26 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
     "summary": "Learn the fundamentals of synthesis (focusing on hardware modular) in this beginner workshop, with no prior knowledge necessary. Hands-on instruction puts concepts into practice. Open to all. Great for total…"
+  },
+  {
+    "id": "auto-350232ee6bde5d2c073f5a44",
+    "artist": "Wizards x Brain Dead",
+    "date": "2027-01-30",
+    "time": "16:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/967137/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-bd3b5cdc0c3dbb451a22eadb",
+    "artist": "Cameron Winter at Carnegie Hall",
+    "date": "2027-01-30",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/959117/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
   },
   {
     "id": "auto-2760a62e088f4182c961b27a",
@@ -4170,28 +4166,6 @@
     "location": "Portland Art Museum"
   },
   {
-    "id": "auto-2362a76aec237e49630cf55b",
-    "artist": "Being Heumann",
-    "date": "2027-01-31",
-    "time": "15:30",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/being-heumann/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
-    "id": "auto-4c088e2920d394ff3d83e1e4",
-    "artist": "NAZA",
-    "date": "2027-01-31",
-    "time": "19:00",
-    "venueId": "portland-art-museum",
-    "ticketUrl": "https://portlandartmuseum.org/event/naza/",
-    "source": "pam-events",
-    "kind": "Screening or experience",
-    "location": "PAM CUT’s Tomorrow Theater"
-  },
-  {
     "id": "auto-9a5f97e05a67a6b4c2c8b1f8",
     "artist": "Lotus",
     "date": "2027-01-31",
@@ -4199,6 +4173,26 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/30403873/lotus-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-2362a76aec237e49630cf55b",
+    "artist": "Being Heumann",
+    "date": "2027-01-31",
+    "time": "15:30",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/974949/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-4c088e2920d394ff3d83e1e4",
+    "artist": "NAZA",
+    "date": "2027-01-31",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/956394/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
   },
   {
     "id": "auto-6d108d7dc5ea45cd9a99c6d9",
@@ -4301,6 +4295,16 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
     "summary": "Drop-in hours for members of any tier to drop by the library every Thursday 4-8:30pm, no RSVP needed!"
+  },
+  {
+    "id": "auto-b7748d820ed8107c9ed6f0bc",
+    "artist": "Two Chairs",
+    "date": "2027-02-04",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/911254/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
   },
   {
     "id": "auto-8e5748b4841db5c16a8a25fc",
@@ -4439,6 +4443,16 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-d558ecb6a10872c6ba8cc9a7",
+    "artist": "Seeds",
+    "date": "2027-02-06",
+    "time": "15:30",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/967125/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
+  },
+  {
     "id": "auto-500efec3ba02802f2987cacd",
     "artist": "The 2027 Portland Mardi Gras Ball",
     "date": "2027-02-06",
@@ -4497,6 +4511,26 @@
     "source": "pam-events",
     "kind": "Screening or experience",
     "location": "Portland Art Museum"
+  },
+  {
+    "id": "auto-1173701052f745bd4dd6c259",
+    "artist": "NT Live: Hay Fever // Presented by Third Rail Repertory Theatre",
+    "date": "2027-02-07",
+    "time": "14:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://third-rail-rep.my.salesforce-sites.com/ticket/#/instances/a0FUv00000BHUJVMA5",
+    "source": "tomorrow-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-95c4fea5bb06ad489b5d72d5",
+    "artist": "Sweet Sweetback’s Baadasssss Song + author Santi Elijah Holley",
+    "date": "2027-02-07",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/962492/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
   },
   {
     "id": "auto-ecbccaea3ec5371c9f7d54ef",
@@ -4583,6 +4617,16 @@
     "summary": "Drop-in hours for members of any tier to drop by the library every Thursday 4-8:30pm, no RSVP needed!"
   },
   {
+    "id": "auto-566afb1297cad49138c01eb0",
+    "artist": "Sun Ra: Do the Impossible x KMHD",
+    "date": "2027-02-11",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/974957/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
+  },
+  {
     "id": "auto-325db355d7992e6f4d780711",
     "artist": "Killer of Sheep",
     "date": "2027-02-12",
@@ -4638,6 +4682,16 @@
     "source": "synth-library-portland",
     "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
     "summary": "In this brief in-person gathering you can learn about our organization, how to begin checking out gear from our lending program, and how to access all our member resources including weekly drop-in hours, studio…"
+  },
+  {
+    "id": "auto-6884e21c0233b1ba96c6aced",
+    "artist": "Tinder Live with Lane Moore: Valentine's Day Special",
+    "date": "2027-02-12",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/905711/",
+    "source": "tomorrow-theater",
+    "kind": "Live event"
   },
   {
     "id": "auto-26e322a0d884c732ad0c0a67",
@@ -4716,6 +4770,26 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-587baef24b72d1f23b22b1ad",
+    "artist": "Ha-Chan, Shake Your Booty!",
+    "date": "2027-02-13",
+    "time": "15:30",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/956461/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-862c3366325a71a868505e19",
+    "artist": "Holy Shit! Improv featuring: Bryan Safi, Nnamdi Ngwe, Ryan Asher & Casey Feigh",
+    "date": "2027-02-13",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/986293/",
+    "source": "tomorrow-theater",
+    "kind": "Live event"
+  },
+  {
     "id": "auto-98b6907625935f8fa44200b8",
     "artist": "Love & Basketball",
     "date": "2027-02-14",
@@ -4744,6 +4818,26 @@
     "source": "pam-events",
     "kind": "Screening or experience",
     "location": "Portland Art Museum"
+  },
+  {
+    "id": "auto-a99ac4a28570cf8506dc57df",
+    "artist": "Wicker Crafternoon x Ritual Dyes",
+    "date": "2027-02-14",
+    "time": "16:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/983347/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-f1ce2d4211e38ba1c0a91879",
+    "artist": "Teenage Sex and Death at Camp Miasma",
+    "date": "2027-02-14",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/975460/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
   },
   {
     "id": "auto-09f3946c326f99f0dce6328a",
@@ -4914,6 +5008,16 @@
     "summary": "Have you wanted to get more involved with the library but didn’t know where to start? This in-person onboarding seminar will get you up to speed about the many types of work that helps run and grow our organization.…"
   },
   {
+    "id": "auto-f3b77081187f4bac6f8986bc",
+    "artist": "Clueless Movie Bingo",
+    "date": "2027-02-19",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/962498/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
+  },
+  {
     "id": "auto-99e24408359849e58a4ffa9c",
     "artist": "THE MOVEMENT TOUR: WINTER 2027",
     "date": "2027-02-19",
@@ -5008,6 +5112,26 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-53212c2aad4ae77474ff35b2",
+    "artist": "Once Upon a Time in Harlem",
+    "date": "2027-02-20",
+    "time": "15:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/983397/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-c8253b51cdb433f6f337517f",
+    "artist": "Fire Walk Without Me",
+    "date": "2027-02-20",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/951418/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
+  },
+  {
     "id": "auto-741652cd5781369f5b4dd066",
     "artist": "Mike Gordon",
     "date": "2027-02-21",
@@ -5072,6 +5196,26 @@
     "source": "pam-events",
     "kind": "Screening or experience",
     "location": "Portland Art Museum"
+  },
+  {
+    "id": "auto-ca73a053180b23fb802ea412",
+    "artist": "Clarissa x Movie Book Club",
+    "date": "2027-02-21",
+    "time": "14:30",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/983433/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-a5753fc1d583ac3136251bc7",
+    "artist": "In the Mood for Love",
+    "date": "2027-02-21",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/975486/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
   },
   {
     "id": "auto-f1b1ac067cbbfc1a95916840",
@@ -5264,6 +5408,16 @@
     "venueId": "revolution-hall",
     "ticketUrl": "https://www.etix.com/ticket/p/53236695/2027-humpfilm-festival-spring-season-portland-revolution-hall",
     "source": "revolution-hall"
+  },
+  {
+    "id": "auto-f06854599f251abfa0ba5975",
+    "artist": "A Conversation with Boots Riley // Carte Blanche",
+    "date": "2027-02-26",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/976458/",
+    "source": "tomorrow-theater",
+    "kind": "Live event"
   },
   {
     "id": "auto-85e43da583157a67dc7116a7",
@@ -5859,6 +6013,16 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-cf50a1fe18d76bc3ccd33ad1",
+    "artist": "Rose x MUBI",
+    "date": "2027-03-13",
+    "time": "16:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/983721/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
+  },
+  {
     "id": "auto-fabc2b1a970a7fe49ce1f96d",
     "artist": "Chiodos",
     "date": "2027-03-14",
@@ -6043,6 +6207,16 @@
     "summary": "Have you wanted to get more involved with the library but didn’t know where to start? This in-person onboarding seminar will get you up to speed about the many types of work that helps run and grow our organization.…"
   },
   {
+    "id": "auto-dc28243386626789128a2ed3",
+    "artist": "Burlesque Movie Bingo",
+    "date": "2027-03-19",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/962512/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
+  },
+  {
     "id": "auto-bb4494c8a6224dd689eddb5d",
     "artist": "The Rocky Horror Picture Show with the Clinton Street Cabaret",
     "date": "2027-03-20",
@@ -6060,6 +6234,16 @@
     "venueId": "holocene",
     "ticketUrl": "https://www.etix.com/ticket/p/62171577/helena-deland-w-le-ren-early-show-21-portland-holocene?partner_id=100",
     "source": "holocene"
+  },
+  {
+    "id": "auto-030832decaf5ff41b9a33a1b",
+    "artist": "A Conversation with Alison Roman: Food, Life & Other Strong Opinions",
+    "date": "2027-03-20",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/918408/",
+    "source": "tomorrow-theater",
+    "kind": "Live event"
   },
   {
     "id": "auto-b5ad8966d12d30396297a065",
@@ -6693,6 +6877,16 @@
     "source": "revolution-hall"
   },
   {
+    "id": "auto-2d5e3358ba6b3b22132ace6d",
+    "artist": "A Conversation with John Wilson // Carte Blanche",
+    "date": "2027-04-08",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/976514/",
+    "source": "tomorrow-theater",
+    "kind": "Live event"
+  },
+  {
     "id": "auto-4f8c18bc61dc49d47c7d32d8",
     "artist": "Jersey",
     "date": "2027-04-08",
@@ -6830,6 +7024,16 @@
     "ticketUrl": "https://www.portland5.com/event/heather-mcmahan-burning-down-house-tour",
     "source": "newmark-theatre",
     "kind": "Performance"
+  },
+  {
+    "id": "auto-fe49a7f8ba725ac8aee1697b",
+    "artist": "Sister Act Movie Bingo",
+    "date": "2027-04-16",
+    "time": "19:00",
+    "venueId": "tomorrow-theater",
+    "ticketUrl": "https://tomorrowtheater.org/purchase/962515/",
+    "source": "tomorrow-theater",
+    "kind": "Film"
   },
   {
     "id": "auto-c11aa51ae4db619a588137b3",
