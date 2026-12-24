@@ -479,206 +479,6 @@
     "source": "holocene"
   },
   {
-    "id": "auto-93b90e612c229f96864a9be1",
-    "artist": "The Big Lebowski",
-    "date": "2026-12-23",
-    "time": "19:00",
-    "venueId": "clinton-street-theater",
-    "ticketUrl": "https://cstpdx.com/event/the-big-lebowski-33/",
-    "source": "clinton-street-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-b41b8accff2f1efc99acd82d",
-    "artist": "DUNE: PART 3 in 70mm",
-    "date": "2026-12-23",
-    "time": "14:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://dopdx.com/events/2026/12/23/dune-part-3-in-70mm-click-for-showtimes-tickets",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-c17d365a21d0a4798e80b9d8",
-    "artist": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-23",
-    "time": "15:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-66c5a85921d886ea40dc672b",
-    "artist": "DUNE: PART 3 in 70mm",
-    "date": "2026-12-23",
-    "time": "18:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://dopdx.com/events/2026/12/23/dune-part-3-in-70mm-click-for-showtimes-tickets",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-f8655e0b03231b2dfa54c45a",
-    "artist": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-23",
-    "time": "19:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-d4a34234500b3856ae851ef4",
-    "artist": "Christmas In Space",
-    "date": "2026-12-23",
-    "time": "19:30",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-9bf6c72d7f554079ef86dd13",
-    "artist": "Dune: Part Three (open caption)",
-    "date": "2026-12-23",
-    "time": "11:45",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046994000020",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-e8e3a7a2cffe2c49f3caa550",
-    "artist": "Wildwood (open caption)",
-    "date": "2026-12-23",
-    "time": "12:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047144000018",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-03b498d97e5204f96bf2e0e0",
-    "artist": "The Further Mis-Adventures Of Cliff Booth (open caption)",
-    "date": "2026-12-23",
-    "time": "12:15",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046991000019",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-2af0118e6f9d6f94b866a529",
-    "artist": "Elsinore (open caption)",
-    "date": "2026-12-23",
-    "time": "12:30",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047145000021",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-6a3b55bde75204bbd66f4a20",
-    "artist": "Dune: Part Three (open caption)",
-    "date": "2026-12-23",
-    "time": "15:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046995000020",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-6d658a3469fe375600794afc",
-    "artist": "Wildwood (open caption)",
-    "date": "2026-12-23",
-    "time": "15:15",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047151000018",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-0cb80fbf82fdec867dffff69",
-    "artist": "The Further Mis-Adventures Of Cliff Booth (open caption)",
-    "date": "2026-12-23",
-    "time": "15:30",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046992000019",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-30cb820be586f44eb894d94b",
-    "artist": "Behemoth! (open caption)",
-    "date": "2026-12-23",
-    "time": "15:45",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047150000021",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-d9bd1f05e5463aa682676584",
-    "artist": "Wildwood (open caption)",
-    "date": "2026-12-23",
-    "time": "18:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047152000018",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-e68f6d69b05bd84422e8995a",
-    "artist": "Dune: Part Three (open caption)",
-    "date": "2026-12-23",
-    "time": "18:15",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046996000020",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-2fae8097debcf33bbb6d36a7",
-    "artist": "The Further Mis-Adventures Of Cliff Booth (open caption)",
-    "date": "2026-12-23",
-    "time": "18:45",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=046993000019",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-4bef23af98fc246a62e5f3c2",
-    "artist": "Elsinore (open caption)",
-    "date": "2026-12-23",
-    "time": "19:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047153000021",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-587c3766cc8dbe64623fd2e8",
-    "artist": "[CANCELLED] Women and Non-Binary Electronic Music Meetup",
-    "date": "2026-12-23",
-    "time": "17:30",
-    "venueId": "synth-library-portland",
-    "ticketUrl": "https://www.synthlibraryportland.org/events/women-and-nonbinary-electronic-music-meetup-dec23",
-    "source": "synth-library-portland",
-    "location": "123 Northeast 3rd Avenue, Portland, OR, 97232, United States",
-    "summary": "NOTE: THIS DATE CANCELLED WOMEN/NB MEETUP WILL RETURN ON JANUARY 20th"
-  },
-  {
-    "id": "auto-ca8cd93907384a1d64f9cd0f",
-    "artist": "Xmas Dance Night w/ DJ's Nosewitheyes + Miz Kitty + Space Cadet + Black Shelton",
-    "date": "2026-12-23",
-    "time": "20:00",
-    "venueId": "turn-turn-turn",
-    "ticketUrl": "https://app.opendate.io/e/xmas-dance-night-w-dj-s-nosewitheyes-miz-kitty-space-cadet-black-shelton-december-23-2026-816362",
-    "source": "turn-turn-turn"
-  },
-  {
     "id": "auto-78dc8b0a37fb016b7f483f0c",
     "artist": "The Big Lebowski",
     "date": "2026-12-24",
@@ -723,9 +523,10 @@
     "date": "2026-12-24",
     "time": "12:00",
     "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047147000021",
+    "ticketUrl": "https://laurelhursttheater.com/",
     "source": "laurelhurst-theater",
-    "kind": "Film"
+    "kind": "Film",
+    "summary": "Sold out"
   },
   {
     "id": "auto-fa85b45b15ebd9f4f16c92d0",
@@ -869,12 +670,42 @@
     "kind": "Film"
   },
   {
+    "id": "auto-518a11d53cd1d1958b89b0ec",
+    "artist": "The Debut",
+    "date": "2026-12-25",
+    "time": "14:30",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-1b70c690409fe86a37311d63",
+    "artist": "The Debut",
+    "date": "2026-12-25",
+    "time": "17:00",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
     "id": "auto-415daefd2ded6b61d5323a65",
     "artist": "DUNE: PART 3 in 70mm",
     "date": "2026-12-25",
     "time": "18:00",
     "venueId": "hollywood-theatre",
     "ticketUrl": "https://dopdx.com/events/2026/12/25/dune-part-3-in-70mm-click-for-showtimes-tickets",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-9bc5793f5ce44ebf3072f37e",
+    "artist": "The Debut",
+    "date": "2026-12-25",
+    "time": "19:30",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
     "source": "hollywood-theatre",
     "kind": "Film"
   },
@@ -935,9 +766,10 @@
     "date": "2026-12-25",
     "time": "15:20",
     "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047155000021",
+    "ticketUrl": "https://laurelhursttheater.com/",
     "source": "laurelhurst-theater",
-    "kind": "Film"
+    "kind": "Film",
+    "summary": "Sold out"
   },
   {
     "id": "auto-ccdc75dca22e200ea89444f1",
@@ -995,9 +827,10 @@
     "date": "2026-12-25",
     "time": "19:00",
     "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047156000021",
+    "ticketUrl": "https://laurelhursttheater.com/",
     "source": "laurelhurst-theater",
-    "kind": "Film"
+    "kind": "Film",
+    "summary": "Sold out"
   },
   {
     "id": "auto-9d19ce7c33b84c2b6611fe0f",
@@ -1080,12 +913,42 @@
     "kind": "Film"
   },
   {
+    "id": "auto-4c5e3e39b71bb04e3cb3bfc5",
+    "artist": "The Debut",
+    "date": "2026-12-26",
+    "time": "14:30",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-abbae1950bfb2c30c677bced",
+    "artist": "The Debut",
+    "date": "2026-12-26",
+    "time": "17:00",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
     "id": "auto-5249d453bf4271ff5d349371",
     "artist": "DUNE: PART 3 in 70mm",
     "date": "2026-12-26",
     "time": "18:00",
     "venueId": "hollywood-theatre",
     "ticketUrl": "https://dopdx.com/events/2026/12/26/dune-part-3-in-70mm-click-for-showtimes-tickets",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-6419a7eb3ecf794a29d84c16",
+    "artist": "The Debut",
+    "date": "2026-12-26",
+    "time": "19:30",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
     "source": "hollywood-theatre",
     "kind": "Film"
   },
@@ -5129,6 +4992,16 @@
     "venueId": "tomorrow-theater",
     "ticketUrl": "https://tomorrowtheater.org/purchase/951418/",
     "source": "tomorrow-theater",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-5fb9d336fa68fb590ef8e860",
+    "artist": "You Don’t Know My Name",
+    "date": "2027-02-21",
+    "time": "14:30",
+    "venueId": "clinton-street-theater",
+    "ticketUrl": "https://cstpdx.com/event/you-dont-know-my-name/",
+    "source": "clinton-street-theater",
     "kind": "Film"
   },
   {
