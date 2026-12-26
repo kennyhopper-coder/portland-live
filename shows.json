@@ -479,240 +479,6 @@
     "source": "holocene"
   },
   {
-    "id": "auto-af24eb85e65261769fbe2b11",
-    "artist": "The Big Lebowski",
-    "date": "2026-12-25",
-    "time": "15:00",
-    "venueId": "clinton-street-theater",
-    "ticketUrl": "https://cstpdx.com/event/the-big-lebowski-36/",
-    "source": "clinton-street-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-73249f53216ec62b62536bef",
-    "artist": "The Big Lebowski",
-    "date": "2026-12-25",
-    "time": "19:00",
-    "venueId": "clinton-street-theater",
-    "ticketUrl": "https://cstpdx.com/event/the-big-lebowski-37/",
-    "source": "clinton-street-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-9b0ab020233ce373caa86f46",
-    "artist": "DUNE: PART 3 in 70mm",
-    "date": "2026-12-25",
-    "time": "14:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://dopdx.com/events/2026/12/25/dune-part-3-in-70mm-click-for-showtimes-tickets",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-518a11d53cd1d1958b89b0ec",
-    "artist": "The Debut",
-    "date": "2026-12-25",
-    "time": "14:30",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-1b70c690409fe86a37311d63",
-    "artist": "The Debut",
-    "date": "2026-12-25",
-    "time": "17:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-415daefd2ded6b61d5323a65",
-    "artist": "DUNE: PART 3 in 70mm",
-    "date": "2026-12-25",
-    "time": "18:00",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://dopdx.com/events/2026/12/25/dune-part-3-in-70mm-click-for-showtimes-tickets",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-9bc5793f5ce44ebf3072f37e",
-    "artist": "The Debut",
-    "date": "2026-12-25",
-    "time": "19:30",
-    "venueId": "hollywood-theatre",
-    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
-    "source": "hollywood-theatre",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-07799a4c5a9296a953df1a83",
-    "artist": "Dune: Part Three",
-    "date": "2026-12-25",
-    "time": "11:45",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047011000020",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-63c20350e92d16a8e4a72bbc",
-    "artist": "Wildwood",
-    "date": "2026-12-25",
-    "time": "12:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/",
-    "source": "laurelhurst-theater",
-    "kind": "Film",
-    "summary": "Sold out"
-  },
-  {
-    "id": "auto-c0f5b6113e9b84eda43c540b",
-    "artist": "Werwulf",
-    "date": "2026-12-25",
-    "time": "12:30",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047014000018",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-bbd22f2a494943d8d5a77b60",
-    "artist": "The Debut",
-    "date": "2026-12-25",
-    "time": "12:45",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/",
-    "source": "laurelhurst-theater",
-    "kind": "Film",
-    "summary": "Sold out"
-  },
-  {
-    "id": "auto-cf836df391b54eadf797b781",
-    "artist": "Dune: Part Three",
-    "date": "2026-12-25",
-    "time": "15:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047012000020",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-45bc816d6ef94832aaea75c6",
-    "artist": "The Debut",
-    "date": "2026-12-25",
-    "time": "15:20",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/",
-    "source": "laurelhurst-theater",
-    "kind": "Film",
-    "summary": "Sold out"
-  },
-  {
-    "id": "auto-ccdc75dca22e200ea89444f1",
-    "artist": "Werwulf",
-    "date": "2026-12-25",
-    "time": "15:45",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047008000019",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-dac98611d9fae9f619f7c198",
-    "artist": "The Debut",
-    "date": "2026-12-25",
-    "time": "16:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047007000018",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-3b713e195b0de078e6fd735d",
-    "artist": "Dune: Part Three",
-    "date": "2026-12-25",
-    "time": "18:15",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047013000020",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-c4cf902e0566af9dca9cf6da",
-    "artist": "Werwulf",
-    "date": "2026-12-25",
-    "time": "18:30",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047010000018",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-c6cecb8bff4186a4b36c8db4",
-    "artist": "The Debut",
-    "date": "2026-12-25",
-    "time": "18:45",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047006000019",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-b37c82151189cb3ee72b0c31",
-    "artist": "Werwulf",
-    "date": "2026-12-25",
-    "time": "19:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/",
-    "source": "laurelhurst-theater",
-    "kind": "Film",
-    "summary": "Sold out"
-  },
-  {
-    "id": "auto-9d19ce7c33b84c2b6611fe0f",
-    "artist": "The Debut",
-    "date": "2026-12-25",
-    "time": "21:00",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047016000018",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-e30ccdd647e2a5f0a7b1674b",
-    "artist": "Werwulf",
-    "date": "2026-12-25",
-    "time": "21:10",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047015000019",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-79a748e67bfe1ae30adc93f6",
-    "artist": "Dune: Part Three",
-    "date": "2026-12-25",
-    "time": "21:25",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047017000020",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
-    "id": "auto-f6abb2ba6c8cd4d0fb27a9bb",
-    "artist": "Wildwood",
-    "date": "2026-12-25",
-    "time": "21:40",
-    "venueId": "laurelhurst-theater",
-    "ticketUrl": "https://laurelhursttheater.com/tickets?&rtsPerformanceID=047157000021",
-    "source": "laurelhurst-theater",
-    "kind": "Film"
-  },
-  {
     "id": "auto-024dadf40bd93b7829f0ef9b",
     "artist": "The Big Lebowski",
     "date": "2026-12-26",
@@ -2035,12 +1801,52 @@
     "kind": "Film"
   },
   {
+    "id": "auto-e353ee6863e3ad695855aeeb",
+    "artist": "The Debut",
+    "date": "2027-01-01",
+    "time": "14:00",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-20790a57b72409d7448173c6",
+    "artist": "Dune: Part Three",
+    "date": "2027-01-01",
+    "time": "14:30",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
     "id": "auto-e6d1ba15e191f8a1d3a487a3",
     "artist": "WERWULF in 35mm",
     "date": "2027-01-01",
     "time": "16:15",
     "venueId": "hollywood-theatre",
     "ticketUrl": "https://dopdx.com/events/2027/1/1/werwulf-in-35mm-click-for-showtimes-tickets",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-0b9f2a33e86e292a42a36b15",
+    "artist": "Dune: Part Three",
+    "date": "2027-01-01",
+    "time": "18:00",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-52d5dbbee8dc991f2d11e632",
+    "artist": "The Debut",
+    "date": "2027-01-01",
+    "time": "18:30",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
     "source": "hollywood-theatre",
     "kind": "Film"
   },
@@ -2111,12 +1917,52 @@
     "kind": "Film"
   },
   {
+    "id": "auto-290359e737d4fbc01849c8e0",
+    "artist": "The Debut",
+    "date": "2027-01-02",
+    "time": "14:00",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-3e41abc84ae181bc358cbba9",
+    "artist": "Dune: Part Three",
+    "date": "2027-01-02",
+    "time": "14:30",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
     "id": "auto-1e097602348261351f0e1c12",
     "artist": "WERWULF in 35mm",
     "date": "2027-01-02",
     "time": "16:15",
     "venueId": "hollywood-theatre",
     "ticketUrl": "https://dopdx.com/events/2027/1/2/werwulf-in-35mm-click-for-showtimes-tickets",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-133da90afce53dea6d5c2e30",
+    "artist": "Dune: Part Three",
+    "date": "2027-01-02",
+    "time": "18:00",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-af70504cd8f6b122e872d284",
+    "artist": "The Debut",
+    "date": "2027-01-02",
+    "time": "18:30",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
     "source": "hollywood-theatre",
     "kind": "Film"
   },
@@ -2230,12 +2076,52 @@
     "kind": "Film"
   },
   {
+    "id": "auto-7242d363e039c44243a4b3c1",
+    "artist": "The Debut",
+    "date": "2027-01-03",
+    "time": "14:00",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-bf9626950f13f44591ad889d",
+    "artist": "Dune: Part Three",
+    "date": "2027-01-03",
+    "time": "14:30",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
     "id": "auto-89be9879bfcb99e105894ac8",
     "artist": "WERWULF in 35mm",
     "date": "2027-01-03",
     "time": "16:15",
     "venueId": "hollywood-theatre",
     "ticketUrl": "https://dopdx.com/events/2027/1/3/werwulf-in-35mm-click-for-showtimes-tickets",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-69c8f036439725e88e71c9cb",
+    "artist": "Dune: Part Three",
+    "date": "2027-01-03",
+    "time": "18:00",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-9cec2306eb8d40d10316ae97",
+    "artist": "The Debut",
+    "date": "2027-01-03",
+    "time": "18:30",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
     "source": "hollywood-theatre",
     "kind": "Film"
   },
@@ -2290,12 +2176,42 @@
     "kind": "Film"
   },
   {
+    "id": "auto-978c446128328e45e3ab6dfe",
+    "artist": "The Debut",
+    "date": "2027-01-04",
+    "time": "18:00",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
     "id": "auto-5426957170e6e2904da7ba75",
     "artist": "WERWULF in 35mm",
     "date": "2027-01-04",
     "time": "18:30",
     "venueId": "hollywood-theatre",
     "ticketUrl": "https://dopdx.com/events/2027/1/4/werwulf-in-35mm-click-for-showtimes-tickets",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-f441072547a37a5dd73a5cc8",
+    "artist": "The Other Side of The Underneath",
+    "date": "2027-01-04",
+    "time": "19:30",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
+    "source": "hollywood-theatre",
+    "kind": "Film"
+  },
+  {
+    "id": "auto-32d4684dec29bec05cb12507",
+    "artist": "Dune: Part Three",
+    "date": "2027-01-04",
+    "time": "20:45",
+    "venueId": "hollywood-theatre",
+    "ticketUrl": "https://hollywoodtheatre.org/showtimes/",
     "source": "hollywood-theatre",
     "kind": "Film"
   },
